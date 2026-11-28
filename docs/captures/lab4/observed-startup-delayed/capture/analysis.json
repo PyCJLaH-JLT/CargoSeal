@@ -1,0 +1,274 @@
+{
+  "raw_sha256": "8ba30a3a1a2df54a5acccedabc8ad165e2abf7d393c9e0fe104d1915522010f9",
+  "event_counts": {
+    "SENSOR_FAULT": 1,
+    "NEARBY": 797,
+    "SENSOR_RECOVERED": 1
+  },
+  "last_stats": {
+    "loop": {
+      "n": 1056810,
+      "min_us": 0,
+      "avg_us": 135,
+      "max_us": 26000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "loop_period": {
+      "n": 1056810,
+      "min_us": 0,
+      "avg_us": 144,
+      "max_us": 26000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "imu_pir": {
+      "n": 7614,
+      "min_us": 0,
+      "avg_us": 2249,
+      "max_us": 10000,
+      "late_us": 10000,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": -8000,
+      "jitter_max_us": 10000
+    },
+    "adc": {
+      "n": 3045,
+      "min_us": 0,
+      "avg_us": 200,
+      "max_us": 1000,
+      "late_us": 3000,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": -3000,
+      "jitter_max_us": 3000
+    },
+    "command": {
+      "n": 35,
+      "min_us": 0,
+      "avg_us": 2771,
+      "max_us": 16000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "flash": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "lf_dispatch": {
+      "n": 36,
+      "min_us": 0,
+      "avg_us": 611,
+      "max_us": 5000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "tx_service": {
+      "n": 1754,
+      "min_us": 0,
+      "avg_us": 427,
+      "max_us": 1000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    }
+  },
+  "last_memory": {
+    "stack_used": 1208,
+    "stack_reserved": 2048,
+    "heap_peak": 0,
+    "tx_peak": 1651,
+    "rx_peak": 20,
+    "tx_dropped": 0,
+    "rx_dropped": 0
+  },
+  "last_metrics": {
+    "build": "lab3obs-3e652ab71d50",
+    "t_us": 152334000,
+    "timer": "SysTick",
+    "clock_resolution_us": 1000,
+    "load_permille": 180,
+    "load_max_permille": 189
+  },
+  "last_uart_errors": {
+    "ring": 0,
+    "ore": 0,
+    "other": 0
+  },
+  "last_log": {
+    "boot": 1,
+    "valid": 0,
+    "damaged": 102,
+    "next": 102,
+    "capacity": 102,
+    "pending": 0,
+    "committed": 0,
+    "dropped": 764,
+    "failed": 0,
+    "failures": 0,
+    "full": 1
+  },
+  "faults": 1,
+  "recoveries": 1,
+  "collector": {
+    "started_utc": "2026-11-17T14:39:18.112395+00:00",
+    "finished_utc": "2026-11-17T14:43:59.664459+00:00",
+    "collector_sha256": "60108ea88d391041d9972b544685ac7510cce1dbd3d029164ce4d64f76d1211f",
+    "scenario": "startup",
+    "valid": true,
+    "error": null,
+    "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "stand_identity": {
+      "variant": "observed-startup-delayed",
+      "build_id": "lab3obs-3e652ab71d50",
+      "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+      "files": {
+        "diagram.json": "872f7fe1b38ce1839495b8e01a9cb134e93212d902549dc23a055e711c082821",
+        "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+        "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+        "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+        "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+      },
+      "source": "firmware/lab3-observed",
+      "source_changes_from_measured_lab3": [
+        "build-id.txt",
+        "Board/runtime.c"
+      ],
+      "executed": false,
+      "purpose": "IMU at0x69 from reset; firmware starts0x68 and retries; select0x69 by command at2s; delayed first valid IMU while PIR/ADC continue"
+    },
+    "requested_mcu_ms": 150000,
+    "first_mcu_ms": 280,
+    "last_mcu_ms": 152274,
+    "continuous_mcu_ms": 151994,
+    "status_count": 32,
+    "boot_rows_seen": 1,
+    "fatal_rows_seen": 0,
+    "host_seconds": 281.55172524999944,
+    "raw_sha256": "8ba30a3a1a2df54a5acccedabc8ad165e2abf7d393c9e0fe104d1915522010f9",
+    "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+  },
+  "vcd": {
+    "sha256": "1f72b1cb94e95c2354f49f3175e2aab9a9706828bceab17aec2dd9e446c06e38",
+    "end_ns": 133734598375,
+    "metrics": {
+      "ADC_MARK": {
+        "width_us": {
+          "n": 2674,
+          "min": 89.925,
+          "avg": 104.15311331338818,
+          "max": 775.175,
+          "p99": 104.75
+        },
+        "period_us": {
+          "n": 2673,
+          "min": 46821.775,
+          "avg": 49999.76975308642,
+          "max": 53174.4,
+          "p99": 52886.15
+        },
+        "jitter_us": {
+          "n": 2673,
+          "min": -3178.2249999999985,
+          "avg": -0.23024691357978308,
+          "max": 3174.4000000000015,
+          "p99": 2886.1500000000015
+        },
+        "intervals_over_2T": 0
+      },
+      "IMU_MARK": {
+        "width_us": {
+          "n": 6684,
+          "min": 44.45,
+          "avg": 2912.9831650209453,
+          "max": 10133.975,
+          "p99": 5514.15
+        },
+        "period_us": {
+          "n": 6683,
+          "min": 11694.15,
+          "avg": 19999.57117312584,
+          "max": 30300.525,
+          "p99": 20216.5
+        },
+        "jitter_us": {
+          "n": 6683,
+          "min": -8305.85,
+          "avg": -0.4288268741582948,
+          "max": 10300.525000000001,
+          "p99": 216.5
+        },
+        "intervals_over_2T": 0
+      },
+      "FLASH_MARK": {
+        "width_us": {
+          "n": 0,
+          "min": null,
+          "avg": null,
+          "max": null,
+          "p99": null
+        },
+        "period_us": {
+          "n": 0,
+          "min": null,
+          "avg": null,
+          "max": null,
+          "p99": null
+        }
+      },
+      "LOOP_MARK": {
+        "width_us": {
+          "n": 929229,
+          "min": 99.775,
+          "avg": 133.74616160279112,
+          "max": 25172.2,
+          "p99": 213.375
+        },
+        "period_us": {
+          "n": 929228,
+          "min": 109.45,
+          "avg": 143.87424152091845,
+          "max": 25182.45,
+          "p99": 223.325
+        }
+      },
+      "pir_to_event_complete_us": {
+        "n": 668,
+        "min": 17755.388888888836,
+        "avg": 22603.47558632732,
+        "max": 175015.1388888889,
+        "p99": 38975.608333328244
+      },
+      "delimiter_to_complete_us": {
+        "n": 28,
+        "min": 15264.32222222209,
+        "avg": 18347.713888886115,
+        "max": 86872.4111111111,
+        "p99": 86872.4111111111
+      }
+    },
+    "method": "same owner Lab3 decoder and nearest-prior-PIR-edge/end-of-UART estimate; FIFO command pairing cannot establish per-command latency under losses"
+  }
+}

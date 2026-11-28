@@ -1,0 +1,9 @@
+{
+  "name": "CargoSeal SDA fault fixture",
+  "author": "CargoSeal",
+  "pins": [
+    "SDA_FORCE",
+    "MARK"
+  ],
+  "controls": []
+}

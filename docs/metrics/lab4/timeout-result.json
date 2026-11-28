@@ -1,0 +1,108 @@
+{
+  "valid": true,
+  "faults": 30,
+  "recoveries": 30,
+  "stable_ACK_OK": 1,
+  "forced_low_episodes_in_VCD": 30,
+  "release_edges_in_VCD": 30,
+  "first_low_ns": 10000000000,
+  "last_release_ns": 128000000000,
+  "result_code_counts": {
+    "1": 0,
+    "2": 30,
+    "3": 0
+  },
+  "last_stats": {
+    "loop": {
+      "n": 1104208,
+      "min_us": 0,
+      "avg_us": 129,
+      "max_us": 26000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "loop_period": {
+      "n": 1104208,
+      "min_us": 0,
+      "avg_us": 137,
+      "max_us": 26000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "imu_pir": {
+      "n": 7600,
+      "min_us": 0,
+      "avg_us": 1649,
+      "max_us": 12000,
+      "late_us": 19000,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": -10000,
+      "jitter_max_us": 19000
+    },
+    "adc": {
+      "n": 3040,
+      "min_us": 0,
+      "avg_us": 111,
+      "max_us": 1000,
+      "late_us": 3000,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": -3000,
+      "jitter_max_us": 3000
+    },
+    "command": {
+      "n": 35,
+      "min_us": 0,
+      "avg_us": 2828,
+      "max_us": 17000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "flash": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "lf_dispatch": {
+      "n": 36,
+      "min_us": 0,
+      "avg_us": 472,
+      "max_us": 4000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "tx_service": {
+      "n": 1841,
+      "min_us": 0,
+      "avg_us": 379,
+      "max_us": 1000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    }
+  },
+  "raw_sha256": "decde0b45d5d36c87640c187224e0c0861d8561a79abc29c95d559de420c20df",
+  "vcd_sha256": "7e41bc3be6c775c14aa3cdaa9d1fe4f71bba2658319d87e7071c2b1ddb0d258c",
+  "method": "independent open-drain SDA held LOW for2s/released2s,30cycles;FAULT_MARK is separateGPIO; defaultaddress0x68 retained;noaddress-NACKsubstitution"
+}

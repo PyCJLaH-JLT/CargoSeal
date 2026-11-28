@@ -1,0 +1,11 @@
+{
+  "name": "CargoSeal burst and command recovery",
+  "author": "CargoSeal",
+  "pins": [
+    "TX",
+    "UNUSED_RX",
+    "ERROR",
+    "MARK"
+  ],
+  "controls": []
+}

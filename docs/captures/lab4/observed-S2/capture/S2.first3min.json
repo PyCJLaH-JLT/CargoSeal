@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-17T16:06:39.390619+00:00",
+  "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "build_id": "lab3obs-3e652ab71d50",
+  "verified_identity": true,
+  "continuous_mcu_ms": 181924,
+  "first_mcu_ms": 322,
+  "last_mcu_ms": 182246,
+  "status_count": 38,
+  "boots": 1,
+  "fatals": 0,
+  "max_status_gap_ms": 5058
+}

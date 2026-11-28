@@ -1,0 +1,35 @@
+{
+  "scope": "CargoSeal observed bare-metal ELF; actual MCU input; no positive ORE claim",
+  "raw_sha256": "eb97d043d9717d59b1008c44aba5f29aeeeb24096992aa1febd7bc6d98ef283f",
+  "vcd_sha256": "2b1c2862e0d685dc075ff22349fb87ccb6311da7464f471fbc4c44744ec15694",
+  "decoded_input_commands": 544,
+  "burst_rows": 1,
+  "burst_lengths": [
+    4096
+  ],
+  "responses": {
+    "ERR COMMAND": 61,
+    "OK MODE": 60,
+    "ERR ACTIVE": 60
+  },
+  "last_memory": {
+    "stack_used": 1248,
+    "stack_reserved": 2048,
+    "heap_peak": 0,
+    "tx_peak": 1639,
+    "rx_peak": 124,
+    "tx_dropped": 0,
+    "rx_dropped": 0
+  },
+  "last_uart_errors": {
+    "ring": 0,
+    "ore": 0,
+    "other": 0
+  },
+  "mode_events": 60,
+  "imu_missed": 1,
+  "interpretation": "60 immediate ACK after MODE rejected ACTIVE because MODE resets motion_normal; burst is invalid command; positive stable ACK tested separately; flood did not cause ring/ORE drops",
+  "fixture_error_rises": [],
+  "fixture_error_channel_present": true,
+  "valid": true
+}

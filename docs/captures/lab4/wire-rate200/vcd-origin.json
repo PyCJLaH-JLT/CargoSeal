@@ -1,0 +1,6 @@
+{
+  "decompressed_sha256": "af3abb811372d048500dc27aa5f8694c25bfec6357b725a2b4c1eff2450ae196",
+  "source_bytes": 48692708,
+  "gzip_sha256": "68cb76fb31fc98590434780b2a1f712c4db6d5d0fbc2c92beef631bd3293b2bd",
+  "scope": "native analyzer export; full UART interval is independently validated"
+}

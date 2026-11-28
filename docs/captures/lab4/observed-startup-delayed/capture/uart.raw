@@ -1,0 +1,1043 @@
+STM32C031C6 ready
+BOOT CargoSeal build=lab3obs-3e652ab71d50 mode=INSTALLED imu_period_ms=20 adc_period_ms=50 timer=SysTick clock_resolution_us=1000 journal=internal_flash
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+EVENT seq=1 t_us=34000 time_ms=34 mode=INSTALLED event=SENSOR_FAULT source=I2C value=1 unit=result_code secondary=0 secondary_unit=none valid=0 alarm=0
+SELFTEST device=MPU6050 valid=0 result=1 address=0x68 accel_range_g=8 gyro_range_dps=250
+SELFTEST device=PIR gpio_readable=1 high=0
+SELFTEST device=LDR adc_valid=1 raw=4063 baseline_ready=0
+METRICS build=lab3obs-3e652ab71d50 t_us=64000 timer=SysTick clock_resolution_us=1000 load_permille=0 load_max_permille=0
+MEMORY stack_used=1164 stack_reserved=2048 heap_peak=0 tx_peak=690 rx_peak=11 tx_dropped=0 rx_dropped=0
+UART_ERRORS ring=0 ore=0 other=0
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=1 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+STAT name=loop n=189 min_us=0 avg_us=68 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=loop_period n=189 min_us=0 avg_us=126 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop_period abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=imu_pir n=1 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=imu_pir abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=adc n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=adc abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+EVENT seq=2 t_us=101000 time_ms=101 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=command abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=flash abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=lf_dispatch n=1 min_us=1000 avg_us=1000 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=lf_dispatch abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=tx_service n=2 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=tx_service abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STATUS mode=INSTALLED alarm=0 imu_valid=0 adc_raw=4063 adc_valid=1 light_ready=0 E0=0 E=32 pir=0 uptime_ms=280 tx_dropped=0 rx_dropped=0
+EVENT seq=3 t_us=299000 time_ms=299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=4 t_us=499000 time_ms=499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=5 t_us=699000 time_ms=699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=6 t_us=899000 time_ms=899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+CALIBRATION time_ms=989 samples=20 E0=32 unit=ADC_code ready=1
+tick 1
+EVENT seq=7 t_us=1099000 time_ms=1099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=0 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=1297 tx_dropped=0 rx_dropped=0
+EVENT seq=8 t_us=1300000 time_ms=1300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=9 t_us=1499000 time_ms=1499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=10 t_us=1699000 time_ms=1699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=11 t_us=1899000 time_ms=1899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 2
+EVENT seq=12 t_us=2099000 time_ms=2099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=13 t_us=2299000 time_ms=2299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=14 t_us=2499000 time_ms=2499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=15 t_us=2699000 time_ms=2699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=16 t_us=2899000 time_ms=2899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 3
+EVENT seq=17 t_us=3099000 time_ms=3099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=18 t_us=3299000 time_ms=3299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=19 t_us=3499000 time_ms=3499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=20 t_us=3699000 time_ms=3699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=21 t_us=3899000 time_ms=3899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 4
+EVENT seq=22 t_us=4099000 time_ms=4099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=23 t_us=4299000 time_ms=4299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=24 t_us=4499000 time_ms=4499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=25 t_us=4699000 time_ms=4699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=26 t_us=4899000 time_ms=4899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 5
+EVENT seq=27 t_us=5099000 time_ms=5099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=28 t_us=5299000 time_ms=5299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=29 t_us=5499000 time_ms=5499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=30 t_us=5699000 time_ms=5699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=31 t_us=5899000 time_ms=5899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 6
+EVENT seq=32 t_us=6099000 time_ms=6099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=33 t_us=6299000 time_ms=6299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=0 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=6339 tx_dropped=0 rx_dropped=0
+OK IMU ADDRESS 0x69
+EVENT seq=34 t_us=6406000 time_ms=6406 mode=INSTALLED event=SENSOR_RECOVERED source=I2C value=0 unit=result_code secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=35 t_us=6499000 time_ms=6499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=36 t_us=6699000 time_ms=6699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=37 t_us=6899000 time_ms=6899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 7
+EVENT seq=38 t_us=7099000 time_ms=7099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=39 t_us=7299000 time_ms=7299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=40 t_us=7499000 time_ms=7499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=41 t_us=7699000 time_ms=7699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=42 t_us=7899000 time_ms=7899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 8
+EVENT seq=43 t_us=8099000 time_ms=8099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=44 t_us=8299000 time_ms=8299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=45 t_us=8499000 time_ms=8499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=46 t_us=8699000 time_ms=8699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=47 t_us=8899000 time_ms=8899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 9
+EVENT seq=48 t_us=9099000 time_ms=9099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=49 t_us=9299000 time_ms=9299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=50 t_us=9499000 time_ms=9499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=51 t_us=9699000 time_ms=9699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=52 t_us=9899000 time_ms=9899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 10
+EVENT seq=53 t_us=10099000 time_ms=10099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=54 t_us=10299000 time_ms=10299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=55 t_us=10499000 time_ms=10499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=56 t_us=10699000 time_ms=10699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=57 t_us=10899000 time_ms=10899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 11
+EVENT seq=58 t_us=11099000 time_ms=11099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=59 t_us=11299000 time_ms=11299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=11351 tx_dropped=0 rx_dropped=0
+EVENT seq=60 t_us=11499000 time_ms=11499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=61 t_us=11699000 time_ms=11699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=62 t_us=11899000 time_ms=11899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 12
+EVENT seq=63 t_us=12099000 time_ms=12099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=64 t_us=12299000 time_ms=12299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=65 t_us=12499000 time_ms=12499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=66 t_us=12699000 time_ms=12699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=67 t_us=12899000 time_ms=12899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 13
+EVENT seq=68 t_us=13099000 time_ms=13099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=69 t_us=13299000 time_ms=13299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=70 t_us=13499000 time_ms=13499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=71 t_us=13699000 time_ms=13699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=72 t_us=13899000 time_ms=13899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 14
+EVENT seq=73 t_us=14099000 time_ms=14099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=74 t_us=14299000 time_ms=14299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=75 t_us=14499000 time_ms=14499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=76 t_us=14699000 time_ms=14699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=77 t_us=14899000 time_ms=14899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 15
+EVENT seq=78 t_us=15099000 time_ms=15099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=79 t_us=15299000 time_ms=15299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=80 t_us=15499000 time_ms=15499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=81 t_us=15699000 time_ms=15699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=82 t_us=15899000 time_ms=15899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 16
+EVENT seq=83 t_us=16099000 time_ms=16099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=84 t_us=16299000 time_ms=16299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=16376 tx_dropped=0 rx_dropped=0
+EVENT seq=85 t_us=16499000 time_ms=16499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=86 t_us=16699000 time_ms=16699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=87 t_us=16899000 time_ms=16899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 17
+EVENT seq=88 t_us=17099000 time_ms=17099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=89 t_us=17299000 time_ms=17299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=90 t_us=17499000 time_ms=17499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=91 t_us=17699000 time_ms=17699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=92 t_us=17899000 time_ms=17899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 18
+EVENT seq=93 t_us=18099000 time_ms=18099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=94 t_us=18299000 time_ms=18299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=95 t_us=18499000 time_ms=18499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=96 t_us=18699000 time_ms=18699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=97 t_us=18899000 time_ms=18899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 19
+EVENT seq=98 t_us=19099000 time_ms=19099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=99 t_us=19299000 time_ms=19299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=100 t_us=19499000 time_ms=19499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=101 t_us=19699000 time_ms=19699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=102 t_us=19899000 time_ms=19899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 20
+EVENT seq=103 t_us=20099000 time_ms=20099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=104 t_us=20299000 time_ms=20299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=105 t_us=20499000 time_ms=20499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=106 t_us=20699000 time_ms=20699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=107 t_us=20899000 time_ms=20899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 21
+EVENT seq=108 t_us=21099000 time_ms=21099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=109 t_us=21299000 time_ms=21299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=21418 tx_dropped=0 rx_dropped=0
+EVENT seq=110 t_us=21499000 time_ms=21499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=111 t_us=21699000 time_ms=21699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=112 t_us=21899000 time_ms=21899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 22
+EVENT seq=113 t_us=22099000 time_ms=22099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=114 t_us=22299000 time_ms=22299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=115 t_us=22499000 time_ms=22499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=116 t_us=22699000 time_ms=22699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=117 t_us=22899000 time_ms=22899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 23
+EVENT seq=118 t_us=23099000 time_ms=23099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=119 t_us=23299000 time_ms=23299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=120 t_us=23499000 time_ms=23499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=121 t_us=23699000 time_ms=23699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=122 t_us=23899000 time_ms=23899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 24
+EVENT seq=123 t_us=24099000 time_ms=24099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=124 t_us=24299000 time_ms=24299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=125 t_us=24499000 time_ms=24499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=126 t_us=24699000 time_ms=24699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=127 t_us=24899000 time_ms=24899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 25
+EVENT seq=128 t_us=25099000 time_ms=25099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=129 t_us=25299000 time_ms=25299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=130 t_us=25499000 time_ms=25499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=131 t_us=25699000 time_ms=25699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=132 t_us=25899000 time_ms=25899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 26
+EVENT seq=133 t_us=26099000 time_ms=26099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=134 t_us=26299000 time_ms=26299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=26462 tx_dropped=0 rx_dropped=0
+EVENT seq=135 t_us=26499000 time_ms=26499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=136 t_us=26699000 time_ms=26699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=137 t_us=26899000 time_ms=26899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 27
+EVENT seq=138 t_us=27099000 time_ms=27099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=139 t_us=27299000 time_ms=27299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=140 t_us=27499000 time_ms=27499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=141 t_us=27699000 time_ms=27699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=142 t_us=27899000 time_ms=27899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 28
+EVENT seq=143 t_us=28099000 time_ms=28099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=144 t_us=28299000 time_ms=28299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=145 t_us=28499000 time_ms=28499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=146 t_us=28699000 time_ms=28699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=147 t_us=28899000 time_ms=28899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 29
+EVENT seq=148 t_us=29099000 time_ms=29099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=149 t_us=29299000 time_ms=29299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=150 t_us=29499000 time_ms=29499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=151 t_us=29699000 time_ms=29699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=152 t_us=29899000 time_ms=29899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 30
+EVENT seq=153 t_us=30099000 time_ms=30099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=154 t_us=30299000 time_ms=30299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=155 t_us=30499000 time_ms=30499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=156 t_us=30699000 time_ms=30699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=157 t_us=30899000 time_ms=30899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 31
+EVENT seq=158 t_us=31099000 time_ms=31099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=159 t_us=31299000 time_ms=31299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=31464 tx_dropped=0 rx_dropped=0
+EVENT seq=160 t_us=31499000 time_ms=31499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=161 t_us=31699000 time_ms=31699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=162 t_us=31899000 time_ms=31899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 32
+EVENT seq=163 t_us=32099000 time_ms=32099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=164 t_us=32299000 time_ms=32299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=165 t_us=32499000 time_ms=32499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=166 t_us=32699000 time_ms=32699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=167 t_us=32899000 time_ms=32899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 33
+EVENT seq=168 t_us=33099000 time_ms=33099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=169 t_us=33299000 time_ms=33299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=170 t_us=33499000 time_ms=33499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=171 t_us=33699000 time_ms=33699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=172 t_us=33899000 time_ms=33899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 34
+EVENT seq=173 t_us=34099000 time_ms=34099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=174 t_us=34299000 time_ms=34299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=175 t_us=34499000 time_ms=34499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=176 t_us=34699000 time_ms=34699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=177 t_us=34899000 time_ms=34899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 35
+EVENT seq=178 t_us=35099000 time_ms=35099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=179 t_us=35299000 time_ms=35299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=180 t_us=35499000 time_ms=35499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=181 t_us=35699000 time_ms=35699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=182 t_us=35899000 time_ms=35899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 36
+EVENT seq=183 t_us=36099000 time_ms=36099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=184 t_us=36299000 time_ms=36299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=36489 tx_dropped=0 rx_dropped=0
+EVENT seq=185 t_us=36499000 time_ms=36499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=186 t_us=36699000 time_ms=36699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=187 t_us=36899000 time_ms=36899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 37
+EVENT seq=188 t_us=37099000 time_ms=37099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=189 t_us=37299000 time_ms=37299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=190 t_us=37499000 time_ms=37499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=191 t_us=37699000 time_ms=37699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=192 t_us=37899000 time_ms=37899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 38
+EVENT seq=193 t_us=38099000 time_ms=38099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=194 t_us=38299000 time_ms=38299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=195 t_us=38499000 time_ms=38499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=196 t_us=38699000 time_ms=38699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=197 t_us=38899000 time_ms=38899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 39
+EVENT seq=198 t_us=39099000 time_ms=39099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=199 t_us=39299000 time_ms=39299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=200 t_us=39499000 time_ms=39499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=201 t_us=39699000 time_ms=39699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=202 t_us=39899000 time_ms=39899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 40
+EVENT seq=203 t_us=40099000 time_ms=40099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=204 t_us=40299000 time_ms=40299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=205 t_us=40499000 time_ms=40499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=206 t_us=40699000 time_ms=40699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=207 t_us=40899000 time_ms=40899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 41
+EVENT seq=208 t_us=41099000 time_ms=41099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=209 t_us=41299000 time_ms=41299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=210 t_us=41499000 time_ms=41499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=41523 tx_dropped=0 rx_dropped=0
+EVENT seq=211 t_us=41699000 time_ms=41699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=212 t_us=41899000 time_ms=41899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 42
+EVENT seq=213 t_us=42099000 time_ms=42099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=214 t_us=42299000 time_ms=42299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=215 t_us=42499000 time_ms=42499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=216 t_us=42699000 time_ms=42699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=217 t_us=42899000 time_ms=42899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 43
+EVENT seq=218 t_us=43099000 time_ms=43099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=219 t_us=43299000 time_ms=43299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=220 t_us=43499000 time_ms=43499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=221 t_us=43699000 time_ms=43699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=222 t_us=43899000 time_ms=43899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 44
+EVENT seq=223 t_us=44099000 time_ms=44099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=224 t_us=44299000 time_ms=44299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=225 t_us=44499000 time_ms=44499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=226 t_us=44699000 time_ms=44699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=227 t_us=44899000 time_ms=44899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 45
+EVENT seq=228 t_us=45099000 time_ms=45099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=229 t_us=45299000 time_ms=45299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=230 t_us=45499000 time_ms=45499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=231 t_us=45699000 time_ms=45699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=232 t_us=45899000 time_ms=45899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 46
+EVENT seq=233 t_us=46099000 time_ms=46099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=234 t_us=46299000 time_ms=46299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=235 t_us=46499000 time_ms=46499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=46535 tx_dropped=0 rx_dropped=0
+EVENT seq=236 t_us=46699000 time_ms=46699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=237 t_us=46899000 time_ms=46899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 47
+EVENT seq=238 t_us=47099000 time_ms=47099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=239 t_us=47299000 time_ms=47299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=240 t_us=47499000 time_ms=47499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=241 t_us=47699000 time_ms=47699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=242 t_us=47899000 time_ms=47899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 48
+EVENT seq=243 t_us=48099000 time_ms=48099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=244 t_us=48299000 time_ms=48299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=245 t_us=48499000 time_ms=48499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=246 t_us=48699000 time_ms=48699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=247 t_us=48899000 time_ms=48899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 49
+EVENT seq=248 t_us=49099000 time_ms=49099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=249 t_us=49299000 time_ms=49299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=250 t_us=49499000 time_ms=49499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=251 t_us=49699000 time_ms=49699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=252 t_us=49899000 time_ms=49899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 50
+EVENT seq=253 t_us=50099000 time_ms=50099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=254 t_us=50299000 time_ms=50299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=255 t_us=50499000 time_ms=50499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=256 t_us=50699000 time_ms=50699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=257 t_us=50899000 time_ms=50899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 51
+EVENT seq=258 t_us=51099000 time_ms=51099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=259 t_us=51299000 time_ms=51299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=260 t_us=51499000 time_ms=51499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=51582 tx_dropped=0 rx_dropped=0
+EVENT seq=261 t_us=51699000 time_ms=51699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=262 t_us=51899000 time_ms=51899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 52
+EVENT seq=263 t_us=52099000 time_ms=52099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=264 t_us=52299000 time_ms=52299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=265 t_us=52499000 time_ms=52499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=266 t_us=52699000 time_ms=52699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=267 t_us=52899000 time_ms=52899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 53
+EVENT seq=268 t_us=53099000 time_ms=53099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=269 t_us=53299000 time_ms=53299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=270 t_us=53499000 time_ms=53499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=271 t_us=53699000 time_ms=53699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=272 t_us=53899000 time_ms=53899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 54
+EVENT seq=273 t_us=54099000 time_ms=54099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=274 t_us=54299000 time_ms=54299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=275 t_us=54499000 time_ms=54499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=276 t_us=54699000 time_ms=54699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=277 t_us=54899000 time_ms=54899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 55
+EVENT seq=278 t_us=55099000 time_ms=55099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=279 t_us=55299000 time_ms=55299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=280 t_us=55499000 time_ms=55499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=281 t_us=55699000 time_ms=55699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=282 t_us=55899000 time_ms=55899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 56
+EVENT seq=283 t_us=56099000 time_ms=56099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=284 t_us=56299000 time_ms=56299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=285 t_us=56499000 time_ms=56499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=56611 tx_dropped=0 rx_dropped=0
+EVENT seq=286 t_us=56699000 time_ms=56699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=287 t_us=56899000 time_ms=56899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 57
+EVENT seq=288 t_us=57099000 time_ms=57099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=289 t_us=57299000 time_ms=57299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=290 t_us=57499000 time_ms=57499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=291 t_us=57699000 time_ms=57699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=292 t_us=57899000 time_ms=57899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 58
+EVENT seq=293 t_us=58099000 time_ms=58099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=294 t_us=58299000 time_ms=58299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=295 t_us=58499000 time_ms=58499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=296 t_us=58699000 time_ms=58699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=297 t_us=58899000 time_ms=58899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 59
+EVENT seq=298 t_us=59099000 time_ms=59099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=299 t_us=59299000 time_ms=59299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=300 t_us=59499000 time_ms=59499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=301 t_us=59699000 time_ms=59699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=302 t_us=59899000 time_ms=59899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 60
+EVENT seq=303 t_us=60099000 time_ms=60099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=304 t_us=60299000 time_ms=60299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=305 t_us=60499000 time_ms=60499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=306 t_us=60699000 time_ms=60699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=307 t_us=60899000 time_ms=60899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 61
+EVENT seq=308 t_us=61099000 time_ms=61099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=309 t_us=61299000 time_ms=61299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=310 t_us=61499000 time_ms=61499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=61627 tx_dropped=0 rx_dropped=0
+EVENT seq=311 t_us=61699000 time_ms=61699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=312 t_us=61899000 time_ms=61899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 62
+EVENT seq=313 t_us=62099000 time_ms=62099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=314 t_us=62299000 time_ms=62299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=315 t_us=62499000 time_ms=62499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=316 t_us=62699000 time_ms=62699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=317 t_us=62899000 time_ms=62899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 63
+EVENT seq=318 t_us=63099000 time_ms=63099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=319 t_us=63299000 time_ms=63299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=320 t_us=63499000 time_ms=63499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=321 t_us=63699000 time_ms=63699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=322 t_us=63899000 time_ms=63899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 64
+EVENT seq=323 t_us=64099000 time_ms=64099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=324 t_us=64299000 time_ms=64299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=325 t_us=64499000 time_ms=64499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=326 t_us=64699000 time_ms=64699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=327 t_us=64899000 time_ms=64899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 65
+EVENT seq=328 t_us=65099000 time_ms=65099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=329 t_us=65299000 time_ms=65299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=330 t_us=65499000 time_ms=65499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=331 t_us=65699000 time_ms=65699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=332 t_us=65899000 time_ms=65899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 66
+EVENT seq=333 t_us=66099000 time_ms=66099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=334 t_us=66299000 time_ms=66299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=335 t_us=66499000 time_ms=66499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=66673 tx_dropped=0 rx_dropped=0
+EVENT seq=336 t_us=66699000 time_ms=66699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=337 t_us=66899000 time_ms=66899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 67
+EVENT seq=338 t_us=67099000 time_ms=67099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=339 t_us=67299000 time_ms=67299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=340 t_us=67499000 time_ms=67499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=341 t_us=67699000 time_ms=67699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=342 t_us=67899000 time_ms=67899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 68
+EVENT seq=343 t_us=68099000 time_ms=68099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=344 t_us=68299000 time_ms=68299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=345 t_us=68499000 time_ms=68499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=346 t_us=68699000 time_ms=68699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=347 t_us=68899000 time_ms=68899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 69
+EVENT seq=348 t_us=69099000 time_ms=69099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=349 t_us=69299000 time_ms=69299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=350 t_us=69499000 time_ms=69499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=351 t_us=69699000 time_ms=69699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=352 t_us=69899000 time_ms=69899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 70
+EVENT seq=353 t_us=70099000 time_ms=70099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=354 t_us=70299000 time_ms=70299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=355 t_us=70499000 time_ms=70499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=356 t_us=70699000 time_ms=70699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=357 t_us=70899000 time_ms=70899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 71
+EVENT seq=358 t_us=71099000 time_ms=71099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=359 t_us=71299000 time_ms=71299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=360 t_us=71499000 time_ms=71499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=361 t_us=71699000 time_ms=71699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=71723 tx_dropped=0 rx_dropped=0
+EVENT seq=362 t_us=71899000 time_ms=71899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 72
+EVENT seq=363 t_us=72099000 time_ms=72099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=364 t_us=72299000 time_ms=72299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=365 t_us=72499000 time_ms=72499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=366 t_us=72699000 time_ms=72699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=367 t_us=72899000 time_ms=72899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 73
+EVENT seq=368 t_us=73099000 time_ms=73099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=369 t_us=73299000 time_ms=73299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=370 t_us=73499000 time_ms=73499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=371 t_us=73699000 time_ms=73699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=372 t_us=73899000 time_ms=73899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 74
+EVENT seq=373 t_us=74099000 time_ms=74099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=374 t_us=74299000 time_ms=74299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=375 t_us=74499000 time_ms=74499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=376 t_us=74699000 time_ms=74699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=377 t_us=74899000 time_ms=74899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 75
+EVENT seq=378 t_us=75099000 time_ms=75099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=379 t_us=75299000 time_ms=75299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=380 t_us=75499000 time_ms=75499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=381 t_us=75699000 time_ms=75699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=382 t_us=75899000 time_ms=75899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 76
+EVENT seq=383 t_us=76099000 time_ms=76099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=384 t_us=76299000 time_ms=76299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=385 t_us=76499000 time_ms=76499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=386 t_us=76699000 time_ms=76699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=76764 tx_dropped=0 rx_dropped=0
+EVENT seq=387 t_us=76899000 time_ms=76899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 77
+EVENT seq=388 t_us=77099000 time_ms=77099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=389 t_us=77299000 time_ms=77299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=390 t_us=77499000 time_ms=77499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=391 t_us=77699000 time_ms=77699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=392 t_us=77899000 time_ms=77899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 78
+EVENT seq=393 t_us=78099000 time_ms=78099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=394 t_us=78299000 time_ms=78299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=395 t_us=78499000 time_ms=78499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=396 t_us=78699000 time_ms=78699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=397 t_us=78899000 time_ms=78899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 79
+EVENT seq=398 t_us=79099000 time_ms=79099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=399 t_us=79299000 time_ms=79299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=400 t_us=79499000 time_ms=79499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=401 t_us=79699000 time_ms=79699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=402 t_us=79899000 time_ms=79899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 80
+EVENT seq=403 t_us=80099000 time_ms=80099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=404 t_us=80299000 time_ms=80299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=405 t_us=80499000 time_ms=80499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=406 t_us=80699000 time_ms=80699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=407 t_us=80899000 time_ms=80899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 81
+EVENT seq=408 t_us=81099000 time_ms=81099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=409 t_us=81299000 time_ms=81299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=410 t_us=81499000 time_ms=81499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=411 t_us=81699000 time_ms=81699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=81798 tx_dropped=0 rx_dropped=0
+EVENT seq=412 t_us=81899000 time_ms=81899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 82
+EVENT seq=413 t_us=82099000 time_ms=82099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=414 t_us=82299000 time_ms=82299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=415 t_us=82499000 time_ms=82499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=416 t_us=82699000 time_ms=82699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=417 t_us=82899000 time_ms=82899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 83
+EVENT seq=418 t_us=83099000 time_ms=83099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=419 t_us=83299000 time_ms=83299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=420 t_us=83499000 time_ms=83499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=421 t_us=83699000 time_ms=83699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=422 t_us=83899000 time_ms=83899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 84
+EVENT seq=423 t_us=84099000 time_ms=84099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=424 t_us=84299000 time_ms=84299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=425 t_us=84499000 time_ms=84499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=426 t_us=84699000 time_ms=84699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=427 t_us=84899000 time_ms=84899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 85
+EVENT seq=428 t_us=85099000 time_ms=85099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=429 t_us=85299000 time_ms=85299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=430 t_us=85499000 time_ms=85499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=431 t_us=85699000 time_ms=85699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=432 t_us=85899000 time_ms=85899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 86
+EVENT seq=433 t_us=86099000 time_ms=86099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=434 t_us=86299000 time_ms=86299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=435 t_us=86499000 time_ms=86499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=436 t_us=86699000 time_ms=86699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=86842 tx_dropped=0 rx_dropped=0
+EVENT seq=437 t_us=86899000 time_ms=86899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 87
+EVENT seq=438 t_us=87099000 time_ms=87099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=439 t_us=87299000 time_ms=87299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=440 t_us=87499000 time_ms=87499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=441 t_us=87699000 time_ms=87699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=442 t_us=87899000 time_ms=87899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 88
+EVENT seq=443 t_us=88099000 time_ms=88099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=444 t_us=88299000 time_ms=88299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=445 t_us=88499000 time_ms=88499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=446 t_us=88699000 time_ms=88699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=447 t_us=88899000 time_ms=88899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 89
+EVENT seq=448 t_us=89099000 time_ms=89099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=449 t_us=89299000 time_ms=89299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=450 t_us=89499000 time_ms=89499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=451 t_us=89699000 time_ms=89699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=452 t_us=89899000 time_ms=89899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 90
+EVENT seq=453 t_us=90099000 time_ms=90099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=454 t_us=90299000 time_ms=90299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=455 t_us=90499000 time_ms=90499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=456 t_us=90699000 time_ms=90699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=457 t_us=90899000 time_ms=90899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 91
+EVENT seq=458 t_us=91099000 time_ms=91099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=459 t_us=91299000 time_ms=91299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=460 t_us=91499000 time_ms=91499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=461 t_us=91699000 time_ms=91699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=91882 tx_dropped=0 rx_dropped=0
+EVENT seq=462 t_us=91899000 time_ms=91899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 92
+EVENT seq=463 t_us=92099000 time_ms=92099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=464 t_us=92299000 time_ms=92299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=465 t_us=92499000 time_ms=92499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=466 t_us=92699000 time_ms=92699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=467 t_us=92899000 time_ms=92899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 93
+EVENT seq=468 t_us=93099000 time_ms=93099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=469 t_us=93299000 time_ms=93299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=470 t_us=93499000 time_ms=93499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=471 t_us=93699000 time_ms=93699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=472 t_us=93899000 time_ms=93899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 94
+EVENT seq=473 t_us=94099000 time_ms=94099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=474 t_us=94299000 time_ms=94299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=475 t_us=94499000 time_ms=94499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=476 t_us=94699000 time_ms=94699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=477 t_us=94899000 time_ms=94899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 95
+EVENT seq=478 t_us=95099000 time_ms=95099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=479 t_us=95299000 time_ms=95299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=480 t_us=95499000 time_ms=95499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=481 t_us=95699000 time_ms=95699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=482 t_us=95899000 time_ms=95899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 96
+EVENT seq=483 t_us=96099000 time_ms=96099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=484 t_us=96299000 time_ms=96299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=485 t_us=96499000 time_ms=96499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=486 t_us=96699000 time_ms=96699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=487 t_us=96899000 time_ms=96899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=96916 tx_dropped=0 rx_dropped=0
+tick 97
+EVENT seq=488 t_us=97099000 time_ms=97099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=489 t_us=97299000 time_ms=97299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=490 t_us=97499000 time_ms=97499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=491 t_us=97699000 time_ms=97699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=492 t_us=97899000 time_ms=97899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 98
+EVENT seq=493 t_us=98099000 time_ms=98099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=494 t_us=98299000 time_ms=98299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=495 t_us=98499000 time_ms=98499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=496 t_us=98699000 time_ms=98699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=497 t_us=98899000 time_ms=98899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 99
+EVENT seq=498 t_us=99099000 time_ms=99099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=499 t_us=99299000 time_ms=99299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=500 t_us=99499000 time_ms=99499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=501 t_us=99699000 time_ms=99699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=502 t_us=99899000 time_ms=99899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 100
+EVENT seq=503 t_us=100099000 time_ms=100099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=504 t_us=100299000 time_ms=100299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=505 t_us=100499000 time_ms=100499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=506 t_us=100699000 time_ms=100699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=507 t_us=100899000 time_ms=100899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 101
+EVENT seq=508 t_us=101099000 time_ms=101099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=509 t_us=101299000 time_ms=101299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=510 t_us=101499000 time_ms=101499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=511 t_us=101699000 time_ms=101699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=512 t_us=101899000 time_ms=101899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=101942 tx_dropped=0 rx_dropped=0
+tick 102
+EVENT seq=513 t_us=102099000 time_ms=102099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=514 t_us=102299000 time_ms=102299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=515 t_us=102499000 time_ms=102499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=516 t_us=102699000 time_ms=102699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=517 t_us=102899000 time_ms=102899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 103
+EVENT seq=518 t_us=103099000 time_ms=103099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=519 t_us=103299000 time_ms=103299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=520 t_us=103499000 time_ms=103499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=521 t_us=103699000 time_ms=103699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=522 t_us=103899000 time_ms=103899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 104
+EVENT seq=523 t_us=104099000 time_ms=104099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=524 t_us=104299000 time_ms=104299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=525 t_us=104499000 time_ms=104499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=526 t_us=104699000 time_ms=104699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=527 t_us=104899000 time_ms=104899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 105
+EVENT seq=528 t_us=105099000 time_ms=105099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=529 t_us=105299000 time_ms=105299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=530 t_us=105499000 time_ms=105499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=531 t_us=105699000 time_ms=105699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=532 t_us=105899000 time_ms=105899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 106
+EVENT seq=533 t_us=106099000 time_ms=106099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=534 t_us=106299000 time_ms=106299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=535 t_us=106499000 time_ms=106499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=536 t_us=106699000 time_ms=106699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=537 t_us=106899000 time_ms=106899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=106942 tx_dropped=0 rx_dropped=0
+tick 107
+EVENT seq=538 t_us=107099000 time_ms=107099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=539 t_us=107299000 time_ms=107299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=540 t_us=107499000 time_ms=107499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=541 t_us=107699000 time_ms=107699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=542 t_us=107899000 time_ms=107899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 108
+EVENT seq=543 t_us=108099000 time_ms=108099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=544 t_us=108299000 time_ms=108299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=545 t_us=108499000 time_ms=108499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=546 t_us=108699000 time_ms=108699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=547 t_us=108899000 time_ms=108899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 109
+EVENT seq=548 t_us=109099000 time_ms=109099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=549 t_us=109299000 time_ms=109299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=550 t_us=109499000 time_ms=109499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=551 t_us=109699000 time_ms=109699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=552 t_us=109899000 time_ms=109899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 110
+EVENT seq=553 t_us=110099000 time_ms=110099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=554 t_us=110299000 time_ms=110299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=555 t_us=110499000 time_ms=110499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=556 t_us=110699000 time_ms=110699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=557 t_us=110899000 time_ms=110899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 111
+EVENT seq=558 t_us=111099000 time_ms=111099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=559 t_us=111299000 time_ms=111299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=560 t_us=111499000 time_ms=111499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=561 t_us=111699000 time_ms=111699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=562 t_us=111899000 time_ms=111899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=111966 tx_dropped=0 rx_dropped=0
+tick 112
+EVENT seq=563 t_us=112099000 time_ms=112099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=564 t_us=112299000 time_ms=112299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=565 t_us=112499000 time_ms=112499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=566 t_us=112699000 time_ms=112699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=567 t_us=112899000 time_ms=112899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 113
+EVENT seq=568 t_us=113099000 time_ms=113099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=569 t_us=113299000 time_ms=113299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=570 t_us=113499000 time_ms=113499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=571 t_us=113699000 time_ms=113699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=572 t_us=113899000 time_ms=113899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 114
+EVENT seq=573 t_us=114099000 time_ms=114099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=574 t_us=114299000 time_ms=114299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=575 t_us=114519000 time_ms=114519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=576 t_us=114699000 time_ms=114699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=577 t_us=114899000 time_ms=114899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 115
+EVENT seq=578 t_us=115119000 time_ms=115119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=579 t_us=115319000 time_ms=115319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=580 t_us=115519000 time_ms=115519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=581 t_us=115699000 time_ms=115699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=582 t_us=115899000 time_ms=115899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 116
+EVENT seq=583 t_us=116119000 time_ms=116119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=584 t_us=116299000 time_ms=116299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=585 t_us=116519000 time_ms=116519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=586 t_us=116719000 time_ms=116719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=587 t_us=116919000 time_ms=116919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=117007 tx_dropped=0 rx_dropped=0
+tick 117
+EVENT seq=588 t_us=117099000 time_ms=117099 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=589 t_us=117299000 time_ms=117299 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=590 t_us=117499000 time_ms=117499 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=591 t_us=117699000 time_ms=117699 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=592 t_us=117899000 time_ms=117899 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 118
+EVENT seq=593 t_us=118119000 time_ms=118119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=594 t_us=118319000 time_ms=118319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=595 t_us=118519000 time_ms=118519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=596 t_us=118719000 time_ms=118719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=597 t_us=118919000 time_ms=118919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 119
+EVENT seq=598 t_us=119119000 time_ms=119119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=599 t_us=119319000 time_ms=119319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=600 t_us=119519000 time_ms=119519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=601 t_us=119719000 time_ms=119719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=602 t_us=119919000 time_ms=119919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 120
+EVENT seq=603 t_us=120119000 time_ms=120119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=604 t_us=120319000 time_ms=120319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=605 t_us=120519000 time_ms=120519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=606 t_us=120719000 time_ms=120719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=607 t_us=120919000 time_ms=120919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 121
+EVENT seq=608 t_us=121119000 time_ms=121119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=609 t_us=121319000 time_ms=121319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=610 t_us=121519000 time_ms=121519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=611 t_us=121719000 time_ms=121719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=612 t_us=121919000 time_ms=121919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 122
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=122050 tx_dropped=0 rx_dropped=0
+EVENT seq=613 t_us=122119000 time_ms=122119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=614 t_us=122319000 time_ms=122319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=615 t_us=122519000 time_ms=122519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=616 t_us=122719000 time_ms=122719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=617 t_us=122919000 time_ms=122919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 123
+EVENT seq=618 t_us=123119000 time_ms=123119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=619 t_us=123319000 time_ms=123319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=620 t_us=123519000 time_ms=123519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=621 t_us=123719000 time_ms=123719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=622 t_us=123919000 time_ms=123919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 124
+EVENT seq=623 t_us=124119000 time_ms=124119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=624 t_us=124319000 time_ms=124319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=625 t_us=124519000 time_ms=124519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=626 t_us=124719000 time_ms=124719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=627 t_us=124919000 time_ms=124919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 125
+EVENT seq=628 t_us=125119000 time_ms=125119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=629 t_us=125319000 time_ms=125319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=630 t_us=125519000 time_ms=125519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=631 t_us=125719000 time_ms=125719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=632 t_us=125919000 time_ms=125919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 126
+EVENT seq=633 t_us=126119000 time_ms=126119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=634 t_us=126319000 time_ms=126319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=635 t_us=126519000 time_ms=126519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=636 t_us=126719000 time_ms=126719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=637 t_us=126919000 time_ms=126919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 127
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=127066 tx_dropped=0 rx_dropped=0
+EVENT seq=638 t_us=127119000 time_ms=127119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=639 t_us=127319000 time_ms=127319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=640 t_us=127519000 time_ms=127519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=641 t_us=127719000 time_ms=127719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=642 t_us=127919000 time_ms=127919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 128
+EVENT seq=643 t_us=128119000 time_ms=128119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=644 t_us=128319000 time_ms=128319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=645 t_us=128519000 time_ms=128519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=646 t_us=128719000 time_ms=128719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=647 t_us=128919000 time_ms=128919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 129
+EVENT seq=648 t_us=129119000 time_ms=129119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=649 t_us=129319000 time_ms=129319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=650 t_us=129519000 time_ms=129519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=651 t_us=129719000 time_ms=129719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=652 t_us=129919000 time_ms=129919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 130
+EVENT seq=653 t_us=130119000 time_ms=130119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=654 t_us=130319000 time_ms=130319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=655 t_us=130519000 time_ms=130519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=656 t_us=130719000 time_ms=130719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=657 t_us=130919000 time_ms=130919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 131
+EVENT seq=658 t_us=131119000 time_ms=131119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=659 t_us=131319000 time_ms=131319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=660 t_us=131519000 time_ms=131519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=661 t_us=131719000 time_ms=131719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=662 t_us=131919000 time_ms=131919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 132
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=132116 tx_dropped=0 rx_dropped=0
+EVENT seq=663 t_us=132119000 time_ms=132119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=664 t_us=132319000 time_ms=132319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=665 t_us=132519000 time_ms=132519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=666 t_us=132719000 time_ms=132719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=667 t_us=132919000 time_ms=132919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 133
+EVENT seq=668 t_us=133119000 time_ms=133119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=669 t_us=133319000 time_ms=133319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=670 t_us=133519000 time_ms=133519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=671 t_us=133719000 time_ms=133719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=672 t_us=133919000 time_ms=133919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 134
+EVENT seq=673 t_us=134119000 time_ms=134119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=674 t_us=134319000 time_ms=134319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=675 t_us=134519000 time_ms=134519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=676 t_us=134719000 time_ms=134719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=677 t_us=134919000 time_ms=134919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 135
+EVENT seq=678 t_us=135119000 time_ms=135119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=679 t_us=135319000 time_ms=135319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=680 t_us=135519000 time_ms=135519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=681 t_us=135719000 time_ms=135719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=682 t_us=135919000 time_ms=135919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 136
+EVENT seq=683 t_us=136119000 time_ms=136119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=684 t_us=136319000 time_ms=136319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=685 t_us=136519000 time_ms=136519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=686 t_us=136719000 time_ms=136719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=687 t_us=136919000 time_ms=136919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 137
+EVENT seq=688 t_us=137119000 time_ms=137119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=137150 tx_dropped=0 rx_dropped=0
+EVENT seq=689 t_us=137319000 time_ms=137319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=690 t_us=137519000 time_ms=137519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=691 t_us=137719000 time_ms=137719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=692 t_us=137919000 time_ms=137919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 138
+EVENT seq=693 t_us=138119000 time_ms=138119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=694 t_us=138319000 time_ms=138319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=695 t_us=138519000 time_ms=138519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=696 t_us=138719000 time_ms=138719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=697 t_us=138919000 time_ms=138919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 139
+EVENT seq=698 t_us=139119000 time_ms=139119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=699 t_us=139319000 time_ms=139319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=700 t_us=139519000 time_ms=139519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=701 t_us=139719000 time_ms=139719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=702 t_us=139919000 time_ms=139919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 140
+EVENT seq=703 t_us=140119000 time_ms=140119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=704 t_us=140319000 time_ms=140319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=705 t_us=140519000 time_ms=140519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=706 t_us=140719000 time_ms=140719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=707 t_us=140919000 time_ms=140919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 141
+EVENT seq=708 t_us=141119000 time_ms=141119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=709 t_us=141319000 time_ms=141319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=710 t_us=141519000 time_ms=141519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=711 t_us=141719000 time_ms=141719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=712 t_us=141919000 time_ms=141919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 142
+EVENT seq=713 t_us=142119000 time_ms=142119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=142183 tx_dropped=0 rx_dropped=0
+EVENT seq=714 t_us=142319000 time_ms=142319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=715 t_us=142519000 time_ms=142519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=716 t_us=142719000 time_ms=142719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=717 t_us=142919000 time_ms=142919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 143
+EVENT seq=718 t_us=143119000 time_ms=143119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=719 t_us=143319000 time_ms=143319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=720 t_us=143519000 time_ms=143519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=721 t_us=143719000 time_ms=143719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=722 t_us=143919000 time_ms=143919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 144
+EVENT seq=723 t_us=144119000 time_ms=144119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=724 t_us=144319000 time_ms=144319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=725 t_us=144519000 time_ms=144519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=726 t_us=144719000 time_ms=144719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=727 t_us=144919000 time_ms=144919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 145
+EVENT seq=728 t_us=145119000 time_ms=145119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=729 t_us=145319000 time_ms=145319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=730 t_us=145519000 time_ms=145519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=731 t_us=145719000 time_ms=145719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=732 t_us=145919000 time_ms=145919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 146
+EVENT seq=733 t_us=146119000 time_ms=146119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=734 t_us=146319000 time_ms=146319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=735 t_us=146519000 time_ms=146519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=736 t_us=146719000 time_ms=146719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=737 t_us=146919000 time_ms=146919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 147
+EVENT seq=738 t_us=147119000 time_ms=147119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=147225 tx_dropped=0 rx_dropped=0
+EVENT seq=739 t_us=147319000 time_ms=147319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=740 t_us=147519000 time_ms=147519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=741 t_us=147719000 time_ms=147719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=742 t_us=147919000 time_ms=147919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 148
+EVENT seq=743 t_us=148119000 time_ms=148119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=744 t_us=148319000 time_ms=148319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=745 t_us=148519000 time_ms=148519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=746 t_us=148719000 time_ms=148719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=747 t_us=148919000 time_ms=148919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 149
+EVENT seq=748 t_us=149119000 time_ms=149119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=749 t_us=149319000 time_ms=149319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=750 t_us=149519000 time_ms=149519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=751 t_us=149719000 time_ms=149719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=752 t_us=149919000 time_ms=149919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 150
+EVENT seq=753 t_us=150119000 time_ms=150119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=754 t_us=150319000 time_ms=150319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=755 t_us=150519000 time_ms=150519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=756 t_us=150719000 time_ms=150719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=757 t_us=150919000 time_ms=150919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 151
+EVENT seq=758 t_us=151119000 time_ms=151119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=759 t_us=151319000 time_ms=151319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=760 t_us=151519000 time_ms=151519 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=761 t_us=151719000 time_ms=151719 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=762 t_us=151919000 time_ms=151919 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 152
+EVENT seq=763 t_us=152119000 time_ms=152119 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=152274 tx_dropped=0 rx_dropped=0
+EVENT seq=764 t_us=152319000 time_ms=152319 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+METRICS build=lab3obs-3e652ab71d50 t_us=152334000 timer=SysTick clock_resolution_us=1000 load_permille=180 load_max_permille=189
+MEMORY stack_used=1208 stack_reserved=2048 heap_peak=0 tx_peak=1651 rx_peak=20 tx_dropped=0 rx_dropped=0
+UART_ERRORS ring=0 ore=0 other=0
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=764 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+LOG DUMP BEGIN
+STAT name=loop n=1056810 min_us=0 avg_us=135 max_us=26000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=loop_period n=1056810 min_us=0 avg_us=144 max_us=26000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop_period abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=imu_pir n=7614 min_us=0 avg_us=2249 max_us=10000 late_us=10000 missed=0 deadline=0 jitter_min_us=-8000 jitter_max_us=10000
+HIST name=imu_pir abs_jitter_bins_us=100,1000,5000,20000,inf counts=7602,0,9,2,0
+STAT name=adc n=3045 min_us=0 avg_us=200 max_us=1000 late_us=3000 missed=0 deadline=0 jitter_min_us=-3000 jitter_max_us=3000
+HIST name=adc abs_jitter_bins_us=100,1000,5000,20000,inf counts=646,0,2398,0,0
+STAT name=command n=35 min_us=0 avg_us=2771 max_us=16000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=command abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=flash abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=lf_dispatch n=36 min_us=0 avg_us=611 max_us=5000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=lf_dispatch abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=tx_service n=1754 min_us=0 avg_us=427 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=tx_service abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+LOG DUMP END
+EVENT seq=765 t_us=152500000 time_ms=152500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=766 t_us=152700000 time_ms=152700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=767 t_us=152900000 time_ms=152900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 153
+EVENT seq=768 t_us=153100000 time_ms=153100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=769 t_us=153300000 time_ms=153300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=770 t_us=153500000 time_ms=153500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=771 t_us=153700000 time_ms=153700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=772 t_us=153900000 time_ms=153900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 154
+EVENT seq=773 t_us=154100000 time_ms=154100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=774 t_us=154300000 time_ms=154300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=775 t_us=154500000 time_ms=154500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=776 t_us=154700000 time_ms=154700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=777 t_us=154900000 time_ms=154900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 155
+EVENT seq=778 t_us=155100000 time_ms=155100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=779 t_us=155300000 time_ms=155300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=780 t_us=155500000 time_ms=155500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=781 t_us=155700000 time_ms=155700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=782 t_us=155900000 time_ms=155900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 156
+EVENT seq=783 t_us=156100000 time_ms=156100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=784 t_us=156300000 time_ms=156300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=785 t_us=156500000 time_ms=156500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=786 t_us=156700000 time_ms=156700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=787 t_us=156900000 time_ms=156900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 157
+EVENT seq=788 t_us=157100000 time_ms=157100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=789 t_us=157300000 time_ms=157300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=790 t_us=157500000 time_ms=157500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=791 t_us=157700000 time_ms=157700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=792 t_us=157900000 time_ms=157900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 158
+EVENT seq=793 t_us=158100000 time_ms=158100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=794 t_us=158300000 time_ms=158300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=795 t_us=158500000 time_ms=158500 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=796 t_us=158700000 time_ms=158700 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=797 t_us=158900000 time_ms=158900 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 159
+EVENT seq=798 t_us=159100000 time_ms=159100 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=799 t_us=159300000 time_ms=159300 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0

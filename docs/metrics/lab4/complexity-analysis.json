@@ -1,0 +1,222 @@
+{
+  "method": "own production C translation units in Board/Policy/Sensors; generated Core and vendor kernel/HAL excluded; same common modules; physical and nonblank noncomment lines; not a developer-time measurement",
+  "baseline": {
+    "Board/diagnostics.c": {
+      "physical_lines": 50,
+      "nonblank_noncomment_lines": 50,
+      "sha256": "2a04e170d7d92e1bfcf2cd4f705d433e06fe5a0766867e9df87c2839f3c2f4a0"
+    },
+    "Board/log_medium.c": {
+      "physical_lines": 33,
+      "nonblank_noncomment_lines": 33,
+      "sha256": "54fe13a69463af6ceca04ae4a1deabe75d42d3ebf86db9b8b45496acf257fea8"
+    },
+    "Board/imu_bus.c": {
+      "physical_lines": 85,
+      "nonblank_noncomment_lines": 82,
+      "sha256": "4e26f33dee51e5333a185558cfaf4ff3953c6e16cbb9fe7adb2914c0ef131a53"
+    },
+    "Policy/container.c": {
+      "physical_lines": 111,
+      "nonblank_noncomment_lines": 110,
+      "sha256": "4f2ee681ead8da8a83c3a96c3e4745355a2c58fe85ce2867238fbb66f656c408"
+    },
+    "Policy/commands.c": {
+      "physical_lines": 29,
+      "nonblank_noncomment_lines": 28,
+      "sha256": "86541e8c51a3764a8acf84c314db6b195c16f9b03c64ed79d99af2084230de71"
+    },
+    "Policy/custody_log.c": {
+      "physical_lines": 94,
+      "nonblank_noncomment_lines": 92,
+      "sha256": "67aff669801ebca0185f6b8cda3b14b6c0385df55a65aa76326fc26abc76c752"
+    },
+    "Sensors/mpu6050.c": {
+      "physical_lines": 42,
+      "nonblank_noncomment_lines": 41,
+      "sha256": "202969dd6abc28e67f5c81eb7cd10692be001d40c242b78a628ad1995f421b45"
+    },
+    "Sensors/light.c": {
+      "physical_lines": 23,
+      "nonblank_noncomment_lines": 22,
+      "sha256": "a306c1d157e56cc716d1201b27312f87ad4ac74504d84041139b7a1bb256ad0c"
+    },
+    "Board/runtime.c": {
+      "physical_lines": 336,
+      "nonblank_noncomment_lines": 335,
+      "sha256": "5384daa932f5a96e55a9e8381a461d4a010f3f55b9b35d76bd75c01ae49a8148"
+    }
+  },
+  "rtos": {
+    "Board/diagnostics.c": {
+      "physical_lines": 50,
+      "nonblank_noncomment_lines": 50,
+      "sha256": "26c14440c43a7f9e16a08a4562ad83014cbc68a660eed0301977b1fecfa918e2"
+    },
+    "Board/log_medium.c": {
+      "physical_lines": 33,
+      "nonblank_noncomment_lines": 33,
+      "sha256": "54fe13a69463af6ceca04ae4a1deabe75d42d3ebf86db9b8b45496acf257fea8"
+    },
+    "Board/imu_bus.c": {
+      "physical_lines": 85,
+      "nonblank_noncomment_lines": 82,
+      "sha256": "4e26f33dee51e5333a185558cfaf4ff3953c6e16cbb9fe7adb2914c0ef131a53"
+    },
+    "Policy/container.c": {
+      "physical_lines": 111,
+      "nonblank_noncomment_lines": 110,
+      "sha256": "4f2ee681ead8da8a83c3a96c3e4745355a2c58fe85ce2867238fbb66f656c408"
+    },
+    "Policy/commands.c": {
+      "physical_lines": 29,
+      "nonblank_noncomment_lines": 28,
+      "sha256": "86541e8c51a3764a8acf84c314db6b195c16f9b03c64ed79d99af2084230de71"
+    },
+    "Policy/custody_log.c": {
+      "physical_lines": 94,
+      "nonblank_noncomment_lines": 92,
+      "sha256": "67aff669801ebca0185f6b8cda3b14b6c0385df55a65aa76326fc26abc76c752"
+    },
+    "Sensors/mpu6050.c": {
+      "physical_lines": 42,
+      "nonblank_noncomment_lines": 41,
+      "sha256": "202969dd6abc28e67f5c81eb7cd10692be001d40c242b78a628ad1995f421b45"
+    },
+    "Sensors/light.c": {
+      "physical_lines": 23,
+      "nonblank_noncomment_lines": 22,
+      "sha256": "a306c1d157e56cc716d1201b27312f87ad4ac74504d84041139b7a1bb256ad0c"
+    },
+    "Board/runtime_rtos.c": {
+      "physical_lines": 393,
+      "nonblank_noncomment_lines": 391,
+      "sha256": "c9cdf659788e883e4cc28d1298919ad0511059d79ae3a5d477f37bef8da1ef20"
+    },
+    "Board/rtos_support.c": {
+      "physical_lines": 81,
+      "nonblank_noncomment_lines": 77,
+      "sha256": "875b5393edfb19986f4163f5bbd0a633a15b94f6e1d989bf844a983a30b6b6e1"
+    },
+    "Board/integer_format.c": {
+      "physical_lines": 40,
+      "nonblank_noncomment_lines": 40,
+      "sha256": "2b89544a20b4de97c2489db8abe2c337a301ef7d15acdb0c5a4612705f8f7443"
+    }
+  },
+  "baseline_total": {
+    "physical_lines": 803,
+    "nonblank_noncomment_lines": 793
+  },
+  "rtos_total": {
+    "physical_lines": 981,
+    "nonblank_noncomment_lines": 966
+  },
+  "policy_unchanged": true,
+  "mode_count": 2,
+  "event_kind_count": 8,
+  "policy_timer_count": 5,
+  "add_consumer_review": {
+    "experiment": "telemetry-consumer/comparison.json",
+    "same_source_consumer_in_both": true,
+    "existing_adapter_files_changed_each": 1,
+    "added_adapter_lines_each": 2,
+    "sensor_control_files_changed_each": 0,
+    "baseline_host_events": 9,
+    "RTOS_runtime": "unavailable at fullproduct ARMlink",
+    "verdict": "fewer sensor/control changes notshown;0vs0"
+  },
+  "observed_baseline": {
+    "Board/diagnostics.c": {
+      "physical_lines": 50,
+      "nonblank_noncomment_lines": 50,
+      "sha256": "2a04e170d7d92e1bfcf2cd4f705d433e06fe5a0766867e9df87c2839f3c2f4a0"
+    },
+    "Board/log_medium.c": {
+      "physical_lines": 33,
+      "nonblank_noncomment_lines": 33,
+      "sha256": "54fe13a69463af6ceca04ae4a1deabe75d42d3ebf86db9b8b45496acf257fea8"
+    },
+    "Board/imu_bus.c": {
+      "physical_lines": 85,
+      "nonblank_noncomment_lines": 82,
+      "sha256": "4e26f33dee51e5333a185558cfaf4ff3953c6e16cbb9fe7adb2914c0ef131a53"
+    },
+    "Policy/container.c": {
+      "physical_lines": 111,
+      "nonblank_noncomment_lines": 110,
+      "sha256": "4f2ee681ead8da8a83c3a96c3e4745355a2c58fe85ce2867238fbb66f656c408"
+    },
+    "Policy/commands.c": {
+      "physical_lines": 29,
+      "nonblank_noncomment_lines": 28,
+      "sha256": "86541e8c51a3764a8acf84c314db6b195c16f9b03c64ed79d99af2084230de71"
+    },
+    "Policy/custody_log.c": {
+      "physical_lines": 94,
+      "nonblank_noncomment_lines": 92,
+      "sha256": "67aff669801ebca0185f6b8cda3b14b6c0385df55a65aa76326fc26abc76c752"
+    },
+    "Sensors/mpu6050.c": {
+      "physical_lines": 42,
+      "nonblank_noncomment_lines": 41,
+      "sha256": "202969dd6abc28e67f5c81eb7cd10692be001d40c242b78a628ad1995f421b45"
+    },
+    "Sensors/light.c": {
+      "physical_lines": 23,
+      "nonblank_noncomment_lines": 22,
+      "sha256": "a306c1d157e56cc716d1201b27312f87ad4ac74504d84041139b7a1bb256ad0c"
+    },
+    "Board/runtime.c": {
+      "physical_lines": 339,
+      "nonblank_noncomment_lines": 338,
+      "sha256": "3e652ab71d504a52f9f6ecb22daa66d24365eb13773532ba15e073356ac4bfc7"
+    }
+  },
+  "observed_baseline_totals": {
+    "physical_lines": 806,
+    "nonblank_noncomment_lines": 796
+  },
+  "state_inventory": {
+    "scope": "same own Policy/container.h; volatile control flags/cursors exclude diagnostic counters and payload arrays",
+    "baseline": {
+      "product_modes": 2,
+      "event_kinds": 8,
+      "policy_timers": 5,
+      "volatile_control": [
+        "rx_head",
+        "rx_tail",
+        "tx_busy"
+      ]
+    },
+    "rtos": {
+      "product_modes": 2,
+      "event_kinds": 8,
+      "policy_timers": 5,
+      "volatile_control": [
+        "rx_head",
+        "rx_tail",
+        "tx_busy",
+        "calibration_pending",
+        "cs_scheduler_running"
+      ],
+      "kernel_objects": [
+        "policy_mutex",
+        "deliveries_queue",
+        "io_notification"
+      ]
+    },
+    "UART_ISR_written_control_fields": {
+      "baseline": [
+        "rx_head",
+        "tx_busy"
+      ],
+      "rtos": [
+        "rx_head",
+        "tx_busy"
+      ],
+      "excluded": "payload arrays and diagnostic counters; broader declaredvolatile inventory is a different metric"
+    }
+  },
+  "telemetry_experiment": "private/telemetry-consumer-experiment/comparison.json"
+}

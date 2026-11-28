@@ -24,6 +24,7 @@
 
 #include <stdio.h>
 #include "../../Board/runtime.h"
+#include "../../Board/rtos_support.h"
 #include "../../Board/diagnostics.h"
 
 /* USER CODE END Includes */
@@ -109,7 +110,12 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  cs_runtime_start();
+#ifdef CS_BENCH
+  extern void cs_bench_start(void);
+  cs_bench_start();
+#else
+  cs_rtos_start();
+#endif
 
   /* USER CODE END 2 */
 

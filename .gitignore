@@ -13,3 +13,8 @@ firmware/build-id.txt
 /docs/metrics/lab3-build/firmware.elf
 /docs/metrics/lab3-build/firmware.hex
 /tools/scenarios/*/current-run.vcd
+
+# Generated experiment builds
+firmware/build-*/
+firmware/lab3/build/
+demo-current.vcd

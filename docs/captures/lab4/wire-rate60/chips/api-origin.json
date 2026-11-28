@@ -1,0 +1,6 @@
+{
+  "library": "official Wokwi Chips C API header; standard common library only",
+  "upstream": "https://wokwi.com/api/chips/wokwi-api.h",
+  "sha256": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+  "fresh_fetch": "Python3.9 TLS protocol failed; Python3.13 received403; no TLS/auth bypass"
+}

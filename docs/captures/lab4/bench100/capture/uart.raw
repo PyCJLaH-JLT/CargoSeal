@@ -1,0 +1,130 @@
+BOOT CargoSeal_OS build=002205c5-aca362dcbc6b
+BENCH START tick_hz=100 mode=1
+SWITCH i=0 wait_ms=0
+SWITCH i=1 wait_ms=0
+SWITCH i=2 wait_ms=0
+SWITCH i=3 wait_ms=0
+SWITCH i=4 wait_ms=0
+SWITCH i=5 wait_ms=0
+SWITCH i=6 wait_ms=0
+SWITCH i=7 wait_ms=0
+SWITCH i=8 wait_ms=0
+SWITCH i=9 wait_ms=0
+SWITCH i=10 wait_ms=0
+SWITCH i=11 wait_ms=0
+SWITCH i=12 wait_ms=0
+SWITCH i=13 wait_ms=0
+SWITCH i=14 wait_ms=0
+SWITCH i=15 wait_ms=1
+SWITCH i=16 wait_ms=0
+SWITCH i=17 wait_ms=1
+SWITCH i=18 wait_ms=0
+SWITCH i=19 wait_ms=0
+SWITCH i=20 wait_ms=0
+SWITCH i=21 wait_ms=0
+SWITCH i=22 wait_ms=0
+SWITCH i=23 wait_ms=0
+SWITCH i=24 wait_ms=0
+SWITCH i=25 wait_ms=0
+SWITCH i=26 wait_ms=0
+SWITCH i=27 wait_ms=0
+SWITCH i=28 wait_ms=0
+SWITCH i=29 wait_ms=0
+SWITCH i=30 wait_ms=0
+SWITCH i=31 wait_ms=0
+ISR_SWITCH i=0 wait_ms=0
+ISR_SWITCH i=1 wait_ms=0
+ISR_SWITCH i=2 wait_ms=0
+ISR_SWITCH i=3 wait_ms=0
+ISR_SWITCH i=4 wait_ms=0
+ISR_SWITCH i=5 wait_ms=0
+ISR_SWITCH i=6 wait_ms=0
+ISR_SWITCH i=7 wait_ms=0
+ISR_SWITCH i=8 wait_ms=0
+ISR_SWITCH i=9 wait_ms=0
+ISR_SWITCH i=10 wait_ms=0
+ISR_SWITCH i=11 wait_ms=0
+ISR_SWITCH i=12 wait_ms=0
+ISR_SWITCH i=13 wait_ms=0
+ISR_SWITCH i=14 wait_ms=0
+ISR_SWITCH i=15 wait_ms=0
+ISR_SWITCH i=16 wait_ms=0
+ISR_SWITCH i=17 wait_ms=0
+ISR_SWITCH i=18 wait_ms=0
+ISR_SWITCH i=19 wait_ms=0
+ISR_SWITCH i=20 wait_ms=0
+ISR_SWITCH i=21 wait_ms=0
+ISR_SWITCH i=22 wait_ms=0
+ISR_SWITCH i=23 wait_ms=0
+ISR_SWITCH i=24 wait_ms=0
+ISR_SWITCH i=25 wait_ms=0
+ISR_SWITCH i=26 wait_ms=0
+ISR_SWITCH i=27 wait_ms=0
+ISR_SWITCH i=28 wait_ms=0
+ISR_SWITCH i=29 wait_ms=0
+ISR_SWITCH i=30 wait_ms=0
+ISR_SWITCH i=31 wait_ms=0
+INVERSION binary=0 i=0 wait_ms=20
+INVERSION binary=0 i=1 wait_ms=20
+INVERSION binary=0 i=2 wait_ms=20
+INVERSION binary=0 i=3 wait_ms=20
+INVERSION binary=0 i=4 wait_ms=20
+INVERSION binary=0 i=5 wait_ms=20
+INVERSION binary=0 i=6 wait_ms=20
+INVERSION binary=0 i=7 wait_ms=20
+INVERSION binary=0 i=8 wait_ms=20
+INVERSION binary=0 i=9 wait_ms=20
+INVERSION binary=0 i=10 wait_ms=20
+INVERSION binary=0 i=11 wait_ms=21
+INVERSION binary=0 i=12 wait_ms=21
+INVERSION binary=0 i=13 wait_ms=21
+INVERSION binary=0 i=14 wait_ms=21
+INVERSION binary=0 i=15 wait_ms=21
+INVERSION binary=0 i=16 wait_ms=21
+INVERSION binary=0 i=17 wait_ms=21
+INVERSION binary=0 i=18 wait_ms=21
+INVERSION binary=0 i=19 wait_ms=21
+INVERSION binary=0 i=20 wait_ms=21
+INVERSION binary=0 i=21 wait_ms=21
+INVERSION binary=0 i=22 wait_ms=21
+INVERSION binary=0 i=23 wait_ms=21
+INVERSION binary=0 i=24 wait_ms=21
+INVERSION binary=0 i=25 wait_ms=21
+INVERSION binary=0 i=26 wait_ms=21
+INVERSION binary=0 i=27 wait_ms=21
+INVERSION binary=0 i=28 wait_ms=21
+INVERSION binary=0 i=29 wait_ms=21
+INVERSION binary=1 i=0 wait_ms=51
+INVERSION binary=1 i=1 wait_ms=50
+INVERSION binary=1 i=2 wait_ms=50
+INVERSION binary=1 i=3 wait_ms=50
+INVERSION binary=1 i=4 wait_ms=50
+INVERSION binary=1 i=5 wait_ms=50
+INVERSION binary=1 i=6 wait_ms=50
+INVERSION binary=1 i=7 wait_ms=50
+INVERSION binary=1 i=8 wait_ms=50
+INVERSION binary=1 i=9 wait_ms=50
+INVERSION binary=1 i=10 wait_ms=50
+INVERSION binary=1 i=11 wait_ms=50
+INVERSION binary=1 i=12 wait_ms=50
+INVERSION binary=1 i=13 wait_ms=50
+INVERSION binary=1 i=14 wait_ms=50
+INVERSION binary=1 i=15 wait_ms=50
+INVERSION binary=1 i=16 wait_ms=50
+INVERSION binary=1 i=17 wait_ms=50
+INVERSION binary=1 i=18 wait_ms=50
+INVERSION binary=1 i=19 wait_ms=50
+INVERSION binary=1 i=20 wait_ms=50
+INVERSION binary=1 i=21 wait_ms=50
+INVERSION binary=1 i=22 wait_ms=50
+INVERSION binary=1 i=23 wait_ms=50
+INVERSION binary=1 i=24 wait_ms=50
+INVERSION binary=1 i=25 wait_ms=50
+INVERSION binary=1 i=26 wait_ms=50
+INVERSION binary=1 i=27 wait_ms=50
+INVERSION binary=1 i=28 wait_ms=50
+INVERSION binary=1 i=29 wait_ms=50
+STARVE lower_during=0 idle_delta_ms=0 lower_recovery=11
+QUEUE attempts=64 sent=4 dropped=60 received=4 timeout_ticks=0
+STACK coordinator_free=1044 high_free=628 medium_free=412 low_free=628 msp_used=240 heap_free=0 heap_min=0
+BENCH COMPLETE t_ms=4138

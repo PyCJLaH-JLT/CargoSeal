@@ -1,0 +1,33 @@
+{
+  "scope": "same simple telemetry observer: count accepted events, no new scheduling requirement or wire format; evaluated in source copies only",
+  "result": {
+    "baseline": {
+      "existing_files_changed": 1,
+      "added_lines_in_adapter": 2,
+      "sensor_files_changed": 0,
+      "policy_files_changed": 0,
+      "new_files": 2,
+      "consumer_source_sha256": "6573624ad30b3c7c65c562ba0c6b5df31f274eb3de681be946ea880dff58ab2c",
+      "insertion": "event sink",
+      "execution": "host regression for baseline; RTOS production integration remains failed at ARM link"
+    },
+    "rtos": {
+      "existing_files_changed": 1,
+      "added_lines_in_adapter": 2,
+      "sensor_files_changed": 0,
+      "policy_files_changed": 0,
+      "new_files": 2,
+      "consumer_source_sha256": "6573624ad30b3c7c65c562ba0c6b5df31f274eb3de681be946ea880dff58ab2c",
+      "insertion": "single io delivery sink",
+      "execution": "host regression for baseline; RTOS production integration remains failed at ARM link"
+    }
+  },
+  "static_verdict": "predicted fewer changes in sensor/control is not shown: both0; both adapters1file+2lines",
+  "limit": "RTOS consumer runtime comparison cannot pass without linked full product",
+  "baseline_regression": {
+    "passed": true,
+    "accepted_events": 9,
+    "evidence": "test.log",
+    "scope": "actual modified baremetal adapter with same own regression tests; RTOS observer source insertion reviewed, full runtime remains unexecutable"
+  }
+}

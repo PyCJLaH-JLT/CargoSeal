@@ -27,7 +27,7 @@ extern uint8_t _estack;
 extern uint32_t _Min_Stack_Size;
 void cs_perf_init(void)
 {
-    GPIO_InitTypeDef pins={0};pins.Pin=GPIO_PIN_6|GPIO_PIN_7|GPIO_PIN_8;
+    GPIO_InitTypeDef pins={0};pins.Pin=GPIO_PIN_6|GPIO_PIN_7|GPIO_PIN_8|GPIO_PIN_9|GPIO_PIN_10;
     pins.Mode=GPIO_MODE_OUTPUT_PP;pins.Pull=GPIO_NOPULL;pins.Speed=GPIO_SPEED_FREQ_HIGH;
     HAL_GPIO_Init(GPIOA,&pins);
 }

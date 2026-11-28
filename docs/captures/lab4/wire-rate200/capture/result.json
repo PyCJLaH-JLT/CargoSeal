@@ -1,0 +1,47 @@
+{
+  "started_utc": "2026-11-17T15:34:29.765848+00:00",
+  "finished_utc": "2026-11-17T15:35:29.279915+00:00",
+  "collector_sha256": "9130bbe17ce80e4796f7592cf016a727fe5715c1a95bc85626a58ec33b291098",
+  "passive_fixture_input": true,
+  "scenario": "rate",
+  "valid": true,
+  "error": null,
+  "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "stand_identity": {
+    "variant": "wire-rate200",
+    "build_id": "lab3obs-3e652ab71d50",
+    "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "files": {
+      "diagram.json": "c5510ff052d537feb87c66f24b8426f0a28320bda11773eed195c075fde15558",
+      "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+      "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+      "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+      "wokwi.toml": "9fb924187738a71c3c3fdcd119f33af694df31df47f888c3a6a908adddd60c30",
+      "chips/api-origin.json": "88181e9d58d749c8475c6190ff41da920ae98d8767d1bff67e3bcb8b72c03a0a",
+      "chips/uart.chip.json": "3457261cfe56639dba2f6268066baf94c1a890e9a83bea2882eae28f8ce47d9d",
+      "chips/uart.chip.wasm": "076a93c5975060423191ea8b80ea65178bdd8f89e2d59ce372a99b1e58ab3f81",
+      "chips/wokwi-api.h": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+      "chips/uart.c": "1c4d0d327c7d879da938e1198c9a072d4510cd2c1114fa13cd2418a35a6b6984",
+      ".vscode/settings.json": "cc3d1c87558363d610f08cf27723a3dd033d81d180da2487ce198141c50df557"
+    },
+    "source": "firmware/lab3-observed",
+    "source_changes_from_measured_lab3": [
+      "build-id.txt",
+      "Board/runtime.c"
+    ],
+    "executed": false,
+    "input_rate_hz": 200,
+    "purpose": "model-clock UART input at115200:initialSTATS1s; periodicSTATUS2..34s; finalSTATS34s; passivehostcollector; unusedRXpin avoids knownNO_PIN defect",
+    "fixture_revision": "finalStatsDeferred500ms"
+  },
+  "requested_mcu_ms": 30000,
+  "first_mcu_ms": 2002,
+  "last_mcu_ms": 32009,
+  "continuous_mcu_ms": 30007,
+  "status_count": 1741,
+  "boot_rows_seen": 1,
+  "fatal_rows_seen": 0,
+  "host_seconds": 59.51379654201446,
+  "raw_sha256": "0f8e5633dfc5af180636a8501afa0dba47216bd4a91bda19160abae594f0852a",
+  "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+}

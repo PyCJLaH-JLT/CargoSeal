@@ -1,0 +1,4 @@
+BOOT CargoSeal_OS build=002205c5-aca362dcbc6b
+BENCH START tick_hz=1000 mode=4
+HEAP before=0 request_task_stack_bytes=1024
+FATAL malloc_failed

@@ -1,0 +1,265 @@
+{
+  "raw_sha256": "2ea6d967a536c5fb2c12991abe0d3d0e719a18b3ec1495f024911e2757f5d6bc",
+  "event_counts": {
+    "NEARBY": 106
+  },
+  "last_stats": {
+    "loop": {
+      "n": 151251,
+      "min_us": 0,
+      "avg_us": 218,
+      "max_us": 25000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "loop_period": {
+      "n": 151251,
+      "min_us": 0,
+      "avg_us": 227,
+      "max_us": 25000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "imu_pir": {
+      "n": 1721,
+      "min_us": 2000,
+      "avg_us": 2934,
+      "max_us": 6000,
+      "late_us": 20000,
+      "missed": 1,
+      "deadline": 0,
+      "jitter_min_us": -3000,
+      "jitter_max_us": 20000
+    },
+    "adc": {
+      "n": 689,
+      "min_us": 0,
+      "avg_us": 114,
+      "max_us": 1000,
+      "late_us": 6000,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": -6000,
+      "jitter_max_us": 6000
+    },
+    "command": {
+      "n": 2562,
+      "min_us": 2000,
+      "avg_us": 2798,
+      "max_us": 17000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "flash": {
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "lf_dispatch": {
+      "n": 2563,
+      "min_us": 0,
+      "avg_us": 387,
+      "max_us": 4000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    },
+    "tx_service": {
+      "n": 2362,
+      "min_us": 0,
+      "avg_us": 325,
+      "max_us": 1000,
+      "late_us": 0,
+      "missed": 0,
+      "deadline": 0,
+      "jitter_min_us": 0,
+      "jitter_max_us": 0
+    }
+  },
+  "last_memory": {
+    "stack_used": 1208,
+    "stack_reserved": 2048,
+    "heap_peak": 0,
+    "tx_peak": 2047,
+    "rx_peak": 11,
+    "tx_dropped": 624,
+    "rx_dropped": 0
+  },
+  "last_metrics": {
+    "build": "lab3obs-3e652ab71d50",
+    "t_us": 34498000,
+    "timer": "SysTick",
+    "clock_resolution_us": 1000,
+    "load_permille": 428,
+    "load_max_permille": 447
+  },
+  "last_uart_errors": {
+    "ring": 0,
+    "ore": 0,
+    "other": 0
+  },
+  "last_log": {
+    "boot": 1,
+    "valid": 0,
+    "damaged": 102,
+    "next": 102,
+    "capacity": 102,
+    "pending": 0,
+    "committed": 0,
+    "dropped": 172,
+    "failed": 0,
+    "failures": 0,
+    "full": 1
+  },
+  "faults": 0,
+  "recoveries": 0,
+  "collector": {
+    "started_utc": "2026-11-17T15:26:34.014108+00:00",
+    "finished_utc": "2026-11-17T15:27:31.586082+00:00",
+    "collector_sha256": "9130bbe17ce80e4796f7592cf016a727fe5715c1a95bc85626a58ec33b291098",
+    "passive_fixture_input": true,
+    "scenario": "rate",
+    "valid": true,
+    "error": null,
+    "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "stand_identity": {
+      "variant": "wire-rate80-fix2",
+      "build_id": "lab3obs-3e652ab71d50",
+      "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+      "files": {
+        "diagram.json": "c2414f570f14570f8bb44d590ce2fcebf4554a818e34656589d77945daad8ad2",
+        "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+        "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+        "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+        "wokwi.toml": "9fb924187738a71c3c3fdcd119f33af694df31df47f888c3a6a908adddd60c30",
+        "chips/api-origin.json": "88181e9d58d749c8475c6190ff41da920ae98d8767d1bff67e3bcb8b72c03a0a",
+        "chips/uart.chip.json": "3457261cfe56639dba2f6268066baf94c1a890e9a83bea2882eae28f8ce47d9d",
+        "chips/uart.chip.wasm": "076a93c5975060423191ea8b80ea65178bdd8f89e2d59ce372a99b1e58ab3f81",
+        "chips/wokwi-api.h": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+        "chips/uart.c": "1c4d0d327c7d879da938e1198c9a072d4510cd2c1114fa13cd2418a35a6b6984",
+        ".vscode/settings.json": "cc3d1c87558363d610f08cf27723a3dd033d81d180da2487ce198141c50df557"
+      },
+      "source": "firmware/lab3-observed",
+      "source_changes_from_measured_lab3": [
+        "build-id.txt",
+        "Board/runtime.c"
+      ],
+      "executed": false,
+      "input_rate_hz": 80,
+      "purpose": "model-clock UART input at115200:initialSTATS1s; periodicSTATUS2..34s; finalSTATS34s; passivehostcollector; unusedRXpin avoids knownNO_PIN defect",
+      "fixture_revision": "finalStatsDeferred500ms"
+    },
+    "requested_mcu_ms": 30000,
+    "first_mcu_ms": 2009,
+    "last_mcu_ms": 32010,
+    "continuous_mcu_ms": 30001,
+    "status_count": 1904,
+    "boot_rows_seen": 1,
+    "fatal_rows_seen": 0,
+    "host_seconds": 57.57028645899845,
+    "raw_sha256": "2ea6d967a536c5fb2c12991abe0d3d0e719a18b3ec1495f024911e2757f5d6bc",
+    "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+  },
+  "vcd": {
+    "sha256": "67cfc64682d7a3a0e6651776231293da5bc811865b80e05fa5a76008f0b6437f",
+    "end_ns": 224600000000,
+    "metrics": {
+      "ADC_MARK": {
+        "width_us": {
+          "n": 4492,
+          "min": 89.925,
+          "avg": 105.66974621549421,
+          "max": 774.925,
+          "p99": 130.55
+        },
+        "period_us": {
+          "n": 4491,
+          "min": 43534.525,
+          "avg": 49999.298452460476,
+          "max": 56780.75,
+          "p99": 52979.0
+        },
+        "jitter_us": {
+          "n": 4491,
+          "min": -6465.4749999999985,
+          "avg": -0.7015475395230105,
+          "max": 6780.75,
+          "p99": 2979.0
+        },
+        "intervals_over_2T": 0
+      },
+      "IMU_MARK": {
+        "width_us": {
+          "n": 11225,
+          "min": 2764.7,
+          "avg": 3076.185846325167,
+          "max": 6088.625,
+          "p99": 6013.775
+        },
+        "period_us": {
+          "n": 11224,
+          "min": 16157.6,
+          "avg": 20003.1482448325,
+          "max": 40567.425,
+          "p99": 22880.775
+        },
+        "jitter_us": {
+          "n": 11224,
+          "min": -3842.3999999999996,
+          "avg": 3.1482448325017995,
+          "max": 20567.425000000003,
+          "p99": 2880.7750000000015
+        },
+        "intervals_over_2T": 1
+      },
+      "FLASH_MARK": {
+        "width_us": {
+          "n": 0,
+          "min": null,
+          "avg": null,
+          "max": null,
+          "p99": null
+        },
+        "period_us": {
+          "n": 0,
+          "min": null,
+          "avg": null,
+          "max": null,
+          "p99": null
+        }
+      },
+      "pir_to_event_complete_us": {
+        "n": 1032,
+        "min": 17802.097222221375,
+        "avg": 25147.220157733005,
+        "max": 163479.33055555535,
+        "p99": 34722.84166666794
+      },
+      "delimiter_to_complete_us": {
+        "n": 2217,
+        "min": 15214.72222222209,
+        "avg": 11820464.481110608,
+        "max": 194803166.91944447,
+        "p99": 173078190.51944447
+      }
+    },
+    "method": "same owner Lab3 decoder and nearest-prior-PIR-edge/end-of-UART estimate; FIFO command pairing cannot establish per-command latency under losses"
+  }
+}

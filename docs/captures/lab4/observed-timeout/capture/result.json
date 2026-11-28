@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-11-17T15:50:28.844825+00:00",
+  "finished_utc": "2026-11-17T15:53:25.704434+00:00",
+  "collector_sha256": "39da103b9890ca3c2781101ac8bfd542a5adb02d22a039237e7fe83cc6bc8ef9",
+  "passive_fixture_input": false,
+  "scenario": "timeout",
+  "valid": true,
+  "error": null,
+  "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "stand_identity": {
+    "variant": "observed-timeout",
+    "build_id": "lab3obs-3e652ab71d50",
+    "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "files": {
+      "diagram.json": "b9668f66f9fba5551af43568c3104d71fe0e3569f9d058995941b4b79b92f33f",
+      "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+      "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+      "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+      "wokwi.toml": "9da42b746980ea58d5a112d70f0f4f64049e583cf0d3e57c3db5ebc95a181457",
+      "chips/api-origin.json": "88181e9d58d749c8475c6190ff41da920ae98d8767d1bff67e3bcb8b72c03a0a",
+      "chips/sda.c": "ef78653f9ed4d1b5570ed310af1ee8e521416b59fd04898908b3c1eb90d8a93c",
+      "chips/sda.chip.json": "4b73ef7a17f68ce52d6ac89e6a8a6d59b6a8cfcb04eb619aaefd719a3ab43df2",
+      "chips/sda.chip.wasm": "0cdf9cc94a2f53948e4ea402b347e1d02168516e158315dc69bc5fdd65568959",
+      "chips/compiler-correction.json": "630be5014257f5492df071bfd59f369b54196af16994491daece431679b1991c",
+      "chips/wokwi-api.h": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+      ".vscode/settings.json": "cc3d1c87558363d610f08cf27723a3dd033d81d180da2487ce198141c50df557"
+    },
+    "source": "firmware/lab3-observed",
+    "source_changes_from_measured_lab3": [
+      "build-id.txt",
+      "Board/runtime.c"
+    ],
+    "executed": false,
+    "purpose": "independent open-drain SDA force:30episodes, LOW10..12s then release2s; until128s; other product inputs unchanged"
+  },
+  "requested_mcu_ms": 150000,
+  "first_mcu_ms": 309,
+  "last_mcu_ms": 152001,
+  "continuous_mcu_ms": 151692,
+  "status_count": 32,
+  "boot_rows_seen": 1,
+  "fatal_rows_seen": 0,
+  "host_seconds": 176.85886066700914,
+  "raw_sha256": "decde0b45d5d36c87640c187224e0c0861d8561a79abc29c95d559de420c20df",
+  "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+}

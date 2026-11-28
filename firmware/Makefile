@@ -22,21 +22,27 @@ TARGET = firmware
 # debug build?
 DEBUG = 1
 # optimization
-OPT = -Os -flto
+OPT = -Os -flto -fno-math-errno
 
 
 #######################################
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build
 
 ######################################
 # source
 ######################################
 # C sources
 C_SOURCES =  \
-Board/runtime.c \
+Board/runtime_rtos.c \
+Board/rtos_support.c \
+Board/integer_format.c \
+Middlewares/FreeRTOS/tasks.c \
+Middlewares/FreeRTOS/queue.c \
+Middlewares/FreeRTOS/list.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c \
 Board/diagnostics.c \
 Board/log_medium.c \
 Board/imu_bus.c \
@@ -69,6 +75,11 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifdef BENCH
+C_SOURCES += Board/rtos_bench.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+override EXTRA_DEFS += -DCS_BENCH=$(BENCH) -DCS_HEAP_BYTES=128
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -115,7 +126,7 @@ MCU = $(CPU) -mthumb $(FPU) $(FLOAT-ABI)
 AS_DEFS = 
 
 # C defines
-C_DEFS =  \
+C_DEFS = $(EXTRA_DEFS) \
 -DUSE_HAL_DRIVER \
 -DSTM32C031xx
 
@@ -126,6 +137,9 @@ AS_INCLUDES =
 # C includes
 C_INCLUDES =  \
 -ICore/Inc \
+-IBoard \
+-IMiddlewares/FreeRTOS/include \
+-IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \
 -IDrivers/STM32C0xx_HAL_Driver/Inc \
 -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy \
 -IDrivers/CMSIS/Device/ST/STM32C0xx/Include \
@@ -174,7 +188,7 @@ OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
 $(BUILD_DIR)/%.o: %.c Makefile build-id.txt | $(BUILD_DIR)
-	$(CC) -c $(CFLAGS) $(if $(filter Drivers/%,$<),,$(OWN_FLAGS)) $< -o $@
+	$(CC) -c $(CFLAGS) $(if $(filter Drivers/% Middlewares/%,$<),,$(OWN_FLAGS)) $< -o $@
 
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@

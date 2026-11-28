@@ -1,0 +1,6 @@
+{
+  "observed_failure": "wasm-ld unable to find -lc in existing public builder image",
+  "different_hypothesis": "this timer/GPIO-only fixture has no libc references; compile freestanding instead of changing C logic or installing SDK",
+  "direct_verification": "shared-wrapper direct -nostdlib compile exit0, sda-proof.chip.wasm exists",
+  "fix": "persist freestanding flags, import-memory and export-table; no MCU firmware changes"
+}

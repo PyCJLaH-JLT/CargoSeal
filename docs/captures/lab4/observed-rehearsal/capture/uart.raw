@@ -1,0 +1,354 @@
+STM32C031C6 ready
+BOOT CargoSeal build=lab3obs-3e652ab71d50 mode=INSTALLED imu_period_ms=20 adc_period_ms=50 timer=SysTick clock_resolution_us=1000 journal=internal_flash
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+SELFTEST device=MPU6050 valid=1 result=0 address=0x68 accel_range_g=8 gyro_range_dps=250
+SELFTEST device=PIR gpio_readable=1 high=0
+SELFTEST device=LDR adc_valid=1 raw=4063 baseline_ready=0
+METRICS build=lab3obs-3e652ab71d50 t_us=98000 timer=SysTick clock_resolution_us=1000 load_permille=0 load_max_permille=0
+MEMORY stack_used=1088 stack_reserved=2048 heap_peak=0 tx_peak=537 rx_peak=11 tx_dropped=0 rx_dropped=0
+UART_ERRORS ring=0 ore=0 other=0
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+STAT name=loop n=365 min_us=0 avg_us=109 max_us=4000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=loop_period n=365 min_us=0 avg_us=145 max_us=4000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop_period abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=imu_pir n=2 min_us=2000 avg_us=2000 max_us=2000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=imu_pir abs_jitter_bins_us=100,1000,5000,20000,inf counts=1,0,0,0,0
+STAT name=adc n=1 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=adc abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=command abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=flash abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=lf_dispatch n=1 min_us=1000 avg_us=1000 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=lf_dispatch abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=tx_service n=4 min_us=0 avg_us=500 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=tx_service abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=0 E0=0 E=32 pir=0 uptime_ms=880 tx_dropped=0 rx_dropped=0
+CALIBRATION time_ms=993 samples=20 E0=32 unit=ADC_code ready=1
+tick 1
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=1906 tx_dropped=0 rx_dropped=0
+tick 2
+tick 3
+tick 4
+tick 5
+tick 6
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=6947 tx_dropped=0 rx_dropped=0
+tick 7
+tick 8
+tick 9
+tick 10
+tick 11
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=11981 tx_dropped=0 rx_dropped=0
+tick 12
+tick 13
+tick 14
+tick 15
+tick 16
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=17014 tx_dropped=0 rx_dropped=0
+tick 17
+tick 18
+tick 19
+tick 20
+tick 21
+tick 22
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=22056 tx_dropped=0 rx_dropped=0
+tick 23
+tick 24
+tick 25
+tick 26
+tick 27
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=27097 tx_dropped=0 rx_dropped=0
+tick 28
+tick 29
+tick 30
+tick 31
+tick 32
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=32131 tx_dropped=0 rx_dropped=0
+tick 33
+tick 34
+tick 35
+tick 36
+tick 37
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=37147 tx_dropped=0 rx_dropped=0
+tick 38
+tick 39
+tick 40
+tick 41
+tick 42
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=42166 tx_dropped=0 rx_dropped=0
+tick 43
+tick 44
+tick 45
+tick 46
+tick 47
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=47166 tx_dropped=0 rx_dropped=0
+tick 48
+tick 49
+tick 50
+tick 51
+tick 52
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=52181 tx_dropped=0 rx_dropped=0
+tick 53
+tick 54
+tick 55
+tick 56
+tick 57
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=57190 tx_dropped=0 rx_dropped=0
+tick 58
+tick 59
+EVENT seq=1 t_us=60003000 time_ms=60003 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 60
+tick 61
+tick 62
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=62207 tx_dropped=0 rx_dropped=0
+tick 63
+tick 64
+tick 65
+tick 66
+tick 67
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=67207 tx_dropped=0 rx_dropped=0
+tick 68
+tick 69
+tick 70
+tick 71
+tick 72
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=72215 tx_dropped=0 rx_dropped=0
+tick 73
+tick 74
+tick 75
+tick 76
+tick 77
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=77232 tx_dropped=0 rx_dropped=0
+tick 78
+tick 79
+tick 80
+tick 81
+tick 82
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=82231 tx_dropped=0 rx_dropped=0
+tick 83
+tick 84
+tick 85
+tick 86
+tick 87
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=87274 tx_dropped=0 rx_dropped=0
+tick 88
+tick 89
+tick 90
+tick 91
+tick 92
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=92316 tx_dropped=0 rx_dropped=0
+tick 93
+tick 94
+tick 95
+tick 96
+tick 97
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=97332 tx_dropped=0 rx_dropped=0
+tick 98
+tick 99
+tick 100
+tick 101
+tick 102
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=102366 tx_dropped=0 rx_dropped=0
+tick 103
+tick 104
+tick 105
+tick 106
+tick 107
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=107382 tx_dropped=0 rx_dropped=0
+tick 108
+tick 109
+tick 110
+tick 111
+tick 112
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=112407 tx_dropped=0 rx_dropped=0
+tick 113
+tick 114
+tick 115
+tick 116
+tick 117
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=117416 tx_dropped=0 rx_dropped=0
+tick 118
+tick 119
+tick 120
+tick 121
+tick 122
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=122426 tx_dropped=0 rx_dropped=0
+tick 123
+tick 124
+tick 125
+tick 126
+tick 127
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=127441 tx_dropped=0 rx_dropped=0
+tick 128
+tick 129
+tick 130
+tick 131
+tick 132
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=132491 tx_dropped=0 rx_dropped=0
+tick 133
+tick 134
+tick 135
+tick 136
+tick 137
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=137500 tx_dropped=0 rx_dropped=0
+tick 138
+tick 139
+tick 140
+tick 141
+tick 142
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=142542 tx_dropped=0 rx_dropped=0
+tick 143
+tick 144
+tick 145
+tick 146
+tick 147
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=147549 tx_dropped=0 rx_dropped=0
+tick 148
+tick 149
+tick 150
+tick 151
+tick 152
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=152559 tx_dropped=0 rx_dropped=0
+tick 153
+tick 154
+tick 155
+tick 156
+tick 157
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=157586 tx_dropped=0 rx_dropped=0
+tick 158
+tick 159
+tick 160
+tick 161
+tick 162
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=162634 tx_dropped=0 rx_dropped=0
+tick 163
+tick 164
+tick 165
+tick 166
+tick 167
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=167686 tx_dropped=0 rx_dropped=0
+tick 168
+tick 169
+tick 170
+tick 171
+tick 172
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=172701 tx_dropped=0 rx_dropped=0
+tick 173
+tick 174
+tick 175
+tick 176
+tick 177
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=177743 tx_dropped=0 rx_dropped=0
+tick 178
+tick 179
+EVENT seq=2 t_us=180003000 time_ms=180003 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 180
+tick 181
+tick 182
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=182800 tx_dropped=0 rx_dropped=0
+tick 183
+tick 184
+tick 185
+tick 186
+tick 187
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=187818 tx_dropped=0 rx_dropped=0
+tick 188
+tick 189
+tick 190
+tick 191
+tick 192
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=192835 tx_dropped=0 rx_dropped=0
+tick 193
+tick 194
+tick 195
+tick 196
+tick 197
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=197851 tx_dropped=0 rx_dropped=0
+tick 198
+tick 199
+tick 200
+tick 201
+tick 202
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=202901 tx_dropped=0 rx_dropped=0
+tick 203
+tick 204
+tick 205
+tick 206
+tick 207
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=207935 tx_dropped=0 rx_dropped=0
+tick 208
+tick 209
+tick 210
+tick 211
+tick 212
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=212946 tx_dropped=0 rx_dropped=0
+tick 213
+tick 214
+tick 215
+tick 216
+tick 217
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=217993 tx_dropped=0 rx_dropped=0
+tick 218
+tick 219
+tick 220
+tick 221
+tick 222
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=223019 tx_dropped=0 rx_dropped=0
+tick 223
+tick 224
+tick 225
+tick 226
+tick 227
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=228019 tx_dropped=0 rx_dropped=0
+tick 228
+tick 229
+tick 230
+tick 231
+tick 232
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=233027 tx_dropped=0 rx_dropped=0
+tick 233
+tick 234
+tick 235
+tick 236
+tick 237
+tick 238
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=238052 tx_dropped=0 rx_dropped=0
+tick 239
+tick 240
+tick 241
+tick 242
+tick 243
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=243077 tx_dropped=0 rx_dropped=0
+METRICS build=lab3obs-3e652ab71d50 t_us=243127000 timer=SysTick clock_resolution_us=1000 load_permille=160 load_max_permille=207
+MEMORY stack_used=1132 stack_reserved=2048 heap_peak=0 tx_peak=1642 rx_peak=20 tx_dropped=0 rx_dropped=0
+UART_ERRORS ring=0 ore=0 other=0
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=2 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+LOG DUMP BEGIN
+STAT name=loop n=1716126 min_us=0 avg_us=133 max_us=26000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=loop_period n=1716126 min_us=0 avg_us=141 max_us=26000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop_period abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=imu_pir n=12154 min_us=2000 avg_us=2037 max_us=5000 late_us=19000 missed=0 deadline=0 jitter_min_us=-13000 jitter_max_us=19000
+HIST name=imu_pir abs_jitter_bins_us=100,1000,5000,20000,inf counts=12133,0,17,3,0
+STAT name=adc n=4861 min_us=0 avg_us=199 max_us=1000 late_us=5000 missed=0 deadline=0 jitter_min_us=-6000 jitter_max_us=6000
+HIST name=adc abs_jitter_bins_us=100,1000,5000,20000,inf counts=843,0,4013,4,0
+STAT name=command n=52 min_us=2000 avg_us=2711 max_us=16000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=command abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=flash abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=lf_dispatch n=53 min_us=0 avg_us=566 max_us=5000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=lf_dispatch abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=tx_service n=367 min_us=0 avg_us=106 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=tx_service abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+LOG DUMP END
+tick 244
+tick 245
+tick 246
+tick 247
+tick 248
+tick 249
+tick 250

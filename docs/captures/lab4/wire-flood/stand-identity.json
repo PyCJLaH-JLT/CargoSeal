@@ -1,0 +1,29 @@
+{
+  "variant": "wire-flood",
+  "build_id": "lab3obs-3e652ab71d50",
+  "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "files": {
+    "diagram.json": "b5459b492f499c373dadf7f5c56c7912c9189d69782eaef8ab0eb0de0e48cfa8",
+    "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+    "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+    "wokwi.toml": "d780a905167d4dc97cb2d20965961b6dd7917f60c7687a61c15ad9519dbf20d9",
+    "chips/flood.chip.wasm": "a09477377e3a4357587a67a1287133372b335727eb3709217d0c3a89ad5c504d",
+    "chips/api-origin.json": "88181e9d58d749c8475c6190ff41da920ae98d8767d1bff67e3bcb8b72c03a0a",
+    "chips/flood.c": "70bf70334439d9eb6567ad4cb0ea3790bc171cecf33c93966a9f05a3d4cdc9a7",
+    "chips/uart.chip.json": "3457261cfe56639dba2f6268066baf94c1a890e9a83bea2882eae28f8ce47d9d",
+    "chips/uart.chip.wasm": "f2fa283a21b1d7dfedc7e19417b5ef1d61da30027879735544fa92adc7d32a7f",
+    "chips/flood.chip.json": "6a47781cb4b950f438ea2987ac7a31ef8642fa09f635c9570af1f5bb80ce3797",
+    "chips/wokwi-api.h": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+    "chips/uart.c": "35ae85b22b248ab6fec0bf6adbff416fd286f864287bff750e7f3b9f5e8cf2b0",
+    ".vscode/settings.json": "cc3d1c87558363d610f08cf27723a3dd033d81d180da2487ce198141c50df557"
+  },
+  "source": "firmware/lab3-observed",
+  "source_changes_from_measured_lab3": [
+    "build-id.txt",
+    "Board/runtime.c"
+  ],
+  "executed": false,
+  "purpose": "4096X+LF burst at2s;60alternating MODE/BAD/STATUS/ACK batches at5..34.5s; diagnostics at1/3/35s; passive host; actual wire input retained",
+  "fixture_revision": "finalStatsDeferred5ms"
+}

@@ -1,0 +1,811 @@
+{
+  "ELF": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "method": "same product, model-clock input2..34s, validatednativeRX, >=30000continuousMCUms, finaldiagnosticsafterinputstop; fixturepost-stopdrain correction leaves measuredinputunchanged",
+  "rows": [
+    {
+      "stand": "wire-rate40-fix1",
+      "input": {
+        "valid": true,
+        "errors": [],
+        "configured_hz": 40,
+        "expected_integer_timer_period_ms": 25.0,
+        "observed_period_ms": {
+          "min": 25.0,
+          "max": 25.0,
+          "mean": 25.0
+        },
+        "observed_hz": 40.0,
+        "decoded_probe_commands": 1271,
+        "ERROR_rises_ns": [],
+        "diagnostic_rows": {
+          "METRICS": 2,
+          "MEMORY": 2,
+          "UART_ERRORS": 2
+        },
+        "raw_sha256": "7d4de725d601b1710af08a7d2bb78da39e01d8399518eeb300e2f6e09590af98",
+        "vcd_sha256": "39771c69959ff877ba4c087ca94f5d977b851532470bd29af7f7dbb9171fbfc2",
+        "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+      },
+      "MCUms": 30001,
+      "final_memory": {
+        "stack_used": 1208,
+        "stack_reserved": 2048,
+        "heap_peak": 0,
+        "tx_peak": 1639,
+        "rx_peak": 14,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "uart_errors": {
+        "ring": 0,
+        "ore": 0,
+        "other": 0
+      },
+      "latency_complete_us": {
+        "n": 1415,
+        "min": 15187.772222222327,
+        "avg": 16243.687608950495,
+        "max": 22038.87777777481,
+        "p99": 22002.37777777481
+      },
+      "latency_scope": "FIFO association only reported when no dropped responses",
+      "stats": {
+        "loop": {
+          "n": 186901,
+          "min_us": 0,
+          "avg_us": 173,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "loop_period": {
+          "n": 186901,
+          "min_us": 0,
+          "avg_us": 181,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "imu_pir": {
+          "n": 1697,
+          "min_us": 2000,
+          "avg_us": 2708,
+          "max_us": 6000,
+          "late_us": 20000,
+          "missed": 1,
+          "deadline": 0,
+          "jitter_min_us": -3000,
+          "jitter_max_us": 20000
+        },
+        "adc": {
+          "n": 679,
+          "min_us": 0,
+          "avg_us": 167,
+          "max_us": 1000,
+          "late_us": 6000,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": -6000,
+          "jitter_max_us": 6000
+        },
+        "command": {
+          "n": 1282,
+          "min_us": 2000,
+          "avg_us": 2764,
+          "max_us": 17000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "flash": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "lf_dispatch": {
+          "n": 1283,
+          "min_us": 0,
+          "avg_us": 268,
+          "max_us": 4000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "tx_service": {
+          "n": 2618,
+          "min_us": 0,
+          "avg_us": 255,
+          "max_us": 1000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        }
+      }
+    },
+    {
+      "stand": "wire-rate50",
+      "input": {
+        "valid": true,
+        "errors": [],
+        "configured_hz": 50,
+        "expected_integer_timer_period_ms": 20.0,
+        "observed_period_ms": {
+          "min": 19.999975,
+          "max": 20.000025,
+          "mean": 20.0
+        },
+        "observed_hz": 50.0,
+        "decoded_probe_commands": 1589,
+        "ERROR_rises_ns": [],
+        "diagnostic_rows": {
+          "METRICS": 2,
+          "MEMORY": 2,
+          "UART_ERRORS": 2
+        },
+        "raw_sha256": "720e5d3fc4b9a38420d0090764a2686d07fc086a5c96bd5a1fccf22e7842899a",
+        "vcd_sha256": "545d0565a8fc83f1100627eaa34a79be0f4c1d40cfe92ae43e2737a39a57ab99",
+        "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+      },
+      "MCUms": 30001,
+      "final_memory": {
+        "stack_used": 1208,
+        "stack_reserved": 2048,
+        "heap_peak": 0,
+        "tx_peak": 1639,
+        "rx_peak": 11,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "uart_errors": {
+        "ring": 0,
+        "ore": 0,
+        "other": 0
+      },
+      "latency_complete_us": {
+        "n": 1685,
+        "min": 15185.897222222327,
+        "avg": 16724.396969995298,
+        "max": 25251.37777777481,
+        "p99": 25130.12777777481
+      },
+      "latency_scope": "FIFO association only reported when no dropped responses",
+      "stats": {
+        "loop": {
+          "n": 174180,
+          "min_us": 0,
+          "avg_us": 187,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "loop_period": {
+          "n": 174180,
+          "min_us": 0,
+          "avg_us": 194,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "imu_pir": {
+          "n": 1696,
+          "min_us": 2000,
+          "avg_us": 2770,
+          "max_us": 6000,
+          "late_us": 20000,
+          "missed": 1,
+          "deadline": 0,
+          "jitter_min_us": -3000,
+          "jitter_max_us": 20000
+        },
+        "adc": {
+          "n": 679,
+          "min_us": 0,
+          "avg_us": 116,
+          "max_us": 1000,
+          "late_us": 6000,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": -6000,
+          "jitter_max_us": 6000
+        },
+        "command": {
+          "n": 1602,
+          "min_us": 2000,
+          "avg_us": 2762,
+          "max_us": 17000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "flash": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "lf_dispatch": {
+          "n": 1603,
+          "min_us": 0,
+          "avg_us": 239,
+          "max_us": 4000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "tx_service": {
+          "n": 3066,
+          "min_us": 0,
+          "avg_us": 229,
+          "max_us": 1000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        }
+      }
+    },
+    {
+      "stand": "wire-rate60",
+      "input": {
+        "valid": true,
+        "errors": [],
+        "configured_hz": 60,
+        "expected_integer_timer_period_ms": 16.666,
+        "observed_period_ms": {
+          "min": 16.665975,
+          "max": 16.666025,
+          "mean": 16.666
+        },
+        "observed_hz": 60.00240009600384,
+        "decoded_probe_commands": 1908,
+        "ERROR_rises_ns": [],
+        "diagnostic_rows": {
+          "METRICS": 2,
+          "MEMORY": 2,
+          "UART_ERRORS": 2
+        },
+        "raw_sha256": "9324a1b9c34d62171bab15bb7eaa81cae24454a995c9df739187de5de219a68d",
+        "vcd_sha256": "07b6d6fe0635040c80c392731ed6f21fcfaaa2a9fd583855f1edf080a66c9924",
+        "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+      },
+      "MCUms": 30016,
+      "final_memory": {
+        "stack_used": 1208,
+        "stack_reserved": 2048,
+        "heap_peak": 0,
+        "tx_peak": 2047,
+        "rx_peak": 11,
+        "tx_dropped": 31,
+        "rx_dropped": 0
+      },
+      "uart_errors": {
+        "ring": 0,
+        "ore": 0,
+        "other": 0
+      },
+      "latency_complete_us": null,
+      "latency_scope": "FIFO association only reported when no dropped responses",
+      "stats": {
+        "loop": {
+          "n": 163665,
+          "min_us": 0,
+          "avg_us": 199,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "loop_period": {
+          "n": 163665,
+          "min_us": 0,
+          "avg_us": 207,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "imu_pir": {
+          "n": 1696,
+          "min_us": 2000,
+          "avg_us": 2899,
+          "max_us": 6000,
+          "late_us": 20000,
+          "missed": 1,
+          "deadline": 0,
+          "jitter_min_us": -3000,
+          "jitter_max_us": 20000
+        },
+        "adc": {
+          "n": 679,
+          "min_us": 0,
+          "avg_us": 132,
+          "max_us": 1000,
+          "late_us": 6000,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": -6000,
+          "jitter_max_us": 6000
+        },
+        "command": {
+          "n": 1922,
+          "min_us": 2000,
+          "avg_us": 2793,
+          "max_us": 17000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "flash": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "lf_dispatch": {
+          "n": 1923,
+          "min_us": 0,
+          "avg_us": 663,
+          "max_us": 4000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "tx_service": {
+          "n": 2295,
+          "min_us": 0,
+          "avg_us": 386,
+          "max_us": 1000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        }
+      }
+    },
+    {
+      "stand": "wire-rate80-fix2",
+      "input": {
+        "valid": true,
+        "errors": [],
+        "configured_hz": 80,
+        "expected_integer_timer_period_ms": 12.5,
+        "observed_period_ms": {
+          "min": 12.5,
+          "max": 12.5,
+          "mean": 12.5
+        },
+        "observed_hz": 80.0,
+        "decoded_probe_commands": 2543,
+        "ERROR_rises_ns": [],
+        "diagnostic_rows": {
+          "METRICS": 2,
+          "MEMORY": 2,
+          "UART_ERRORS": 2
+        },
+        "raw_sha256": "2ea6d967a536c5fb2c12991abe0d3d0e719a18b3ec1495f024911e2757f5d6bc",
+        "vcd_sha256": "67cfc64682d7a3a0e6651776231293da5bc811865b80e05fa5a76008f0b6437f",
+        "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+      },
+      "MCUms": 30001,
+      "final_memory": {
+        "stack_used": 1208,
+        "stack_reserved": 2048,
+        "heap_peak": 0,
+        "tx_peak": 2047,
+        "rx_peak": 11,
+        "tx_dropped": 624,
+        "rx_dropped": 0
+      },
+      "uart_errors": {
+        "ring": 0,
+        "ore": 0,
+        "other": 0
+      },
+      "latency_complete_us": null,
+      "latency_scope": "FIFO association only reported when no dropped responses",
+      "stats": {
+        "loop": {
+          "n": 151251,
+          "min_us": 0,
+          "avg_us": 218,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "loop_period": {
+          "n": 151251,
+          "min_us": 0,
+          "avg_us": 227,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "imu_pir": {
+          "n": 1721,
+          "min_us": 2000,
+          "avg_us": 2934,
+          "max_us": 6000,
+          "late_us": 20000,
+          "missed": 1,
+          "deadline": 0,
+          "jitter_min_us": -3000,
+          "jitter_max_us": 20000
+        },
+        "adc": {
+          "n": 689,
+          "min_us": 0,
+          "avg_us": 114,
+          "max_us": 1000,
+          "late_us": 6000,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": -6000,
+          "jitter_max_us": 6000
+        },
+        "command": {
+          "n": 2562,
+          "min_us": 2000,
+          "avg_us": 2798,
+          "max_us": 17000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "flash": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "lf_dispatch": {
+          "n": 2563,
+          "min_us": 0,
+          "avg_us": 387,
+          "max_us": 4000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "tx_service": {
+          "n": 2362,
+          "min_us": 0,
+          "avg_us": 325,
+          "max_us": 1000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        }
+      }
+    },
+    {
+      "stand": "wire-rate120",
+      "input": {
+        "valid": true,
+        "errors": [],
+        "configured_hz": 120,
+        "expected_integer_timer_period_ms": 8.333,
+        "observed_period_ms": {
+          "min": 8.332975,
+          "max": 8.333025,
+          "mean": 8.333
+        },
+        "observed_hz": 120.00480019200768,
+        "decoded_probe_commands": 3816,
+        "ERROR_rises_ns": [],
+        "diagnostic_rows": {
+          "METRICS": 2,
+          "MEMORY": 2,
+          "UART_ERRORS": 2
+        },
+        "raw_sha256": "fa2f2be9b0fe420f0f8ae35b6a7274bcc77a57067458b929286a58f38f8b3d89",
+        "vcd_sha256": "6c48df1f74d5c0f28c31d6d4e9a55e8c868d7cfabd7eb8fd184f5024dc6fe3be",
+        "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+      },
+      "MCUms": 30024,
+      "final_memory": {
+        "stack_used": 1248,
+        "stack_reserved": 2048,
+        "heap_peak": 0,
+        "tx_peak": 2047,
+        "rx_peak": 11,
+        "tx_dropped": 1986,
+        "rx_dropped": 0
+      },
+      "uart_errors": {
+        "ring": 0,
+        "ore": 0,
+        "other": 0
+      },
+      "latency_complete_us": null,
+      "latency_scope": "FIFO association only reported when no dropped responses",
+      "stats": {
+        "loop": {
+          "n": 122757,
+          "min_us": 0,
+          "avg_us": 271,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "loop_period": {
+          "n": 122757,
+          "min_us": 0,
+          "avg_us": 280,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "imu_pir": {
+          "n": 1721,
+          "min_us": 2000,
+          "avg_us": 3005,
+          "max_us": 6000,
+          "late_us": 20000,
+          "missed": 1,
+          "deadline": 0,
+          "jitter_min_us": -3000,
+          "jitter_max_us": 20000
+        },
+        "adc": {
+          "n": 689,
+          "min_us": 0,
+          "avg_us": 136,
+          "max_us": 1000,
+          "late_us": 6000,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": -6000,
+          "jitter_max_us": 6000
+        },
+        "command": {
+          "n": 3842,
+          "min_us": 2000,
+          "avg_us": 2586,
+          "max_us": 17000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "flash": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "lf_dispatch": {
+          "n": 3843,
+          "min_us": 0,
+          "avg_us": 622,
+          "max_us": 4000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "tx_service": {
+          "n": 2290,
+          "min_us": 0,
+          "avg_us": 358,
+          "max_us": 1000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        }
+      }
+    },
+    {
+      "stand": "wire-rate200",
+      "input": {
+        "valid": true,
+        "errors": [],
+        "configured_hz": 200,
+        "expected_integer_timer_period_ms": 5.0,
+        "observed_period_ms": {
+          "min": 4.999975,
+          "max": 5.000025,
+          "mean": 5.000000003932054
+        },
+        "observed_hz": 199.99999984271784,
+        "decoded_probe_commands": 6359,
+        "ERROR_rises_ns": [],
+        "diagnostic_rows": {
+          "METRICS": 2,
+          "MEMORY": 2,
+          "UART_ERRORS": 2
+        },
+        "raw_sha256": "0f8e5633dfc5af180636a8501afa0dba47216bd4a91bda19160abae594f0852a",
+        "vcd_sha256": "af3abb811372d048500dc27aa5f8694c25bfec6357b725a2b4c1eff2450ae196",
+        "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+      },
+      "MCUms": 30007,
+      "final_memory": {
+        "stack_used": 1248,
+        "stack_reserved": 2048,
+        "heap_peak": 0,
+        "tx_peak": 2047,
+        "rx_peak": 11,
+        "tx_dropped": 4700,
+        "rx_dropped": 0
+      },
+      "uart_errors": {
+        "ring": 0,
+        "ore": 0,
+        "other": 0
+      },
+      "latency_complete_us": null,
+      "latency_scope": "FIFO association only reported when no dropped responses",
+      "stats": {
+        "loop": {
+          "n": 67659,
+          "min_us": 0,
+          "avg_us": 499,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "loop_period": {
+          "n": 67659,
+          "min_us": 0,
+          "avg_us": 509,
+          "max_us": 25000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "imu_pir": {
+          "n": 1721,
+          "min_us": 2000,
+          "avg_us": 3150,
+          "max_us": 7000,
+          "late_us": 20000,
+          "missed": 1,
+          "deadline": 0,
+          "jitter_min_us": -3000,
+          "jitter_max_us": 20000
+        },
+        "adc": {
+          "n": 689,
+          "min_us": 0,
+          "avg_us": 169,
+          "max_us": 1000,
+          "late_us": 6000,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": -6000,
+          "jitter_max_us": 6000
+        },
+        "command": {
+          "n": 6402,
+          "min_us": 2000,
+          "avg_us": 2690,
+          "max_us": 17000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "flash": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "lf_dispatch": {
+          "n": 6403,
+          "min_us": 0,
+          "avg_us": 655,
+          "max_us": 7000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        },
+        "tx_service": {
+          "n": 2133,
+          "min_us": 0,
+          "avg_us": 192,
+          "max_us": 1000,
+          "late_us": 0,
+          "missed": 0,
+          "deadline": 0,
+          "jitter_min_us": 0,
+          "jitter_max_us": 0
+        }
+      }
+    }
+  ],
+  "host_paced_runs_retained": "stands/observed-rate{40,50,60,80}; distinct hosttiming conditions, not a monotonic MCU boundary"
+}

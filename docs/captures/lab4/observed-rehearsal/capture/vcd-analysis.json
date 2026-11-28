@@ -1,0 +1,1363 @@
+{
+  "source": "../native.vcd.gz",
+  "sha256": "be45d544975914177703d16c5492d48a71fa95c96c3bad53779f7746534062b1",
+  "channels": [
+    "UART_RX",
+    "UART_TX",
+    "PIR",
+    "ADC_MARK",
+    "IMU_MARK",
+    "FLASH_MARK",
+    "LOOP_MARK"
+  ],
+  "scope": "Wokwi signal time, never physical hardware timing",
+  "uart_lines": [
+    {
+      "time_ns": 47463875,
+      "text": "STM32C031C6 ready"
+    },
+    {
+      "time_ns": 49357225,
+      "text": "BOOT CargoSeal build=lab3obs-3e652ab71d50 mode=INSTALLED imu_period_ms=20 adc_period_ms=50 timer=SysTick clock_resolution_us=1000 journal=internal_flash"
+    },
+    {
+      "time_ns": 65168850,
+      "text": "LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1"
+    },
+    {
+      "time_ns": 76818700,
+      "text": "MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00"
+    },
+    {
+      "time_ns": 82598350,
+      "text": "SELFTEST device=MPU6050 valid=1 result=0 address=0x68 accel_range_g=8 gyro_range_dps=250"
+    },
+    {
+      "time_ns": 94550250,
+      "text": "SELFTEST device=PIR gpio_readable=1 high=0"
+    },
+    {
+      "time_ns": 98934850,
+      "text": "SELFTEST device=LDR adc_valid=1 raw=4063 baseline_ready=0"
+    },
+    {
+      "time_ns": 128401825,
+      "text": "METRICS build=lab3obs-3e652ab71d50 t_us=98000 timer=SysTick clock_resolution_us=1000 load_permille=0 load_max_permille=0"
+    },
+    {
+      "time_ns": 141984550,
+      "text": "MEMORY stack_used=1088 stack_reserved=2048 heap_peak=0 tx_peak=537 rx_peak=11 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 152445450,
+      "text": "UART_ERRORS ring=0 ore=0 other=0"
+    },
+    {
+      "time_ns": 157548150,
+      "text": "LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1"
+    },
+    {
+      "time_ns": 171166075,
+      "text": "MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00"
+    },
+    {
+      "time_ns": 176945775,
+      "text": "STAT name=loop n=365 min_us=0 avg_us=109 max_us=4000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 188951275,
+      "text": "HIST name=loop abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 196929425,
+      "text": "STAT name=loop_period n=365 min_us=0 avg_us=145 max_us=4000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 210040850,
+      "text": "HIST name=loop_period abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 218311800,
+      "text": "STAT name=imu_pir n=2 min_us=2000 avg_us=2000 max_us=2000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 230831975,
+      "text": "HIST name=imu_pir abs_jitter_bins_us=100,1000,5000,20000,inf counts=1,0,0,0,0"
+    },
+    {
+      "time_ns": 239108325,
+      "text": "STAT name=adc n=1 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 250938225,
+      "text": "HIST name=adc abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 258411975,
+      "text": "STAT name=command n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 270036400,
+      "text": "HIST name=command abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 278305750,
+      "text": "STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 289977775,
+      "text": "HIST name=flash abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 297650825,
+      "text": "STAT name=lf_dispatch n=1 min_us=1000 avg_us=1000 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 310583125,
+      "text": "HIST name=lf_dispatch abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 319261325,
+      "text": "STAT name=tx_service n=4 min_us=0 avg_us=500 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+    },
+    {
+      "time_ns": 332013850,
+      "text": "HIST name=tx_service abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0"
+    },
+    {
+      "time_ns": 886978650,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=0 E0=0 E=32 pir=0 uptime_ms=880 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 997423075,
+      "text": "CALIBRATION time_ms=993 samples=20 E0=32 unit=ADC_code ready=1"
+    },
+    {
+      "time_ns": 1046730300,
+      "text": "tick 1"
+    },
+    {
+      "time_ns": 1912325275,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=1906 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 2046684975,
+      "text": "tick 2"
+    },
+    {
+      "time_ns": 3046689150,
+      "text": "tick 3"
+    },
+    {
+      "time_ns": 4049622250,
+      "text": "tick 4"
+    },
+    {
+      "time_ns": 5049595150,
+      "text": "tick 5"
+    },
+    {
+      "time_ns": 6049634825,
+      "text": "tick 6"
+    },
+    {
+      "time_ns": 6953756250,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=6947 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 7049689750,
+      "text": "tick 7"
+    },
+    {
+      "time_ns": 8049657175,
+      "text": "tick 8"
+    },
+    {
+      "time_ns": 9049631575,
+      "text": "tick 9"
+    },
+    {
+      "time_ns": 10049565750,
+      "text": "tick 10"
+    },
+    {
+      "time_ns": 11049534400,
+      "text": "tick 11"
+    },
+    {
+      "time_ns": 11987041900,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=11981 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 12049497325,
+      "text": "tick 12"
+    },
+    {
+      "time_ns": 13049469750,
+      "text": "tick 13"
+    },
+    {
+      "time_ns": 14049548650,
+      "text": "tick 14"
+    },
+    {
+      "time_ns": 15049454325,
+      "text": "tick 15"
+    },
+    {
+      "time_ns": 16049465250,
+      "text": "tick 16"
+    },
+    {
+      "time_ns": 17020437525,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=17014 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 17049440150,
+      "text": "tick 17"
+    },
+    {
+      "time_ns": 18049392075,
+      "text": "tick 18"
+    },
+    {
+      "time_ns": 19049413500,
+      "text": "tick 19"
+    },
+    {
+      "time_ns": 20049422150,
+      "text": "tick 20"
+    },
+    {
+      "time_ns": 21049322075,
+      "text": "tick 21"
+    },
+    {
+      "time_ns": 22049366250,
+      "text": "tick 22"
+    },
+    {
+      "time_ns": 22062117475,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=22056 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 23049320925,
+      "text": "tick 23"
+    },
+    {
+      "time_ns": 24049350825,
+      "text": "tick 24"
+    },
+    {
+      "time_ns": 25049257000,
+      "text": "tick 25"
+    },
+    {
+      "time_ns": 26049300425,
+      "text": "tick 26"
+    },
+    {
+      "time_ns": 27049209575,
+      "text": "tick 27"
+    },
+    {
+      "time_ns": 27103568450,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=27097 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 28049241500,
+      "text": "tick 28"
+    },
+    {
+      "time_ns": 29049152175,
+      "text": "tick 29"
+    },
+    {
+      "time_ns": 30049234575,
+      "text": "tick 30"
+    },
+    {
+      "time_ns": 31049125750,
+      "text": "tick 31"
+    },
+    {
+      "time_ns": 32049099925,
+      "text": "tick 32"
+    },
+    {
+      "time_ns": 32136955825,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=32131 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 33049145575,
+      "text": "tick 33"
+    },
+    {
+      "time_ns": 34049094500,
+      "text": "tick 34"
+    },
+    {
+      "time_ns": 35049114925,
+      "text": "tick 35"
+    },
+    {
+      "time_ns": 36049010325,
+      "text": "tick 36"
+    },
+    {
+      "time_ns": 37049037500,
+      "text": "tick 37"
+    },
+    {
+      "time_ns": 37153291825,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=37147 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 38049060675,
+      "text": "tick 38"
+    },
+    {
+      "time_ns": 39048972075,
+      "text": "tick 39"
+    },
+    {
+      "time_ns": 40048983750,
+      "text": "tick 40"
+    },
+    {
+      "time_ns": 41049008675,
+      "text": "tick 41"
+    },
+    {
+      "time_ns": 42048930325,
+      "text": "tick 42"
+    },
+    {
+      "time_ns": 42171416775,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=42166 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 43048879500,
+      "text": "tick 43"
+    },
+    {
+      "time_ns": 44048936150,
+      "text": "tick 44"
+    },
+    {
+      "time_ns": 45048842825,
+      "text": "tick 45"
+    },
+    {
+      "time_ns": 46048809750,
+      "text": "tick 46"
+    },
+    {
+      "time_ns": 47048828150,
+      "text": "tick 47"
+    },
+    {
+      "time_ns": 47171388350,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=47166 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 48048767075,
+      "text": "tick 48"
+    },
+    {
+      "time_ns": 49048793000,
+      "text": "tick 49"
+    },
+    {
+      "time_ns": 50048714400,
+      "text": "tick 50"
+    },
+    {
+      "time_ns": 51048748575,
+      "text": "tick 51"
+    },
+    {
+      "time_ns": 52048680000,
+      "text": "tick 52"
+    },
+    {
+      "time_ns": 52186466625,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=52181 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 53048766400,
+      "text": "tick 53"
+    },
+    {
+      "time_ns": 54048733575,
+      "text": "tick 54"
+    },
+    {
+      "time_ns": 55048621500,
+      "text": "tick 55"
+    },
+    {
+      "time_ns": 56048663400,
+      "text": "tick 56"
+    },
+    {
+      "time_ns": 57048573325,
+      "text": "tick 57"
+    },
+    {
+      "time_ns": 57195684275,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=57190 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 58048617750,
+      "text": "tick 58"
+    },
+    {
+      "time_ns": 59048640400,
+      "text": "tick 59"
+    },
+    {
+      "time_ns": 60011034875,
+      "text": "EVENT seq=1 t_us=60003000 time_ms=60003 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0"
+    },
+    {
+      "time_ns": 60048553325,
+      "text": "tick 60"
+    },
+    {
+      "time_ns": 61048498000,
+      "text": "tick 61"
+    },
+    {
+      "time_ns": 62048548900,
+      "text": "tick 62"
+    },
+    {
+      "time_ns": 62212178250,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=62207 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 63048495325,
+      "text": "tick 63"
+    },
+    {
+      "time_ns": 64048486500,
+      "text": "tick 64"
+    },
+    {
+      "time_ns": 65048406400,
+      "text": "tick 65"
+    },
+    {
+      "time_ns": 66048419825,
+      "text": "tick 66"
+    },
+    {
+      "time_ns": 67048382000,
+      "text": "tick 67"
+    },
+    {
+      "time_ns": 67212266325,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=67207 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 68048371650,
+      "text": "tick 68"
+    },
+    {
+      "time_ns": 69048344075,
+      "text": "tick 69"
+    },
+    {
+      "time_ns": 70048328250,
+      "text": "tick 70"
+    },
+    {
+      "time_ns": 71048311650,
+      "text": "tick 71"
+    },
+    {
+      "time_ns": 72048280075,
+      "text": "tick 72"
+    },
+    {
+      "time_ns": 72219817500,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=72215 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 73048326000,
+      "text": "tick 73"
+    },
+    {
+      "time_ns": 74048318650,
+      "text": "tick 74"
+    },
+    {
+      "time_ns": 75048290575,
+      "text": "tick 75"
+    },
+    {
+      "time_ns": 76048287750,
+      "text": "tick 76"
+    },
+    {
+      "time_ns": 77048145650,
+      "text": "tick 77"
+    },
+    {
+      "time_ns": 77237175225,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=77232 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 78048147325,
+      "text": "tick 78"
+    },
+    {
+      "time_ns": 79048217750,
+      "text": "tick 79"
+    },
+    {
+      "time_ns": 80048164650,
+      "text": "tick 80"
+    },
+    {
+      "time_ns": 81048123825,
+      "text": "tick 81"
+    },
+    {
+      "time_ns": 82048115500,
+      "text": "tick 82"
+    },
+    {
+      "time_ns": 82236431325,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=82231 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 83048023175,
+      "text": "tick 83"
+    },
+    {
+      "time_ns": 84048025825,
+      "text": "tick 84"
+    },
+    {
+      "time_ns": 85047999750,
+      "text": "tick 85"
+    },
+    {
+      "time_ns": 86048030675,
+      "text": "tick 86"
+    },
+    {
+      "time_ns": 87047984075,
+      "text": "tick 87"
+    },
+    {
+      "time_ns": 87278881775,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=87274 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 88048037250,
+      "text": "tick 88"
+    },
+    {
+      "time_ns": 89048015925,
+      "text": "tick 89"
+    },
+    {
+      "time_ns": 90047928075,
+      "text": "tick 90"
+    },
+    {
+      "time_ns": 91047876000,
+      "text": "tick 91"
+    },
+    {
+      "time_ns": 92047890425,
+      "text": "tick 92"
+    },
+    {
+      "time_ns": 92320564225,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=92316 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 93047861825,
+      "text": "tick 93"
+    },
+    {
+      "time_ns": 94047908000,
+      "text": "tick 94"
+    },
+    {
+      "time_ns": 95047807175,
+      "text": "tick 95"
+    },
+    {
+      "time_ns": 96047829825,
+      "text": "tick 96"
+    },
+    {
+      "time_ns": 97047792750,
+      "text": "tick 97"
+    },
+    {
+      "time_ns": 97336804725,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=97332 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 98047777175,
+      "text": "tick 98"
+    },
+    {
+      "time_ns": 99047746825,
+      "text": "tick 99"
+    },
+    {
+      "time_ns": 100047762250,
+      "text": "tick 100"
+    },
+    {
+      "time_ns": 101047751925,
+      "text": "tick 101"
+    },
+    {
+      "time_ns": 102047684825,
+      "text": "tick 102"
+    },
+    {
+      "time_ns": 102370707350,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=102366 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 103047668500,
+      "text": "tick 103"
+    },
+    {
+      "time_ns": 104047673175,
+      "text": "tick 104"
+    },
+    {
+      "time_ns": 105047669575,
+      "text": "tick 105"
+    },
+    {
+      "time_ns": 106047608250,
+      "text": "tick 106"
+    },
+    {
+      "time_ns": 107047579675,
+      "text": "tick 107"
+    },
+    {
+      "time_ns": 107386789350,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=107382 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 108047600075,
+      "text": "tick 108"
+    },
+    {
+      "time_ns": 109047567750,
+      "text": "tick 109"
+    },
+    {
+      "time_ns": 110047513925,
+      "text": "tick 110"
+    },
+    {
+      "time_ns": 111047562825,
+      "text": "tick 111"
+    },
+    {
+      "time_ns": 112047523000,
+      "text": "tick 112"
+    },
+    {
+      "time_ns": 112411547425,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=112407 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 113047522925,
+      "text": "tick 113"
+    },
+    {
+      "time_ns": 114047456075,
+      "text": "tick 114"
+    },
+    {
+      "time_ns": 115047426250,
+      "text": "tick 115"
+    },
+    {
+      "time_ns": 116047464925,
+      "text": "tick 116"
+    },
+    {
+      "time_ns": 117047436575,
+      "text": "tick 117"
+    },
+    {
+      "time_ns": 117420192300,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=1 uptime_ms=117416 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 118047360250,
+      "text": "tick 118"
+    },
+    {
+      "time_ns": 119047401425,
+      "text": "tick 119"
+    },
+    {
+      "time_ns": 120047388825,
+      "text": "tick 120"
+    },
+    {
+      "time_ns": 121047302500,
+      "text": "tick 121"
+    },
+    {
+      "time_ns": 122047309175,
+      "text": "tick 122"
+    },
+    {
+      "time_ns": 122429788175,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=122426 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 123047226575,
+      "text": "tick 123"
+    },
+    {
+      "time_ns": 124047188750,
+      "text": "tick 124"
+    },
+    {
+      "time_ns": 125047170175,
+      "text": "tick 125"
+    },
+    {
+      "time_ns": 126047160575,
+      "text": "tick 126"
+    },
+    {
+      "time_ns": 127047183750,
+      "text": "tick 127"
+    },
+    {
+      "time_ns": 127444679450,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=127441 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 128047117675,
+      "text": "tick 128"
+    },
+    {
+      "time_ns": 129047131575,
+      "text": "tick 129"
+    },
+    {
+      "time_ns": 130047112000,
+      "text": "tick 130"
+    },
+    {
+      "time_ns": 131047153175,
+      "text": "tick 131"
+    },
+    {
+      "time_ns": 132047060075,
+      "text": "tick 132"
+    },
+    {
+      "time_ns": 132494824000,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=132491 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 133047086750,
+      "text": "tick 133"
+    },
+    {
+      "time_ns": 134047025175,
+      "text": "tick 134"
+    },
+    {
+      "time_ns": 135047074575,
+      "text": "tick 135"
+    },
+    {
+      "time_ns": 136046995500,
+      "text": "tick 136"
+    },
+    {
+      "time_ns": 137046916425,
+      "text": "tick 137"
+    },
+    {
+      "time_ns": 137504024650,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=137500 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 138046981825,
+      "text": "tick 138"
+    },
+    {
+      "time_ns": 139046908500,
+      "text": "tick 139"
+    },
+    {
+      "time_ns": 140046860175,
+      "text": "tick 140"
+    },
+    {
+      "time_ns": 141046916075,
+      "text": "tick 141"
+    },
+    {
+      "time_ns": 142046911500,
+      "text": "tick 142"
+    },
+    {
+      "time_ns": 142545485100,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=142542 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 143046891175,
+      "text": "tick 143"
+    },
+    {
+      "time_ns": 144046792575,
+      "text": "tick 144"
+    },
+    {
+      "time_ns": 145046846000,
+      "text": "tick 145"
+    },
+    {
+      "time_ns": 146046800925,
+      "text": "tick 146"
+    },
+    {
+      "time_ns": 147046733325,
+      "text": "tick 147"
+    },
+    {
+      "time_ns": 147553059550,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=147549 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 148046787500,
+      "text": "tick 148"
+    },
+    {
+      "time_ns": 149046719425,
+      "text": "tick 149"
+    },
+    {
+      "time_ns": 150046708575,
+      "text": "tick 150"
+    },
+    {
+      "time_ns": 151046625000,
+      "text": "tick 151"
+    },
+    {
+      "time_ns": 152046693925,
+      "text": "tick 152"
+    },
+    {
+      "time_ns": 152562396925,
+      "text": "STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=152559 tx_dropped=0 rx_dropped=0"
+    },
+    {
+      "time_ns": 153046578575,
+      "text": "tick 153"
+    },
+    {
+      "time_ns": 154046567250,
+      "text": "tick 154"
+    }
+  ],
+  "metrics": {
+    "ADC_MARK": {
+      "width_us": {
+        "n": 3082,
+        "min": 89.925,
+        "avg": 104.10015412070084,
+        "max": 774.925,
+        "p99": 104.75
+      },
+      "period_us": {
+        "n": 3081,
+        "min": 44918.375,
+        "avg": 49999.46846802986,
+        "max": 55088.3,
+        "p99": 52886.675
+      },
+      "jitter_us": {
+        "n": 3081,
+        "min": -5081.625,
+        "avg": -0.5315319701390224,
+        "max": 5088.300000000003,
+        "p99": 2886.675000000003
+      },
+      "intervals_over_2T": 0
+    },
+    "IMU_MARK": {
+      "width_us": {
+        "n": 7702,
+        "min": 2764.45,
+        "avg": 2768.214473513373,
+        "max": 5449.4,
+        "p99": 2770.775
+      },
+      "period_us": {
+        "n": 7701,
+        "min": 6960.525,
+        "avg": 19999.587151019346,
+        "max": 39606.475,
+        "p99": 20217.775
+      },
+      "jitter_us": {
+        "n": 7701,
+        "min": -13039.475,
+        "avg": -0.4128489806518195,
+        "max": 19606.475,
+        "p99": 217.77500000000146
+      },
+      "intervals_over_2T": 0
+    },
+    "FLASH_MARK": {
+      "width_us": {
+        "n": 0,
+        "min": null,
+        "avg": null,
+        "max": null,
+        "p99": null
+      },
+      "period_us": {
+        "n": 0,
+        "min": null,
+        "avg": null,
+        "max": null,
+        "p99": null
+      }
+    },
+    "LOOP_MARK": {
+      "width_us": {
+        "n": 1091218,
+        "min": 99.9,
+        "avg": 131.15602833256048,
+        "max": 25355.975,
+        "p99": 126.45
+      },
+      "period_us": {
+        "n": 1091217,
+        "min": 109.575,
+        "avg": 141.17808618725698,
+        "max": 25366.225,
+        "p99": 145.075
+      }
+    },
+    "pir_to_event_complete_us": {
+      "n": 1,
+      "min": 23708.461111114502,
+      "avg": 23708.461111114502,
+      "max": 23708.461111114502,
+      "p99": 23708.461111114502
+    },
+    "delimiter_to_complete_us": {
+      "n": 32,
+      "min": 14973.511111111045,
+      "avg": 15523.33663194329,
+      "max": 17126.608333328248,
+      "p99": 17126.608333328248
+    }
+  },
+  "firmware_stats": [
+    "LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1",
+    "METRICS build=lab3obs-3e652ab71d50 t_us=98000 timer=SysTick clock_resolution_us=1000 load_permille=0 load_max_permille=0",
+    "MEMORY stack_used=1088 stack_reserved=2048 heap_peak=0 tx_peak=537 rx_peak=11 tx_dropped=0 rx_dropped=0",
+    "LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1",
+    "STAT name=loop n=365 min_us=0 avg_us=109 max_us=4000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=loop_period n=365 min_us=0 avg_us=145 max_us=4000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=imu_pir n=2 min_us=2000 avg_us=2000 max_us=2000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=adc n=1 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=command n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=lf_dispatch n=1 min_us=1000 avg_us=1000 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "STAT name=tx_service n=4 min_us=0 avg_us=500 max_us=1000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0"
+  ],
+  "pir_pairs": [
+    {
+      "edge_ns": 60000000025,
+      "line_start_ns": 60011034875,
+      "complete_ns": 60023708486.111115,
+      "latency_start_us": 11034.85,
+      "latency_complete_us": 23708.461111114502
+    }
+  ],
+  "pir_pairing_assumption": "All observed PIR edges were in INSTALLED with no mode transitions that emit NEARBY.",
+  "command_pairs": [
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 883984305.5555556,
+      "response_start_ns": 886978650,
+      "complete_us": 14973.511111111045
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 1908394305.5555556,
+      "response_start_ns": 1912325275,
+      "complete_us": 16083.74722222209
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 6950642680.555555,
+      "response_start_ns": 6953756250,
+      "complete_us": 15266.347222222328
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 11983992055.555555,
+      "response_start_ns": 11987041900,
+      "complete_us": 15289.427777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 17017341205.555555,
+      "response_start_ns": 17020437525,
+      "complete_us": 15335.902777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 22058990655.555557,
+      "response_start_ns": 22062117475,
+      "complete_us": 15366.40277777481
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 27100439130.555557,
+      "response_start_ns": 27103568450,
+      "complete_us": 15368.90277777481
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 32133889780.555557,
+      "response_start_ns": 32136955825,
+      "complete_us": 15305.627777774811
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 37150206355.55556,
+      "response_start_ns": 37153291825,
+      "complete_us": 15325.052777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 42167290305.55556,
+      "response_start_ns": 42171416775,
+      "complete_us": 16366.052777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 47167440880.55556,
+      "response_start_ns": 47171388350,
+      "complete_us": 16187.052777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 52183290055.55556,
+      "response_start_ns": 52186466625,
+      "complete_us": 15416.152777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 57192539455.55556,
+      "response_start_ns": 57195684275,
+      "complete_us": 15384.402777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 62208987680.55556,
+      "response_start_ns": 62212178250,
+      "complete_us": 15430.152777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 67209139005.55556,
+      "response_start_ns": 67212266325,
+      "complete_us": 15366.902777778625
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 72216692430.55556,
+      "response_start_ns": 72219817500,
+      "complete_us": 15364.652777770996
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 77234042905.55556,
+      "response_start_ns": 77237175225,
+      "complete_us": 15371.902777770996
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 82233291255.55556,
+      "response_start_ns": 82236431325,
+      "complete_us": 15379.652777770996
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 87275742205.55556,
+      "response_start_ns": 87278881775,
+      "complete_us": 15379.152777770996
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 92317393405.55556,
+      "response_start_ns": 92320564225,
+      "complete_us": 15410.402777770996
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 97333643155.55556,
+      "response_start_ns": 97336804725,
+      "complete_us": 15401.152777770996
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 102367493280.55556,
+      "response_start_ns": 102370707350,
+      "complete_us": 15540.458333328246
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 107383641280.55556,
+      "response_start_ns": 107386789350,
+      "complete_us": 15474.458333328246
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 112408368780.55556,
+      "response_start_ns": 112411547425,
+      "complete_us": 15505.033333328247
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 117417039755.55556,
+      "response_start_ns": 117420192300,
+      "complete_us": 15478.933333328247
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 122424987955.55556,
+      "response_start_ns": 122429788175,
+      "complete_us": 17126.608333328248
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 127441536405.55556,
+      "response_start_ns": 127444679450,
+      "complete_us": 15469.433333328247
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 132491685680.55556,
+      "response_start_ns": 132494824000,
+      "complete_us": 15464.708333328246
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 137500835355.55554,
+      "response_start_ns": 137504024650,
+      "complete_us": 15515.683333343506
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 142542388030.55554,
+      "response_start_ns": 142545485100,
+      "complete_us": 15423.458333343506
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 147549941955.55554,
+      "response_start_ns": 147553059550,
+      "complete_us": 15443.983333343505
+    },
+    {
+      "command": "STATUS",
+      "delimiter_end_ns": 152559191855.55554,
+      "response_start_ns": 152562396925,
+      "complete_us": 15531.458333343506
+    }
+  ],
+  "command_pairing_note": "FIFO pairing; inspect losses/overlapping diagnostics before claiming a deadline.",
+  "method_comparison": {
+    "firmware": "STAT name=adc n=1 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0",
+    "gpio": {
+      "width_us": {
+        "n": 3082,
+        "min": 89.925,
+        "avg": 104.10015412070084,
+        "max": 774.925,
+        "p99": 104.75
+      },
+      "period_us": {
+        "n": 3081,
+        "min": 44918.375,
+        "avg": 49999.46846802986,
+        "max": 55088.3,
+        "p99": 52886.675
+      },
+      "jitter_us": {
+        "n": 3081,
+        "min": -5081.625,
+        "avg": -0.5315319701390224,
+        "max": 5088.300000000003,
+        "p99": 2886.675000000003
+      },
+      "intervals_over_2T": 0
+    },
+    "caveat": "Compare only with matching reset/run bounds. GPIO spans adc_read; timer includes call/probe overhead. Startup ADC has no STAT entry."
+  },
+  "capture_end_ns": 154103195300,
+  "decoded_commands": [
+    {
+      "time_ns": 99767325,
+      "text": "STATS"
+    },
+    {
+      "time_ns": 100288625,
+      "text": "LOG STATUS"
+    },
+    {
+      "time_ns": 883376200,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 1907786200,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 6950034575,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 11983383950,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 17016733100,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 22058382550,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 27099831025,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 32133281675,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 37141732550,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 42166682200,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 47166832775,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 52182681950,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 57191931350,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 62208379575,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 67208530900,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 72216084325,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 77233434800,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 82232683150,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 87275134100,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 92316785300,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 97333035050,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 102366885175,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 107383033175,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 112400181750,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 117416431650,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 122424379850,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 127440928300,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 132491077575,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 137500227250,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 142541779925,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 147549333850,
+      "text": "STATUS"
+    },
+    {
+      "time_ns": 152558583750,
+      "text": "STATUS"
+    }
+  ],
+  "status_command_count": 32
+}

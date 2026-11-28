@@ -1,0 +1,10 @@
+[wokwi]
+version=1
+firmware='firmware.hex'
+elf='firmware.elf'
+rfc2217ServerPort=48507
+vcdFile='native.vcd'
+
+[[chip]]
+name='floodstim'
+binary='chips/flood.chip.wasm'

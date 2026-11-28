@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-11-17T16:02:33.018860+00:00",
+  "finished_utc": "2026-11-17T17:03:49.534281+00:00",
+  "collector_sha256": "39da103b9890ca3c2781101ac8bfd542a5adb02d22a039237e7fe83cc6bc8ef9",
+  "passive_fixture_input": false,
+  "scenario": "S2",
+  "valid": true,
+  "error": null,
+  "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "stand_identity": {
+    "variant": "observed-S2",
+    "build_id": "lab3obs-3e652ab71d50",
+    "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "files": {
+      "diagram.json": "47e856a040963cda59f2d0dfa26cf59d28914103a193dc48c8c3e5ac1a9ad8af",
+      "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+      "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+      "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+      "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+    },
+    "source": "firmware/lab3-observed",
+    "source_changes_from_measured_lab3": [
+      "build-id.txt",
+      "Board/runtime.c"
+    ],
+    "executed": false
+  },
+  "requested_mcu_ms": 3601000,
+  "first_mcu_ms": 322,
+  "last_mcu_ms": 3604167,
+  "continuous_mcu_ms": 3603845,
+  "status_count": 719,
+  "boot_rows_seen": 1,
+  "fatal_rows_seen": 0,
+  "host_seconds": 3676.502755166992,
+  "raw_sha256": "024c3d3c58a905d4f019c31f35e1ae6dd95bc85b0a9f50f3a72a1fa288fb1828",
+  "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+}

@@ -1,0 +1,488 @@
+{
+  "bench1000": {
+    "collector": {
+      "scenario": "bench",
+      "valid": true,
+      "error": null,
+      "firmware_elf_sha256": "eba264b31ba73ec8003c4914d405a077208be198dda2177ebda5d100b5aff34c",
+      "stand_identity": {
+        "variant": "bench1000",
+        "files": {
+          "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+          "firmware.map": "05a66ebb3b322c9f22252b50d989db3c2a129359361dc74e1427b79b8e319495",
+          "firmware.elf": "eba264b31ba73ec8003c4914d405a077208be198dda2177ebda5d100b5aff34c",
+          "firmware.hex": "2ac7eeed9f5c657f6144e414794e110bc4b6bfa2d3e5c7139b510f71ebb44230",
+          "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+        },
+        "executed": false,
+        "build_id": "002205c5-aca362dcbc6b",
+        "expected_tick_hz": 1000,
+        "expected_bench_mode": 1
+      },
+      "requested_mcu_ms": 30000,
+      "first_mcu_ms": null,
+      "last_mcu_ms": null,
+      "continuous_mcu_ms": null,
+      "status_count": 0,
+      "boot_rows_seen": 1,
+      "fatal_rows_seen": 0,
+      "host_seconds": 56.357304250006564,
+      "raw_sha256": "ae2e4f6b1943cd9e22055457bb04a81383c3938f6ff2c18c718e9482f2b33290",
+      "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+    },
+    "raw_sha256": "ae2e4f6b1943cd9e22055457bb04a81383c3938f6ff2c18c718e9482f2b33290",
+    "uart": {
+      "SWITCH_ms": {
+        "n": 32,
+        "min": 0,
+        "mean": 0.09375,
+        "max": 1
+      },
+      "ISR_SWITCH_ms": {
+        "n": 32,
+        "min": 0,
+        "mean": 0,
+        "max": 0
+      },
+      "inversion_binary_0_ms": {
+        "n": 30,
+        "min": 20,
+        "mean": 20.633333333333333,
+        "max": 21
+      },
+      "inversion_binary_1_ms": {
+        "n": 30,
+        "min": 50,
+        "mean": 50.03333333333333,
+        "max": 51
+      },
+      "STARVE": {
+        "lower_during": 0,
+        "idle_delta_ms": 0,
+        "lower_recovery": 100
+      },
+      "QUEUE": {
+        "attempts": 64,
+        "sent": 4,
+        "dropped": 60,
+        "received": 4,
+        "timeout_ticks": 0
+      },
+      "STACK": {
+        "coordinator_free": 1044,
+        "high_free": 628,
+        "medium_free": 412,
+        "low_free": 628,
+        "msp_used": 240,
+        "heap_free": 0,
+        "heap_min": 0
+      }
+    },
+    "vcd": {
+      "sha256": "b810040240bb30cd465fc96d98d06a2371d05413172d2b3267a253812736e427",
+      "end_ns": 20757662900,
+      "channels": {
+        "TICK_width_us": {
+          "n": 20755,
+          "min": 3.75,
+          "mean": 17.669374849433872,
+          "max": 50.75
+        },
+        "NOTIFY_width_us": {
+          "n": 125,
+          "min": 54.75,
+          "mean": 17452.4152,
+          "max": 99319.15
+        },
+        "LOW_BUSY_width_us": {
+          "n": 60,
+          "min": 19212.75,
+          "mean": 19836.71958333333,
+          "max": 19989.85
+        }
+      },
+      "notify_groups_us": {
+        "task": {
+          "n": 32,
+          "min": 54.75,
+          "mean": 56.09375,
+          "max": 74.75
+        },
+        "ISR": {
+          "n": 32,
+          "min": 63.0,
+          "mean": 63.0,
+          "max": 63.0
+        },
+        "mutex": {
+          "n": 30,
+          "min": 19454.25,
+          "mean": 19980.649166666666,
+          "max": 20251.35
+        },
+        "binary": {
+          "n": 30,
+          "min": 49234.225,
+          "mean": 49300.075833333336,
+          "max": 50230.975
+        },
+        "starvation": {
+          "n": 1,
+          "min": 99319.15,
+          "mean": 99319.15,
+          "max": 99319.15
+        }
+      },
+      "tick_high_fraction": 0.017667108130944742,
+      "matched_idle_5_to_10_seconds": {
+        "width_us": {
+          "n": 5000,
+          "min": 16.5,
+          "mean": 16.51875,
+          "max": 35.25
+        },
+        "handler_fraction": 0.01651875
+      },
+      "limits": "TICK brackets the HAL 1-kHz handler including OS tick at its configured divisor; it excludes PendSV. NOTIFY brackets notification-to-high-task GPIO or resource wait, including instrumentation. UART uses 1-ms HAL quantization. These are diagnostic, not full-product S3 costs."
+    }
+  },
+  "bench100": {
+    "collector": {
+      "scenario": "bench",
+      "valid": true,
+      "error": null,
+      "firmware_elf_sha256": "d3ffb6f1b2a05b1bbf027bc05b778a0b6662093441a0f1c981f78595bdea728e",
+      "stand_identity": {
+        "variant": "bench100",
+        "files": {
+          "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+          "firmware.map": "12a78f83ac5c8dbd32305d229e92b5995ab244b0016332c31c5bac3a2addde2f",
+          "firmware.elf": "d3ffb6f1b2a05b1bbf027bc05b778a0b6662093441a0f1c981f78595bdea728e",
+          "firmware.hex": "d4f9e1285ac689747192e96d3b31926c79cf090a578effdbeb85d3f992f6e4ab",
+          "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+        },
+        "executed": false,
+        "build_id": "002205c5-aca362dcbc6b",
+        "expected_tick_hz": 100,
+        "expected_bench_mode": 1
+      },
+      "requested_mcu_ms": 30000,
+      "first_mcu_ms": null,
+      "last_mcu_ms": null,
+      "continuous_mcu_ms": null,
+      "status_count": 0,
+      "boot_rows_seen": 1,
+      "fatal_rows_seen": 0,
+      "host_seconds": 23.058361083996715,
+      "raw_sha256": "d3d7cedce782f355dc30d5f7906aa4d7579c58b627d446f25af36e89212c4e86",
+      "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+    },
+    "raw_sha256": "d3d7cedce782f355dc30d5f7906aa4d7579c58b627d446f25af36e89212c4e86",
+    "uart": {
+      "SWITCH_ms": {
+        "n": 32,
+        "min": 0,
+        "mean": 0.0625,
+        "max": 1
+      },
+      "ISR_SWITCH_ms": {
+        "n": 32,
+        "min": 0,
+        "mean": 0,
+        "max": 0
+      },
+      "inversion_binary_0_ms": {
+        "n": 30,
+        "min": 20,
+        "mean": 20.633333333333333,
+        "max": 21
+      },
+      "inversion_binary_1_ms": {
+        "n": 30,
+        "min": 50,
+        "mean": 50.03333333333333,
+        "max": 51
+      },
+      "STARVE": {
+        "lower_during": 0,
+        "idle_delta_ms": 0,
+        "lower_recovery": 11
+      },
+      "QUEUE": {
+        "attempts": 64,
+        "sent": 4,
+        "dropped": 60,
+        "received": 4,
+        "timeout_ticks": 0
+      },
+      "STACK": {
+        "coordinator_free": 1044,
+        "high_free": 628,
+        "medium_free": 412,
+        "low_free": 628,
+        "msp_used": 240,
+        "heap_free": 0,
+        "heap_min": 0
+      }
+    },
+    "vcd": {
+      "sha256": "9d9edceb881c75de9c25a6bb3bd90c8ecceb3586b3ce68cad4222508f66d6188",
+      "end_ns": 48074625025,
+      "channels": {
+        "TICK_width_us": {
+          "n": 48073,
+          "min": 3.75,
+          "mean": 7.21386849166892,
+          "max": 51.0
+        },
+        "NOTIFY_width_us": {
+          "n": 125,
+          "min": 54.75,
+          "mean": 17438.007,
+          "max": 99261.675
+        },
+        "LOW_BUSY_width_us": {
+          "n": 60,
+          "min": 19097.525,
+          "mean": 19816.045833333334,
+          "max": 19991.825
+        }
+      },
+      "notify_groups_us": {
+        "task": {
+          "n": 32,
+          "min": 54.75,
+          "mean": 55.34375,
+          "max": 64.25
+        },
+        "ISR": {
+          "n": 32,
+          "min": 63.0,
+          "mean": 63.0,
+          "max": 63.0
+        },
+        "mutex": {
+          "n": 30,
+          "min": 19340.525,
+          "mean": 19932.740833333333,
+          "max": 20242.6
+        },
+        "binary": {
+          "n": 30,
+          "min": 49221.75,
+          "mean": 49290.66583333333,
+          "max": 50218.225
+        },
+        "starvation": {
+          "n": 1,
+          "min": 99261.675,
+          "mean": 99261.675,
+          "max": 99261.675
+        }
+      },
+      "tick_high_fraction": 0.007213624647507066,
+      "matched_idle_5_to_10_seconds": {
+        "width_us": {
+          "n": 5000,
+          "min": 6.0,
+          "mean": 7.09375,
+          "max": 35.5
+        },
+        "handler_fraction": 0.00709375
+      },
+      "limits": "TICK brackets the HAL 1-kHz handler including OS tick at its configured divisor; it excludes PendSV. NOTIFY brackets notification-to-high-task GPIO or resource wait, including instrumentation. UART uses 1-ms HAL quantization. These are diagnostic, not full-product S3 costs."
+    }
+  },
+  "stack-on": {
+    "collector": {
+      "scenario": "stack-on",
+      "valid": true,
+      "error": null,
+      "firmware_elf_sha256": "cb67b232ff19baadb1e79d4a9c694248804c4b4b865c21f42337b306cc078393",
+      "stand_identity": {
+        "variant": "stack-on",
+        "files": {
+          "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+          "firmware.map": "20817fcd31ebdd806a4c74ce43b5a0376fe4ec0b9797b0cc42f841a5eb0ae5d1",
+          "firmware.elf": "cb67b232ff19baadb1e79d4a9c694248804c4b4b865c21f42337b306cc078393",
+          "firmware.hex": "1fbd84f2449a9a69a197355f688a4a3f576a427e4cac255f80ccfc1e6d62dfdb",
+          "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+        },
+        "executed": false,
+        "build_id": "002205c5-aca362dcbc6b",
+        "expected_tick_hz": 1000,
+        "expected_bench_mode": 2
+      },
+      "requested_mcu_ms": 15000,
+      "first_mcu_ms": null,
+      "last_mcu_ms": null,
+      "continuous_mcu_ms": null,
+      "status_count": 0,
+      "boot_rows_seen": 1,
+      "fatal_rows_seen": 1,
+      "host_seconds": 41.68742949998705,
+      "raw_sha256": "3873474bb86e1273716ea39c376086f453c5b174750fbfc022a174cfa3a1e93d",
+      "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+    },
+    "raw_sha256": "3873474bb86e1273716ea39c376086f453c5b174750fbfc022a174cfa3a1e93d",
+    "vcd": {
+      "sha256": "3de4c4e79e0101052a36c69e2493b44b9f178caa455b6c972e88ca6a78ba70a4",
+      "end_ns": 21958302650,
+      "channels": {
+        "TICK_width_us": {
+          "n": 109,
+          "min": 3.75,
+          "mean": 16.52362385321101,
+          "max": 35.25
+        },
+        "NOTIFY_width_us": {
+          "n": 0
+        },
+        "LOW_BUSY_width_us": {
+          "n": 0
+        }
+      }
+    }
+  },
+  "stack-off": {
+    "collector": {
+      "scenario": "stack-off",
+      "valid": true,
+      "error": null,
+      "firmware_elf_sha256": "0f4253073c3ae3e5caf0b216929fd4958e40814f779bf362a8c18b9349cbf0bc",
+      "stand_identity": {
+        "variant": "stack-off",
+        "files": {
+          "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+          "firmware.map": "833432c19ce95277d3da628a9f11b4c38b349b1527615fd35bdfa7934a5d5a6d",
+          "firmware.elf": "0f4253073c3ae3e5caf0b216929fd4958e40814f779bf362a8c18b9349cbf0bc",
+          "firmware.hex": "ba0e9c9996e69273668dfc9aba03592b4cf24b998b446c15ab42e11f4a522933",
+          "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+        },
+        "executed": false,
+        "build_id": "002205c5-aca362dcbc6b",
+        "expected_tick_hz": 1000,
+        "expected_bench_mode": 3
+      },
+      "requested_mcu_ms": 15000,
+      "first_mcu_ms": null,
+      "last_mcu_ms": null,
+      "continuous_mcu_ms": null,
+      "status_count": 0,
+      "boot_rows_seen": 1,
+      "fatal_rows_seen": 0,
+      "host_seconds": 56.47837641698425,
+      "raw_sha256": "48a7b1cf7ea1a7fb72873c8b1a2e4285e87949007b997926715d54d9c70c5a5b",
+      "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+    },
+    "raw_sha256": "48a7b1cf7ea1a7fb72873c8b1a2e4285e87949007b997926715d54d9c70c5a5b",
+    "vcd": {
+      "sha256": "e8a014104bc9dd2738d7056d1ffd0b0f9042ef4d16d7230650bfe64fdb09f938",
+      "end_ns": 19065854900,
+      "channels": {
+        "TICK_width_us": {
+          "n": 19063,
+          "min": 3.75,
+          "mean": 16.51820017835598,
+          "max": 35.25
+        },
+        "NOTIFY_width_us": {
+          "n": 0
+        },
+        "LOW_BUSY_width_us": {
+          "n": 0
+        }
+      }
+    }
+  },
+  "heap": {
+    "collector": {
+      "scenario": "heap",
+      "valid": true,
+      "error": null,
+      "firmware_elf_sha256": "a8b2965e1eb9174986851953eb9bb67af969650ad60fe1e62067197c59e212d5",
+      "stand_identity": {
+        "variant": "heap",
+        "files": {
+          "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+          "firmware.map": "3ac8d36a6bf84dbeeda53b8d1d5dac51249917d9ce060e591e4caaff29b158df",
+          "firmware.elf": "a8b2965e1eb9174986851953eb9bb67af969650ad60fe1e62067197c59e212d5",
+          "firmware.hex": "786b447db5b04bbe35b3f66a8851d30259b36eb2a5cb769f7fcfc3fd3faf5e11",
+          "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+        },
+        "executed": false,
+        "build_id": "002205c5-aca362dcbc6b",
+        "expected_tick_hz": 1000,
+        "expected_bench_mode": 4
+      },
+      "requested_mcu_ms": 15000,
+      "first_mcu_ms": null,
+      "last_mcu_ms": null,
+      "continuous_mcu_ms": null,
+      "status_count": 0,
+      "boot_rows_seen": 1,
+      "fatal_rows_seen": 1,
+      "host_seconds": 42.31715625000652,
+      "raw_sha256": "273c27496a42b1c14fd42a11cc7b8b846b015d3c211ce75e28fe07259173750c",
+      "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+    },
+    "raw_sha256": "273c27496a42b1c14fd42a11cc7b8b846b015d3c211ce75e28fe07259173750c",
+    "vcd": {
+      "sha256": "94962c63fa4ce06c62cefb32f4fc6a1166dd04316c7d5a1855b38f5560513f24",
+      "end_ns": 47049512650,
+      "channels": {
+        "TICK_width_us": {
+          "n": 47047,
+          "min": 3.75,
+          "mean": 16.249987246795758,
+          "max": 35.0
+        },
+        "NOTIFY_width_us": {
+          "n": 0
+        },
+        "LOW_BUSY_width_us": {
+          "n": 0
+        }
+      }
+    }
+  },
+  "stack-adequate": {
+    "collector": {
+      "scenario": "stack-adequate",
+      "valid": true,
+      "error": null,
+      "firmware_elf_sha256": "6f6e7b3625d3ffcf96812581164783c0b5873ae4464e21929e028d1214cc1f30",
+      "stand_identity": {
+        "variant": "stack-adequate",
+        "files": {
+          "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+          "firmware.map": "cd2304d9aea4f1408bbb72e321a42733b7f2b5df6fb37e30a2f8061fff1e699b",
+          "firmware.elf": "6f6e7b3625d3ffcf96812581164783c0b5873ae4464e21929e028d1214cc1f30",
+          "firmware.hex": "7de30cc4c8cac712c0c549f3430c0001bcd9be33228b85044b2880c84d7b8d59",
+          "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+        },
+        "executed": false,
+        "build_id": "002205c5-30238bbdcb63",
+        "expected_tick_hz": 1000,
+        "expected_bench_mode": 5,
+        "source_before": "private/stack-hwm-correction-before",
+        "purpose": "adequate stack measurement for same overflow() path before comparing existing256B test"
+      },
+      "requested_mcu_ms": 15000,
+      "first_mcu_ms": null,
+      "last_mcu_ms": null,
+      "continuous_mcu_ms": null,
+      "status_count": 0,
+      "boot_rows_seen": 1,
+      "fatal_rows_seen": 0,
+      "host_seconds": 23.49145708300057,
+      "raw_sha256": "ee0d7fe85ab0d1e547f55bcf347a6cd79dcbddcfa359c37303708e94a6ff7adc",
+      "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+    },
+    "allocated_bytes": 1536,
+    "free_HWM_bytes_before_report": 912,
+    "observed_used_bytes": 624,
+    "scope": "same overflow path, measured before report formatting; diagnostic only",
+    "raw_sha256": "ee0d7fe85ab0d1e547f55bcf347a6cd79dcbddcfa359c37303708e94a6ff7adc"
+  }
+}

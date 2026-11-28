@@ -1,0 +1,3126 @@
+{
+  "baseline-S1": [
+    {
+      "name": "completed.1",
+      "address": 536871032,
+      "size": 1,
+      "type": 0,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "object.0",
+      "address": 536871036,
+      "size": 24,
+      "type": 0,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "runtime_ms",
+      "address": 134218073,
+      "size": 72,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "tx_free",
+      "address": 134218145,
+      "size": 28,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_perf_add",
+      "address": 134218173,
+      "size": 46,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_perf_release",
+      "address": 134218219,
+      "size": 130,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "byte_guard",
+      "address": 134218349,
+      "size": 68,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "wait_flag",
+      "address": 134218417,
+      "size": 60,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "clear_transfer",
+      "address": 134218477,
+      "size": 48,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "send",
+      "address": 134218525,
+      "size": 92,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_board_imu_read",
+      "address": 134218617,
+      "size": 136,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_board_imu_write",
+      "address": 134218753,
+      "size": 56,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "load32",
+      "address": 134218809,
+      "size": 22,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "store32",
+      "address": 134218831,
+      "size": 16,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_confirm",
+      "address": 134218847,
+      "size": 38,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_InitTick",
+      "address": 134218885,
+      "size": 92,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_RCC_GetSysClockFreq",
+      "address": 134218977,
+      "size": 72,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_RCC_GetPCLK1Freq",
+      "address": 134219049,
+      "size": 40,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_GPIO_Init",
+      "address": 134219089,
+      "size": 360,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_TxISR_8BIT_FIFOEN",
+      "address": 134219449,
+      "size": 120,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_TxISR_16BIT_FIFOEN",
+      "address": 134219569,
+      "size": 124,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_TxISR_8BIT.part.0",
+      "address": 134219693,
+      "size": 50,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_TxISR_16BIT.part.0",
+      "address": 134219693,
+      "size": 50,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_TxISR_8BIT",
+      "address": 134219743,
+      "size": 50,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_TxISR_16BIT",
+      "address": 134219793,
+      "size": 54,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_WaitOnFlagUntilTimeout.constprop.0",
+      "address": 134219847,
+      "size": 198,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "huart2",
+      "address": 536872896,
+      "size": 144,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "FLASH_WaitForLastOperation.constprop.0",
+      "address": 134220045,
+      "size": 92,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_mpu_start.constprop.0",
+      "address": 134220137,
+      "size": 168,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_mpu_read.constprop.0",
+      "address": 134220305,
+      "size": 192,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "emit.constprop.0",
+      "address": 134220497,
+      "size": 64,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_container_pir.constprop.0",
+      "address": 134220561,
+      "size": 52,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_log_check_medium.constprop.0",
+      "address": 134220613,
+      "size": 120,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "custody",
+      "address": 536875600,
+      "size": 384,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "cs_log_crc.constprop.0",
+      "address": 134220733,
+      "size": 52,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_log_decode",
+      "address": 134220785,
+      "size": 196,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "ADC_Disable.constprop.0",
+      "address": 134220981,
+      "size": 116,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_UART_Receive_IT.constprop.0.isra.0",
+      "address": 134221097,
+      "size": 436,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_8BIT_FIFOEN",
+      "address": 134222481,
+      "size": 428,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_16BIT_FIFOEN",
+      "address": 134222025,
+      "size": 424,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_8BIT",
+      "address": 134221641,
+      "size": 176,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_16BIT",
+      "address": 134221817,
+      "size": 176,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_UART_RxCpltCallback.part.0",
+      "address": 134221533,
+      "size": 108,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "rx_at",
+      "address": 536873552,
+      "size": 2048,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "rx_ring",
+      "address": 536873040,
+      "size": 512,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "HAL_UART_ErrorCallback.part.0",
+      "address": 134221993,
+      "size": 32,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_DMAAbortOnError",
+      "address": 134222449,
+      "size": 32,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_FLASH_Lock.isra.0",
+      "address": 134222909,
+      "size": 20,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "erase_flash",
+      "address": 134222929,
+      "size": 148,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "text",
+      "address": 134223077,
+      "size": 132,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "tx_ring",
+      "address": 536875984,
+      "size": 2048,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "event",
+      "address": 134223209,
+      "size": 484,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "adc_read",
+      "address": 134223693,
+      "size": 942,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "selftest",
+      "address": 134224635,
+      "size": 78,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "log_status",
+      "address": 134224713,
+      "size": 104,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "read_flash",
+      "address": 134224817,
+      "size": 40,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "program_flash",
+      "address": 134224857,
+      "size": 184,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_log_open.constprop.0",
+      "address": 134225041,
+      "size": 212,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_container_imu.constprop.0",
+      "address": 134225253,
+      "size": 624,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "perf",
+      "address": 536872320,
+      "size": 576,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "tx_block",
+      "address": 536871612,
+      "size": 128,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "snapshot",
+      "address": 536871744,
+      "size": 576,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "APBPrescTable",
+      "address": 134242012,
+      "size": 32,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "names.0",
+      "address": 134242068,
+      "size": 32,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "AHBPrescTable",
+      "address": 134242100,
+      "size": 64,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "CSWTCH.66",
+      "address": 134242164,
+      "size": 3,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "UARTPrescTable",
+      "address": 134242168,
+      "size": 24,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "strings.0",
+      "address": 134242224,
+      "size": 48,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "perf_names",
+      "address": 134242272,
+      "size": 32,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "SystemCoreClock",
+      "address": 536870912,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uwTickPrio",
+      "address": 536870916,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "stats_row",
+      "address": 536870920,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "dump_slot",
+      "address": 536870924,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uwTick",
+      "address": 536871064,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "clock_last",
+      "address": 536871068,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "clock_fraction",
+      "address": 536871072,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "clock_ms",
+      "address": 536871076,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "tx_tail",
+      "address": 536871080,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "tx_head",
+      "address": 536871084,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "pFlash",
+      "address": 536871088,
+      "size": 24,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "mpu",
+      "address": 536871112,
+      "size": 16,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "container",
+      "address": 536871128,
+      "size": 76,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "adc",
+      "address": 536871204,
+      "size": 100,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "rx_byte",
+      "address": 536871304,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "rx_head",
+      "address": 536871308,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "rx_tail",
+      "address": 536871312,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "rx_dropped",
+      "address": 536871316,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "rx_peak",
+      "address": 536871320,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "tx_dropped",
+      "address": 536871324,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "tx_peak",
+      "address": 536871328,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "light",
+      "address": 536871332,
+      "size": 32,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "baseline_logged",
+      "address": 536871364,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "imu_result",
+      "address": 536871365,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "imu",
+      "address": 536871368,
+      "size": 28,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "hi2c1",
+      "address": 536871396,
+      "size": 76,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "last_retry",
+      "address": 536871472,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "raw",
+      "address": 536871476,
+      "size": 14,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "next_imu",
+      "address": 536871492,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "next_adc",
+      "address": 536871496,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "last_tick",
+      "address": 536871500,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "load_start",
+      "address": 536871504,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "loop_previous",
+      "address": 536871508,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "tx_busy",
+      "address": 536871512,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "busy_us",
+      "address": 536871516,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "reader",
+      "address": 536871520,
+      "size": 72,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "load_permille",
+      "address": 536871592,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "load_max",
+      "address": 536871596,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "cs_heap_high",
+      "address": 536871600,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "storage_announced",
+      "address": 536871604,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "__sbrk_heap_end",
+      "address": 536871608,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 8
+    },
+    {
+      "name": "impure_data",
+      "address": 536870932,
+      "size": 96,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "_malloc_usable_size_r",
+      "address": 134230997,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM1_CC_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "HardFault_Handler",
+      "address": 134225879,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__malloc_unlock",
+      "address": 134230993,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SysTick_Handler",
+      "address": 134225885,
+      "size": 16,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "memmove",
+      "address": 134230313,
+      "size": 172,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "PendSV_Handler",
+      "address": 134225883,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "snprintf",
+      "address": 134227681,
+      "size": 132,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "NMI_Handler",
+      "address": 134225877,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "I2C1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__errno",
+      "address": 134227073,
+      "size": 12,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "errno",
+      "address": 536878040,
+      "size": 4,
+      "type": 1,
+      "binding": 1,
+      "section": 8
+    },
+    {
+      "name": "__aeabi_fadd",
+      "address": 134231381,
+      "size": 828,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "sqrtf",
+      "address": 134231017,
+      "size": 72,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "DMAMUX1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "memcpy",
+      "address": 134227393,
+      "size": 162,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fcmpgt",
+      "address": 134231341,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_svfprintf_r",
+      "address": 134228661,
+      "size": 572,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_uldivmod",
+      "address": 134235013,
+      "size": 62,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__udivsi3",
+      "address": 134234733,
+      "size": 266,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_i2f",
+      "address": 134235641,
+      "size": 156,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "vsnprintf",
+      "address": 134227949,
+      "size": 108,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__lesf2",
+      "address": 134232985,
+      "size": 134,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SPI1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__udivmoddi4",
+      "address": 134235169,
+      "size": 406,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_sbrk_r",
+      "address": 134230953,
+      "size": 36,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__gnu_thumb1_case_uqi",
+      "address": 134234673,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__nesf2",
+      "address": 134232769,
+      "size": 76,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__fdlib_version",
+      "address": 536871028,
+      "size": 1,
+      "type": 1,
+      "binding": 1,
+      "section": 7
+    },
+    {
+      "name": "__aeabi_lmul",
+      "address": 134235077,
+      "size": 90,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_realloc_r",
+      "address": 134230873,
+      "size": 78,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__libc_init_array",
+      "address": 134227085,
+      "size": 68,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "EXTI2_3_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "ADC1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_sbrk",
+      "address": 134226981,
+      "size": 76,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM17_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fsub",
+      "address": 134233709,
+      "size": 860,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "RTC_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_sniprintf_r",
+      "address": 134227557,
+      "size": 122,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "Reset_Handler",
+      "address": 134241905,
+      "size": 56,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "vsniprintf",
+      "address": 134227949,
+      "size": 108,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fcmpun",
+      "address": 134234569,
+      "size": 42,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fcmpge",
+      "address": 134231361,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__gtsf2",
+      "address": 134232845,
+      "size": 140,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fcmple",
+      "address": 134231321,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "sniprintf",
+      "address": 134227681,
+      "size": 132,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__ssputs_r",
+      "address": 134228169,
+      "size": 216,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__clzsi2",
+      "address": 134234613,
+      "size": 60,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_snprintf_r",
+      "address": 134227557,
+      "size": 122,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM16_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "memchr",
+      "address": 134230197,
+      "size": 116,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_free_r",
+      "address": 134230485,
+      "size": 192,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM3_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "RCC_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "EXTI4_15_IRQHandler",
+      "address": 134225901,
+      "size": 28,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__gnu_thumb1_case_shi",
+      "address": 134234693,
+      "size": 20,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "DMA1_Channel1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "Default_Handler",
+      "address": 134241984,
+      "size": 2,
+      "type": 0,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__ssprint_r",
+      "address": 134228385,
+      "size": 276,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM14_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_f2iz",
+      "address": 134235577,
+      "size": 64,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__eqsf2",
+      "address": 134232769,
+      "size": 76,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fdiv",
+      "address": 134232209,
+      "size": 560,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "memcmp",
+      "address": 134227321,
+      "size": 70,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "EXTI0_1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_ldiv0",
+      "address": 134235009,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_vsnprintf_r",
+      "address": 134228057,
+      "size": 110,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__malloc_lock",
+      "address": 134230989,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "memset",
+      "address": 134227153,
+      "size": 166,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__ieee754_sqrtf",
+      "address": 134231089,
+      "size": 176,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "main",
+      "address": 134235821,
+      "size": 6084,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__ltsf2",
+      "address": 134232985,
+      "size": 134,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SVC_Handler",
+      "address": 134225881,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_malloc_r",
+      "address": 134230677,
+      "size": 196,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_cfcmple",
+      "address": 134231273,
+      "size": 16,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "strcmp",
+      "address": 134227813,
+      "size": 132,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SystemInit",
+      "address": 134227057,
+      "size": 16,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__gesf2",
+      "address": 134232845,
+      "size": 140,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_printf_common",
+      "address": 134229233,
+      "size": 314,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_impure_ptr",
+      "address": 536870928,
+      "size": 4,
+      "type": 1,
+      "binding": 1,
+      "section": 7
+    },
+    {
+      "name": "__aeabi_fcmpeq",
+      "address": 134231289,
+      "size": 12,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fmul",
+      "address": 134233121,
+      "size": 588,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_svfiprintf_r",
+      "address": 134228661,
+      "size": 572,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_cfrcmple",
+      "address": 134231265,
+      "size": 24,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "WWDG_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_vsniprintf_r",
+      "address": 134228057,
+      "size": 110,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "DMA1_Channel2_3_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_fcmplt",
+      "address": 134231301,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_uidivmod",
+      "address": 134235001,
+      "size": 8,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "USART2_IRQHandler",
+      "address": 134225929,
+      "size": 1040,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_cfcmpeq",
+      "address": 134231273,
+      "size": 16,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_idiv0",
+      "address": 134235009,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "FLASH_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_exit",
+      "address": 134226969,
+      "size": 12,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__muldi3",
+      "address": 134235077,
+      "size": 90,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "USART1_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_printf_i",
+      "address": 134229549,
+      "size": 648,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__malloc_sbrk_start",
+      "address": 536878036,
+      "size": 4,
+      "type": 1,
+      "binding": 1,
+      "section": 8
+    },
+    {
+      "name": "TIM1_BRK_UP_TRG_COM_IRQHandler",
+      "address": 134241985,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__malloc_free_list",
+      "address": 536878032,
+      "size": 4,
+      "type": 1,
+      "binding": 1,
+      "section": 8
+    },
+    {
+      "name": "__gnu_thumb1_case_uhi",
+      "address": 134234713,
+      "size": 20,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    }
+  ],
+  "bench1000": [
+    {
+      "name": "completed.1",
+      "address": 536871028,
+      "size": 1,
+      "type": 0,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "object.0",
+      "address": 536871032,
+      "size": 24,
+      "type": 0,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "vTaskSuspendAll",
+      "address": 134218081,
+      "size": 16,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "uxTaskGetStackHighWaterMark",
+      "address": 134218097,
+      "size": 32,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "prvResetNextTaskUnblockTime",
+      "address": 134218129,
+      "size": 28,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskGetSchedulerState",
+      "address": 134218157,
+      "size": 24,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vListInsert",
+      "address": 134218181,
+      "size": 46,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vPortStartFirstTask",
+      "address": 134218227,
+      "size": 50,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vPortYield",
+      "address": 134218277,
+      "size": 24,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "prvIdleTask",
+      "address": 134218301,
+      "size": 20,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vPortEnterCritical",
+      "address": 134218321,
+      "size": 24,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "ulSetInterruptMaskFromISR",
+      "address": 134218345,
+      "size": 8,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vClearInterruptMaskFromISR",
+      "address": 134218353,
+      "size": 6,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_InitTick",
+      "address": 134218359,
+      "size": 90,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_RCC_GetSysClockFreq",
+      "address": 134218449,
+      "size": 72,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_RCC_GetPCLK1Freq",
+      "address": 134218521,
+      "size": 40,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_GPIO_Init",
+      "address": 134218561,
+      "size": 360,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "busy",
+      "address": 134218921,
+      "size": 24,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "put.constprop.0",
+      "address": 134218945,
+      "size": 20,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_WaitOnFlagUntilTimeout.constprop.0",
+      "address": 134218965,
+      "size": 196,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "huart2",
+      "address": 536876188,
+      "size": 144,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "HAL_UART_Transmit.constprop.0",
+      "address": 134219161,
+      "size": 212,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_UART_Receive_IT.constprop.0.isra.0",
+      "address": 134219373,
+      "size": 436,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_8BIT_FIFOEN",
+      "address": 134223241,
+      "size": 428,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_16BIT_FIFOEN",
+      "address": 134222465,
+      "size": 424,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_8BIT",
+      "address": 134222889,
+      "size": 176,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_RxISR_16BIT",
+      "address": 134223065,
+      "size": 176,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_UART_ErrorCallback.part.0",
+      "address": 134219809,
+      "size": 60,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "UART_DMAAbortOnError",
+      "address": 134219869,
+      "size": 32,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "uxListRemove.isra.0",
+      "address": 134219901,
+      "size": 32,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "prvAddCurrentTaskToDelayedList",
+      "address": 134219933,
+      "size": 124,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_rtos_fatal",
+      "address": 134220057,
+      "size": 64,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskIncrementTick",
+      "address": 134220121,
+      "size": 296,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vTaskPlaceOnEventList",
+      "address": 134220417,
+      "size": 28,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskRemoveFromEventList",
+      "address": 134220445,
+      "size": 188,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "prvTaskExitError",
+      "address": 134220633,
+      "size": 40,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vPortExitCritical",
+      "address": 134220673,
+      "size": 36,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskResumeAll",
+      "address": 134220709,
+      "size": 240,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vTaskDelay",
+      "address": 134220949,
+      "size": 52,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskCheckForTimeOut",
+      "address": 134221001,
+      "size": 80,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "prvListTasksWithinSingleList",
+      "address": 134221081,
+      "size": 208,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "idle_runtime",
+      "address": 134221289,
+      "size": 168,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "prvUnlockQueue",
+      "address": 134221457,
+      "size": 120,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xQueueSemaphoreTake",
+      "address": 134221577,
+      "size": 612,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "vTaskGenericNotifyGiveFromISR.constprop.0",
+      "address": 134222189,
+      "size": 200,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "wake_io",
+      "address": 134222389,
+      "size": 2,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "HAL_UART_RxCpltCallback.part.0",
+      "address": 134222391,
+      "size": 74,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "ulTaskGenericNotifyTake.constprop.0.isra.0",
+      "address": 134223669,
+      "size": 76,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "medium",
+      "address": 134223745,
+      "size": 32,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "wait_high",
+      "address": 134223777,
+      "size": 60,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskGenericNotify.constprop.0.isra.0",
+      "address": 134223837,
+      "size": 148,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xQueueGenericReset.constprop.0.isra.0",
+      "address": 134223985,
+      "size": 140,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "print",
+      "address": 134224125,
+      "size": 328,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xQueueGenericSend.constprop.0",
+      "address": 134224453,
+      "size": 436,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "run",
+      "address": 134224889,
+      "size": 820,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "high",
+      "address": 134225709,
+      "size": 164,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "low",
+      "address": 134225873,
+      "size": 164,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "xTaskCreateStatic.constprop.0",
+      "address": 134226037,
+      "size": 436,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "cs_runtime_poll",
+      "address": 134226473,
+      "size": 2,
+      "type": 2,
+      "binding": 0,
+      "section": 2
+    },
+    {
+      "name": "controls",
+      "address": 536874284,
+      "size": 368,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "coordinator_stack",
+      "address": 536874652,
+      "size": 1536,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "high_stack",
+      "address": 536873516,
+      "size": 768,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "medium_stack",
+      "address": 536873004,
+      "size": 512,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "low_stack",
+      "address": 536872236,
+      "size": 768,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "idle_stack",
+      "address": 536871852,
+      "size": 384,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "APBPrescTable",
+      "address": 134231468,
+      "size": 32,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "AHBPrescTable",
+      "address": 134231500,
+      "size": 64,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "CSWTCH.66",
+      "address": 134231564,
+      "size": 3,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "UARTPrescTable",
+      "address": 134231568,
+      "size": 24,
+      "type": 1,
+      "binding": 0,
+      "section": 3
+    },
+    {
+      "name": "uxCriticalNesting",
+      "address": 536870912,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 6
+    },
+    {
+      "name": "SystemCoreClock",
+      "address": 536870916,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 6
+    },
+    {
+      "name": "uwTickPrio",
+      "address": 536870920,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 6
+    },
+    {
+      "name": "uxTopUsedPriority",
+      "address": 536870924,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 6
+    },
+    {
+      "name": "uxSchedulerSuspended",
+      "address": 536871056,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "pxDelayedTaskList",
+      "address": 536871064,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xNextTaskUnblockTime",
+      "address": 536871068,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xSchedulerRunning",
+      "address": 536871072,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "pxReadyTasksLists",
+      "address": 536871076,
+      "size": 100,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uwTick",
+      "address": 536871176,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "rx_byte",
+      "address": 536871180,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "rx_dropped",
+      "address": 536871184,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uart_ore",
+      "address": 536871188,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uart_other",
+      "address": 536871192,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xTickCount",
+      "address": 536871196,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xSuspendedTaskList",
+      "address": 536871200,
+      "size": 20,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "pxOverflowDelayedTaskList",
+      "address": 536871220,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xNumOfOverflows",
+      "address": 536871224,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uxTopReadyPriority",
+      "address": 536871228,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xYieldPending",
+      "address": 536871232,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xPendedTicks",
+      "address": 536871236,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xPendingReadyList",
+      "address": 536871240,
+      "size": 20,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uxCurrentNumberOfTasks",
+      "address": 536871260,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "rx_head",
+      "address": 536871264,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "rx_tail",
+      "address": 536871268,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "rx_peak",
+      "address": 536871272,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "medium_done",
+      "address": 536871276,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "high_done",
+      "address": 536871280,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "mode",
+      "address": 536871284,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "low_done",
+      "address": 536871288,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "low_task",
+      "address": 536871292,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "high_wait",
+      "address": 536871296,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "isr_armed",
+      "address": 536871300,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "binary",
+      "address": 536871304,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "mutex",
+      "address": 536871308,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "resource",
+      "address": 536871312,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "held",
+      "address": 536871316,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "high_task",
+      "address": 536871320,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "medium_task",
+      "address": 536871324,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "low_count",
+      "address": 536871328,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "queue",
+      "address": 536871332,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "coordinator",
+      "address": 536871336,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "released_at",
+      "address": 536871340,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xDelayedTaskList1",
+      "address": 536871344,
+      "size": 20,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "xDelayedTaskList2",
+      "address": 536871364,
+      "size": 20,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "uxTaskNumber",
+      "address": 536871384,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "ulTotalRunTime",
+      "address": 536871388,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "ulTaskSwitchedInTime",
+      "address": 536871392,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "switches",
+      "address": 536871396,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "hi2c1",
+      "address": 536871400,
+      "size": 76,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "mutex_control",
+      "address": 536871476,
+      "size": 80,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "binary_control",
+      "address": 536871556,
+      "size": 80,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "queue_control",
+      "address": 536871636,
+      "size": 80,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "queue_bytes",
+      "address": 536871716,
+      "size": 16,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "idle_control",
+      "address": 536871732,
+      "size": 92,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "cs_scheduler_running",
+      "address": 536871824,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "divider.0",
+      "address": 536871828,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "tx_busy",
+      "address": 536871832,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "__sbrk_heap_end",
+      "address": 536871836,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "cs_heap_high",
+      "address": 536871840,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "calibration_pending",
+      "address": 536871844,
+      "size": 1,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "overflow_completed",
+      "address": 536871848,
+      "size": 4,
+      "type": 1,
+      "binding": 0,
+      "section": 7
+    },
+    {
+      "name": "impure_data",
+      "address": 536870932,
+      "size": 96,
+      "type": 1,
+      "binding": 0,
+      "section": 6
+    },
+    {
+      "name": "TIM1_CC_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "HardFault_Handler",
+      "address": 134226743,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SysTick_Handler",
+      "address": 134226745,
+      "size": 160,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "PendSV_Handler",
+      "address": 134226673,
+      "size": 68,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "NMI_Handler",
+      "address": 134226741,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "I2C1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__errno",
+      "address": 134228077,
+      "size": 12,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "pxCurrentTCB",
+      "address": 536871060,
+      "size": 4,
+      "type": 1,
+      "binding": 1,
+      "section": 7
+    },
+    {
+      "name": "DMAMUX1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "memcpy",
+      "address": 134228325,
+      "size": 162,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__udivsi3",
+      "address": 134228621,
+      "size": 266,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SPI1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__gnu_thumb1_case_uqi",
+      "address": 134228581,
+      "size": 18,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__libc_init_array",
+      "address": 134228089,
+      "size": 68,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "EXTI2_3_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "ADC1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_sbrk",
+      "address": 134227985,
+      "size": 76,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM17_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "RTC_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "Reset_Handler",
+      "address": 134231361,
+      "size": 56,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "TIM16_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "TIM3_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "RCC_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "EXTI4_15_IRQHandler",
+      "address": 134226905,
+      "size": 28,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__gnu_thumb1_case_shi",
+      "address": 134228601,
+      "size": 20,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "DMA1_Channel1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "Default_Handler",
+      "address": 134231440,
+      "size": 2,
+      "type": 0,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM14_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "vTaskSwitchContext",
+      "address": 134226475,
+      "size": 198,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "EXTI0_1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_ldiv0",
+      "address": 134228897,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "memset",
+      "address": 134228157,
+      "size": 166,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "main",
+      "address": 134228901,
+      "size": 2460,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SVC_Handler",
+      "address": 134226473,
+      "size": 2,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "SystemInit",
+      "address": 134228061,
+      "size": 16,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "_impure_ptr",
+      "address": 536870928,
+      "size": 4,
+      "type": 1,
+      "binding": 1,
+      "section": 6
+    },
+    {
+      "name": "WWDG_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "DMA1_Channel2_3_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_uidivmod",
+      "address": 134228889,
+      "size": 8,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "USART2_IRQHandler",
+      "address": 134226933,
+      "size": 1040,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "__aeabi_idiv0",
+      "address": 134228897,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "FLASH_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "_exit",
+      "address": 134227973,
+      "size": 12,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "USART1_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    },
+    {
+      "name": "strlen",
+      "address": 134228489,
+      "size": 92,
+      "type": 2,
+      "binding": 1,
+      "section": 2
+    },
+    {
+      "name": "TIM1_BRK_UP_TRG_COM_IRQHandler",
+      "address": 134231441,
+      "size": 2,
+      "type": 2,
+      "binding": 2,
+      "section": 2
+    }
+  ]
+}

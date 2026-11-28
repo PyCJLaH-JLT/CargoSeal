@@ -1,0 +1,30 @@
+{
+  "scenario": "heap",
+  "valid": true,
+  "error": null,
+  "firmware_elf_sha256": "a8b2965e1eb9174986851953eb9bb67af969650ad60fe1e62067197c59e212d5",
+  "stand_identity": {
+    "variant": "heap",
+    "files": {
+      "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+      "firmware.map": "3ac8d36a6bf84dbeeda53b8d1d5dac51249917d9ce060e591e4caaff29b158df",
+      "firmware.elf": "a8b2965e1eb9174986851953eb9bb67af969650ad60fe1e62067197c59e212d5",
+      "firmware.hex": "786b447db5b04bbe35b3f66a8851d30259b36eb2a5cb769f7fcfc3fd3faf5e11",
+      "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+    },
+    "executed": false,
+    "build_id": "002205c5-aca362dcbc6b",
+    "expected_tick_hz": 1000,
+    "expected_bench_mode": 4
+  },
+  "requested_mcu_ms": 15000,
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "continuous_mcu_ms": null,
+  "status_count": 0,
+  "boot_rows_seen": 1,
+  "fatal_rows_seen": 1,
+  "host_seconds": 42.31715625000652,
+  "raw_sha256": "273c27496a42b1c14fd42a11cc7b8b846b015d3c211ce75e28fe07259173750c",
+  "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+}

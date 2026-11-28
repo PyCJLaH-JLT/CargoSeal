@@ -1,0 +1,32 @@
+{
+  "scenario": "stack-adequate",
+  "valid": true,
+  "error": null,
+  "firmware_elf_sha256": "6f6e7b3625d3ffcf96812581164783c0b5873ae4464e21929e028d1214cc1f30",
+  "stand_identity": {
+    "variant": "stack-adequate",
+    "files": {
+      "diagram.json": "fcfd61ee7cd3ced45fe5a2cf47e2fc5cb55866b44f23bf46b769d14eae364149",
+      "firmware.map": "cd2304d9aea4f1408bbb72e321a42733b7f2b5df6fb37e30a2f8061fff1e699b",
+      "firmware.elf": "6f6e7b3625d3ffcf96812581164783c0b5873ae4464e21929e028d1214cc1f30",
+      "firmware.hex": "7de30cc4c8cac712c0c549f3430c0001bcd9be33228b85044b2880c84d7b8d59",
+      "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+    },
+    "executed": false,
+    "build_id": "002205c5-30238bbdcb63",
+    "expected_tick_hz": 1000,
+    "expected_bench_mode": 5,
+    "source_before": "private/stack-hwm-correction-before",
+    "purpose": "adequate stack measurement for same overflow() path before comparing existing256B test"
+  },
+  "requested_mcu_ms": 15000,
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "continuous_mcu_ms": null,
+  "status_count": 0,
+  "boot_rows_seen": 1,
+  "fatal_rows_seen": 0,
+  "host_seconds": 23.49145708300057,
+  "raw_sha256": "ee0d7fe85ab0d1e547f55bcf347a6cd79dcbddcfa359c37303708e94a6ff7adc",
+  "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+}

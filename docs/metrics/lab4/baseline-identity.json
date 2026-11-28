@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-15T13:09:27.134921+00:00",
+  "manifest": "docs/metrics/lab3-build/manifest.json",
+  "all_sources_match": true,
+  "mismatches": [],
+  "frozen_elf_sha256": "4ed0f50d97b74b8b4ba2bb74a5432d72f866ca0757d987942e3dc1519fe7cb99",
+  "build_id": "90392f53-2e36b428364c",
+  "rebuilt": {
+    "firmware.elf": "68981b7baee4942df1d6471009e2504990d0f79959decc2d077d3c528620fa34",
+    "firmware.hex": "f58f338478d0ec680e9b86b99606d1ed6716295e95017a17d4317f7d4ad368bf",
+    "firmware.bin": "acde8588c57234f0a862b7eaa82148108911af7cb0d78476c6d58265d8f0ed64"
+  },
+  "measured": {
+    "firmware.elf": "4ed0f50d97b74b8b4ba2bb74a5432d72f866ca0757d987942e3dc1519fe7cb99",
+    "firmware.hex": "f58f338478d0ec680e9b86b99606d1ed6716295e95017a17d4317f7d4ad368bf",
+    "firmware.bin": "acde8588c57234f0a862b7eaa82148108911af7cb0d78476c6d58265d8f0ed64"
+  },
+  "machine_code_equal": true
+}

@@ -6,10 +6,10 @@ image:
 	docker build -t $(IMAGE) docker
 
 build: image
-	python3 tools/lab3_version.py
+	test -s firmware/build-id.txt || python3 tools/lab3_version.py
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all
+		make -C firmware all $(FW_ARGS)
 
 clean:
 	$(MAKE) -C firmware clean
@@ -25,3 +25,11 @@ flash:
 	@printf 'Form B: use Wokwi: Start Simulator after make build.\n'
 monitor:
 	@printf 'Form B: use Wokwi Terminal, 115200 8N1, commands terminated by LF.\n'
+
+.PHONY: build-lab3
+build-lab3: image
+	docker run --rm -v "$(CURDIR):/workspace" -w /workspace --user "$(shell id -u):$(shell id -g)" $(IMAGE) make -C firmware/lab3 all
+
+.PHONY: build-lab3-observed
+build-lab3-observed: image
+	docker run --rm -v "$(CURDIR):/workspace" -w /workspace --user "$(shell id -u):$(shell id -g)" $(IMAGE) make -C firmware/lab3-observed all

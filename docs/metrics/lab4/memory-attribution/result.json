@@ -1,0 +1,27 @@
+{
+  "scope": "ARM ABI sizeof only; no newproductELF or optimization attempt",
+  "StaticTask_t": 92,
+  "StaticQueue_t": 80,
+  "delivery": 28,
+  "task_stacks_bytes": 2688,
+  "TCBs3_bytes": 276,
+  "queue_and_mutex_controls_bytes": 160,
+  "delivery_storage8_bytes": 224,
+  "other_bss_bytes": 6364,
+  "map": {
+    "data": 128,
+    "bss": 9712,
+    "MSP_reserve": 1536,
+    "RAM_total": 11376,
+    "merged_ltrans_text": 17276,
+    "merged_ltrans_bss": 9680
+  },
+  "separate_kernel_object_flash_attribution": null,
+  "reason": "LTO merged own/HAL/kernel into one ltrans; no faithful tasks.o/queue.o/list.o/port.o size from finalmap",
+  "files": {
+    "sizes.c": "6e953092a7a177d6f7fdd27886408a4fb5b9b099f5e056fc23759bce0004d44d",
+    "sizes.o": "c3457f4c0cbd1a9fa134b1c61c7b9e9ced4e58d6b3261ac4c3ac8f4c16f02a4f",
+    "sizes.txt": "88d2b30eb06741be55e0a5f66ffed0b888de455342ee5c608f45520dcbf7eb0b",
+    "build.log": "4025eeb24fdae3409cf0f31c5b933c7862290878eafb7948f531cfd451e49ced"
+  }
+}

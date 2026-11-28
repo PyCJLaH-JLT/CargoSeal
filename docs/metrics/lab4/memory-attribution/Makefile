@@ -1,0 +1,3 @@
+.PHONY: build
+build:
+	docker run --rm -v '/Users/pliffdax/Projects/university/Study/People/Літвінов Руслан Олексійович/2026-Fall/SP/Lab01/Work/CargoSeal:/source:ro' -v '/Users/pliffdax/Projects/university/Study/People/Літвінов Руслан Олексійович/2026-Fall/SP/Lab04/Work/memory-attribution:/out' -w /out cargoseal-build:lab2 sh -c 'arm-none-eabi-gcc -mcpu=cortex-m0plus -mthumb -ffreestanding -c sizes.c -I/source/firmware -I/source/firmware/Core/Inc -I/source/firmware/Middlewares/FreeRTOS/include -I/source/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0 -o sizes.o && arm-none-eabi-nm -S --size-sort sizes.o > sizes.txt'

@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-11-17T14:39:18.112395+00:00",
+  "finished_utc": "2026-11-17T14:43:59.664459+00:00",
+  "collector_sha256": "60108ea88d391041d9972b544685ac7510cce1dbd3d029164ce4d64f76d1211f",
+  "scenario": "startup",
+  "valid": true,
+  "error": null,
+  "firmware_elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+  "stand_identity": {
+    "variant": "observed-startup-delayed",
+    "build_id": "lab3obs-3e652ab71d50",
+    "elf_sha256": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+    "files": {
+      "diagram.json": "872f7fe1b38ce1839495b8e01a9cb134e93212d902549dc23a055e711c082821",
+      "firmware.map": "94d4e0c5d8d22552523c97ebe00679d46dab68542720e55f89a46d45bcba6359",
+      "firmware.elf": "803c92becfcf55a76a015782ff615a5da6a671e04880e6b6dd87d15cf77f4d88",
+      "firmware.hex": "14dd72035f84f171804f9abecfa48d1abe330f307317ff4aa5f4c8b1378cac4a",
+      "wokwi.toml": "c86630c8512bfe515332dda39d3a83cfe8a927df682209fd7c4a646076293327"
+    },
+    "source": "firmware/lab3-observed",
+    "source_changes_from_measured_lab3": [
+      "build-id.txt",
+      "Board/runtime.c"
+    ],
+    "executed": false,
+    "purpose": "IMU at0x69 from reset; firmware starts0x68 and retries; select0x69 by command at2s; delayed first valid IMU while PIR/ADC continue"
+  },
+  "requested_mcu_ms": 150000,
+  "first_mcu_ms": 280,
+  "last_mcu_ms": 152274,
+  "continuous_mcu_ms": 151994,
+  "status_count": 32,
+  "boot_rows_seen": 1,
+  "fatal_rows_seen": 0,
+  "host_seconds": 281.55172524999944,
+  "raw_sha256": "8ba30a3a1a2df54a5acccedabc8ad165e2abf7d393c9e0fe104d1915522010f9",
+  "rule": "Host elapsed never establishes MCU duration; diagnostic executables never establish CargoSeal product FRs."
+}

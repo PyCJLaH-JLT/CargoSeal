@@ -4,7 +4,7 @@ from pathlib import Path
 import hashlib,json,subprocess
 def source_version(repo):
     sources=[p for p in (repo/'firmware').rglob('*') if p.is_file()
-             and 'build' not in p.relative_to(repo/'firmware').parts and p.name!='build-id.txt']
+             and not any(part.startswith('build') for part in p.relative_to(repo/'firmware').parts)]
     sources += [repo/'diagram.json',repo/'wokwi.toml']
     hashes={str(p.relative_to(repo)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(sources)}
     digest=hashlib.sha256(json.dumps(hashes,sort_keys=True).encode()).hexdigest()

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "bench1000",
+    "returncode": 0
+  },
+  {
+    "name": "bench100",
+    "returncode": 0
+  },
+  {
+    "name": "stack-on",
+    "returncode": 0
+  },
+  {
+    "name": "stack-off",
+    "returncode": 0
+  },
+  {
+    "name": "heap",
+    "returncode": 0
+  }
+]

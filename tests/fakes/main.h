@@ -5,7 +5,9 @@
 #include <stdint.h>
 typedef enum { HAL_OK, HAL_ERROR, HAL_BUSY, HAL_TIMEOUT } HAL_StatusTypeDef;
 typedef struct { unsigned unused; } I2C_HandleTypeDef;
-typedef struct { unsigned unused; } UART_HandleTypeDef;
+typedef struct { unsigned unused; uint32_t ErrorCode; } UART_HandleTypeDef;
+#define HAL_UART_ERROR_ORE 8U
+#define HAL_UART_ERROR_FE 4U
 typedef struct { uint32_t ClockPrescaler,Resolution,DataAlign,ScanConvMode,EOCSelection,NbrOfConversion,
 ExternalTrigConv,ExternalTrigConvEdge,Overrun,SamplingTimeCommon1,SamplingTimeCommon2,TriggerFrequencyMode; } ADC_InitTypeDef;
 typedef struct { void *Instance;ADC_InitTypeDef Init; } ADC_HandleTypeDef;

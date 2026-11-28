@@ -1,0 +1,370 @@
+{
+  "scope": "own wire-flood run,60alternatingMODE;noRX/TXdrops",
+  "mode_pairs": [
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 5001302155.555555,
+      "response_start_ns": 5023173450,
+      "complete_us": 23520.6
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 5501302155.555555,
+      "response_start_ns": 5523156025,
+      "complete_us": 23503.175
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 6001302155.555555,
+      "response_start_ns": 6023051875,
+      "complete_us": 23399.025
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 6501302155.555555,
+      "response_start_ns": 6523104700,
+      "complete_us": 23451.85
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 7001302155.555555,
+      "response_start_ns": 7023060400,
+      "complete_us": 23407.55
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 7501302155.555555,
+      "response_start_ns": 7523131125,
+      "complete_us": 23478.275
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 8001302155.555555,
+      "response_start_ns": 8023033325,
+      "complete_us": 23380.475
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 8501302155.555555,
+      "response_start_ns": 8523042275,
+      "complete_us": 23389.425
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 9001302155.555555,
+      "response_start_ns": 9023132375,
+      "complete_us": 23479.525
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 9501302155.555555,
+      "response_start_ns": 9523034700,
+      "complete_us": 23381.85
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 10001302155.555555,
+      "response_start_ns": 10023173775,
+      "complete_us": 23520.925
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 10501302155.555555,
+      "response_start_ns": 10523397900,
+      "complete_us": 23745.05
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 11001302155.555555,
+      "response_start_ns": 11023228500,
+      "complete_us": 23575.65
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 11501302155.555555,
+      "response_start_ns": 11523287075,
+      "complete_us": 23634.225
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 12001302155.555555,
+      "response_start_ns": 12023380400,
+      "complete_us": 23727.55
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 12501302155.555555,
+      "response_start_ns": 12523343400,
+      "complete_us": 23690.55
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 13001302155.555555,
+      "response_start_ns": 13023291825,
+      "complete_us": 23638.975
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 13501302155.555555,
+      "response_start_ns": 13523373650,
+      "complete_us": 23720.8
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 14001302155.555555,
+      "response_start_ns": 14023380250,
+      "complete_us": 23727.4
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 14501302155.555555,
+      "response_start_ns": 14523370575,
+      "complete_us": 23717.725
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 15001302155.555555,
+      "response_start_ns": 15023298650,
+      "complete_us": 23645.8
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 15501302155.555555,
+      "response_start_ns": 15523304750,
+      "complete_us": 23651.9
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 16001302155.555555,
+      "response_start_ns": 16023347575,
+      "complete_us": 23694.725
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 16501302155.555555,
+      "response_start_ns": 16523331650,
+      "complete_us": 23678.8
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 17001302155.555555,
+      "response_start_ns": 17023386750,
+      "complete_us": 23733.9
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 17501302155.555557,
+      "response_start_ns": 17523342375,
+      "complete_us": 23689.525
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 18001302155.555557,
+      "response_start_ns": 18023427875,
+      "complete_us": 23775.025
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 18501302155.555557,
+      "response_start_ns": 18523447700,
+      "complete_us": 23794.85
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 19001302155.555557,
+      "response_start_ns": 19023378725,
+      "complete_us": 23725.875
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 19501302155.555557,
+      "response_start_ns": 19523370000,
+      "complete_us": 23717.15
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 20001302155.555557,
+      "response_start_ns": 20023450950,
+      "complete_us": 23798.1
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 20501302155.555557,
+      "response_start_ns": 20523416025,
+      "complete_us": 23763.175
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 21001302155.555557,
+      "response_start_ns": 21023441225,
+      "complete_us": 23788.375
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 21501302155.555557,
+      "response_start_ns": 21523506550,
+      "complete_us": 23853.7
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 22001302155.555557,
+      "response_start_ns": 22023573725,
+      "complete_us": 23920.875
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 22501302155.555557,
+      "response_start_ns": 22523454725,
+      "complete_us": 23801.875
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 23001302155.555557,
+      "response_start_ns": 23023543200,
+      "complete_us": 23890.35
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 23501302155.555557,
+      "response_start_ns": 23523525600,
+      "complete_us": 23872.75
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 24001302155.555557,
+      "response_start_ns": 24023515425,
+      "complete_us": 23862.575
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 24501302155.555557,
+      "response_start_ns": 24523383625,
+      "complete_us": 23730.775
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 25001302155.555557,
+      "response_start_ns": 25023427925,
+      "complete_us": 23775.075
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 25501302155.555557,
+      "response_start_ns": 25523519000,
+      "complete_us": 23866.15
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 26001302155.555557,
+      "response_start_ns": 26023508775,
+      "complete_us": 23855.925
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 26501302155.555557,
+      "response_start_ns": 26523550500,
+      "complete_us": 23897.65
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 27001302155.555557,
+      "response_start_ns": 27023443925,
+      "complete_us": 23791.075
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 27501302155.555557,
+      "response_start_ns": 27523478200,
+      "complete_us": 23825.35
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 28001302155.555557,
+      "response_start_ns": 28023515500,
+      "complete_us": 23862.65
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 28501302155.555557,
+      "response_start_ns": 28523559125,
+      "complete_us": 23906.275
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 29001302155.555557,
+      "response_start_ns": 29023547700,
+      "complete_us": 23894.85
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 29501302155.555557,
+      "response_start_ns": 29523423725,
+      "complete_us": 23770.875
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 30001302155.555557,
+      "response_start_ns": 30023501350,
+      "complete_us": 23848.5
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 30501302155.555557,
+      "response_start_ns": 30523532225,
+      "complete_us": 23879.375
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 31001302155.555557,
+      "response_start_ns": 31023582900,
+      "complete_us": 23930.05
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 31501302155.555557,
+      "response_start_ns": 31523487525,
+      "complete_us": 23834.675
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 32001302155.555557,
+      "response_start_ns": 32023542450,
+      "complete_us": 23889.6
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 32501302155.555557,
+      "response_start_ns": 32523443050,
+      "complete_us": 23790.2
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 33001302155.555557,
+      "response_start_ns": 33023594100,
+      "complete_us": 23941.25
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 33501302155.555557,
+      "response_start_ns": 33523559000,
+      "complete_us": 23906.15
+    },
+    {
+      "command": "MODE TRANSPORT",
+      "delimiter_end_ns": 34001302155.555557,
+      "response_start_ns": 34023503150,
+      "complete_us": 23850.3
+    },
+    {
+      "command": "MODE INSTALLED",
+      "delimiter_end_ns": 34501302155.55556,
+      "response_start_ns": 34523522775,
+      "complete_us": 23869.925
+    }
+  ],
+  "n": 60,
+  "min_us": 23380.475,
+  "max_us": 23941.25,
+  "method": "same ownLab3decoder: RXdelimiterend to estimatedresponseCRLFend,1152008N1",
+  "vcd_sha256": "2b1c2862e0d685dc075ff22349fb87ccb6311da7464f471fbc4c44744ec15694"
+}

@@ -1,0 +1,4 @@
+BOOT CargoSeal_OS build=002205c5-30238bbdcb63
+BENCH START tick_hz=1000 mode=5
+STACK_ADEQUATE free_bytes=912 allocated_bytes=1536 survived=256
+STACK_OFF survived=256

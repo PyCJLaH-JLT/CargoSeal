@@ -1,0 +1,41 @@
+{"utc": "2026-11-17T14:11:51.825745+00:00", "host_monotonic": 183171.864663958, "command": "STATS"}
+{"utc": "2026-11-17T14:11:51.827556+00:00", "host_monotonic": 183171.865024208, "command": "LOG STATUS"}
+{"utc": "2026-11-17T14:11:51.827919+00:00", "host_monotonic": 183171.865387, "command": "STATUS"}
+{"utc": "2026-11-17T14:11:52.834294+00:00", "host_monotonic": 183172.871773708, "command": "STATUS"}
+{"utc": "2026-11-17T14:11:53.048153+00:00", "host_monotonic": 183173.085623166, "command": "STATS"}
+{"utc": "2026-11-17T14:11:53.048247+00:00", "host_monotonic": 183173.085710791, "command": "LOG STATUS"}
+{"utc": "2026-11-17T14:11:53.882788+00:00", "host_monotonic": 183173.920264208, "command": "STATUS"}
+{"utc": "2026-11-17T14:11:54.888760+00:00", "host_monotonic": 183174.926228208, "command": "STATUS"}
+{"utc": "2026-11-17T14:11:59.897715+00:00", "host_monotonic": 183179.935184, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:04.919257+00:00", "host_monotonic": 183184.956716291, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:09.941836+00:00", "host_monotonic": 183189.979290916, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:14.958349+00:00", "host_monotonic": 183194.995795208, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:19.978551+00:00", "host_monotonic": 183200.016026833, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:24.996859+00:00", "host_monotonic": 183205.034295625, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:30.032679+00:00", "host_monotonic": 183210.070107583, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:35.063951+00:00", "host_monotonic": 183215.101372375, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:40.089371+00:00", "host_monotonic": 183220.126792375, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:45.133157+00:00", "host_monotonic": 183225.170563958, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:50.162255+00:00", "host_monotonic": 183230.199656208, "command": "STATUS"}
+{"utc": "2026-11-17T14:12:55.183184+00:00", "host_monotonic": 183235.220585958, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:00.215358+00:00", "host_monotonic": 183240.252745166, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:05.257864+00:00", "host_monotonic": 183245.295260166, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:10.295648+00:00", "host_monotonic": 183250.33303525, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:15.349298+00:00", "host_monotonic": 183255.386665875, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:20.396339+00:00", "host_monotonic": 183260.433702041, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:25.411288+00:00", "host_monotonic": 183265.448648041, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:30.463734+00:00", "host_monotonic": 183270.501084375, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:35.478300+00:00", "host_monotonic": 183275.51564375, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:40.507661+00:00", "host_monotonic": 183280.544997708, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:45.554232+00:00", "host_monotonic": 183285.591624166, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:50.582004+00:00", "host_monotonic": 183290.619349291, "command": "STATUS"}
+{"utc": "2026-11-17T14:13:55.599121+00:00", "host_monotonic": 183295.636447291, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:00.601117+00:00", "host_monotonic": 183300.638427583, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:05.633971+00:00", "host_monotonic": 183305.671282458, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:10.648346+00:00", "host_monotonic": 183310.685642833, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:15.686640+00:00", "host_monotonic": 183315.723929458, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:20.733916+00:00", "host_monotonic": 183320.771203916, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:25.761994+00:00", "host_monotonic": 183325.799274958, "command": "STATUS"}
+{"utc": "2026-11-17T14:14:25.814980+00:00", "host_monotonic": 183325.852262083, "command": "STATS"}
+{"utc": "2026-11-17T14:14:25.815139+00:00", "host_monotonic": 183325.85241775, "command": "LOG STATUS"}
+{"utc": "2026-11-17T14:14:25.815219+00:00", "host_monotonic": 183325.852502666, "command": "LOG DUMP"}

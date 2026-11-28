@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "errors": [],
+  "continuous_mcu_ms": 242197,
+  "samples": 50,
+  "build_ids": [
+    "lab3obs-3e652ab71d50"
+  ],
+  "raw_sha256": "618c64e64648bfbc08490022beb293a8a359bd8841757ce4ad0c859569fd8cb0"
+}

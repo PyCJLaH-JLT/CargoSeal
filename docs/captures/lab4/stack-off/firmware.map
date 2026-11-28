@@ -1,0 +1,2077 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (atexit)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+                              build-stack-off/syscalls.o (symbol from plugin) (__errno)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (exit)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (__libc_fini_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o) (_global_impure_ptr)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (__libc_init_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (memset)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o) (__register_exitproc)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o) (__call_exitprocs)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+                              build-stack-off/container.o (symbol from plugin) (sqrtf)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o) (__ieee754_sqrtf)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o) (__fdlib_version)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o) (__aeabi_fcmplt)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o) (__aeabi_fadd)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o) (__aeabi_fdiv)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o) (__eqsf2)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o) (__gesf2)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o) (__lesf2)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o) (__aeabi_fmul)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o) (__aeabi_fsub)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o) (__aeabi_fcmpun)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o) (__clzsi2)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o (memcpy)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o (strlen)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o (__gnu_thumb1_case_uqi)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o (__gnu_thumb1_case_shi)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o (__aeabi_uidiv)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o (__aeabi_idiv)
+/usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .rodata        0x0000000000000000       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text          0x0000000000000000       0x74 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.extab     0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.exidx     0x0000000000000000       0x10 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .debug_line    0x0000000000000000       0x8c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .debug_str     0x0000000000000000       0x94 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.attributes
+                0x0000000000000000       0x1b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .comment       0x0000000000000000       0x34 /tmp/ccLQYr4K.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cc2liKS0.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cclACVa6.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccTfpcL9.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccuKY5ux.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccEyo7yh.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cclooH1N.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccvtgpIn.debug.temp.o
+ .debug_info    0x0000000000000000      0x3db /tmp/ccW9B59O.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x137 /tmp/ccW9B59O.debug.temp.o
+ .debug_line    0x0000000000000000      0x116 /tmp/ccW9B59O.debug.temp.o
+ .debug_str     0x0000000000000000      0x300 /tmp/ccW9B59O.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccW9B59O.debug.temp.o
+ .debug_info    0x0000000000000000      0x3ec /tmp/ccS4JmCE.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x15b /tmp/ccS4JmCE.debug.temp.o
+ .debug_line    0x0000000000000000      0x10e /tmp/ccS4JmCE.debug.temp.o
+ .debug_str     0x0000000000000000      0x2e1 /tmp/ccS4JmCE.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccS4JmCE.debug.temp.o
+ .debug_info    0x0000000000000000      0x71b /tmp/ccyFVHMB.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x157 /tmp/ccyFVHMB.debug.temp.o
+ .debug_line    0x0000000000000000       0x8b /tmp/ccyFVHMB.debug.temp.o
+ .debug_str     0x0000000000000000      0x40d /tmp/ccyFVHMB.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccyFVHMB.debug.temp.o
+ .debug_info    0x0000000000000000      0x7f8 /tmp/ccFUGl6X.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x159 /tmp/ccFUGl6X.debug.temp.o
+ .debug_line    0x0000000000000000       0xc9 /tmp/ccFUGl6X.debug.temp.o
+ .debug_str     0x0000000000000000      0x580 /tmp/ccFUGl6X.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccFUGl6X.debug.temp.o
+ .debug_info    0x0000000000000000      0x1ed /tmp/ccu4u4RC.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xe9 /tmp/ccu4u4RC.debug.temp.o
+ .debug_line    0x0000000000000000       0x76 /tmp/ccu4u4RC.debug.temp.o
+ .debug_str     0x0000000000000000      0x2af /tmp/ccu4u4RC.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccu4u4RC.debug.temp.o
+ .debug_info    0x0000000000000000      0x35b /tmp/ccZLdSJc.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x137 /tmp/ccZLdSJc.debug.temp.o
+ .debug_line    0x0000000000000000       0x93 /tmp/ccZLdSJc.debug.temp.o
+ .debug_str     0x0000000000000000      0x2ad /tmp/ccZLdSJc.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccZLdSJc.debug.temp.o
+ .debug_info    0x0000000000000000      0x19f /tmp/ccAHV0VB.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xc3 /tmp/ccAHV0VB.debug.temp.o
+ .debug_line    0x0000000000000000       0x71 /tmp/ccAHV0VB.debug.temp.o
+ .debug_str     0x0000000000000000      0x1ef /tmp/ccAHV0VB.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccAHV0VB.debug.temp.o
+ .debug_info    0x0000000000000000     0x1284 /tmp/cclEqm1t.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x193 /tmp/cclEqm1t.debug.temp.o
+ .debug_line    0x0000000000000000      0x167 /tmp/cclEqm1t.debug.temp.o
+ .debug_str     0x0000000000000000      0xeae /tmp/cclEqm1t.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cclEqm1t.debug.temp.o
+ .debug_info    0x0000000000000000      0xa0d /tmp/cccZEunt.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x1a7 /tmp/cccZEunt.debug.temp.o
+ .debug_line    0x0000000000000000      0x154 /tmp/cccZEunt.debug.temp.o
+ .debug_str     0x0000000000000000      0x97a /tmp/cccZEunt.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cccZEunt.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cc4NDeGb.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cciwvSid.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccKllrpv.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccFjHia0.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cclAUNuG.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccXcb6p0.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccO14KKX.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccNMFsdR.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccBQ4xtG.debug.temp.o
+ .debug_info    0x0000000000000000      0x535 /tmp/ccDqUCm3.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x198 /tmp/ccDqUCm3.debug.temp.o
+ .debug_line    0x0000000000000000      0x13e /tmp/ccDqUCm3.debug.temp.o
+ .debug_str     0x0000000000000000      0x4b7 /tmp/ccDqUCm3.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccDqUCm3.debug.temp.o
+ .debug_info    0x0000000000000000      0x797 /tmp/cco78ZhD.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x1a9 /tmp/cco78ZhD.debug.temp.o
+ .debug_line    0x0000000000000000      0x11c /tmp/cco78ZhD.debug.temp.o
+ .debug_str     0x0000000000000000      0x65d /tmp/cco78ZhD.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cco78ZhD.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccHkmElx.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccsE4GKc.debug.temp.o
+ .debug_info    0x0000000000000000      0x57d /tmp/ccTqFqa7.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xf1 /tmp/ccTqFqa7.debug.temp.o
+ .debug_line    0x0000000000000000      0x141 /tmp/ccTqFqa7.debug.temp.o
+ .debug_str     0x0000000000000000      0x60c /tmp/ccTqFqa7.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccTqFqa7.debug.temp.o
+ .debug_info    0x0000000000000000      0x561 /tmp/cckG1mpU.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xfb /tmp/cckG1mpU.debug.temp.o
+ .debug_line    0x0000000000000000       0xee /tmp/cckG1mpU.debug.temp.o
+ .debug_str     0x0000000000000000      0x42f /tmp/cckG1mpU.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cckG1mpU.debug.temp.o
+ .debug_info    0x0000000000000000      0x4e9 /tmp/ccKYmgq1.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x15b /tmp/ccKYmgq1.debug.temp.o
+ .debug_line    0x0000000000000000      0x129 /tmp/ccKYmgq1.debug.temp.o
+ .debug_str     0x0000000000000000      0x458 /tmp/ccKYmgq1.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccKYmgq1.debug.temp.o
+ .debug_info    0x0000000000000000      0x5ab /tmp/ccxe4rgx.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x111 /tmp/ccxe4rgx.debug.temp.o
+ .debug_line    0x0000000000000000      0x117 /tmp/ccxe4rgx.debug.temp.o
+ .debug_str     0x0000000000000000      0x41c /tmp/ccxe4rgx.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccxe4rgx.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cceO0wva.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cc0L3SEO.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccF10n3P.debug.temp.o
+ .debug_info    0x0000000000000000      0xcbe /tmp/ccAxqAH0.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x1bc /tmp/ccAxqAH0.debug.temp.o
+ .debug_line    0x0000000000000000      0x180 /tmp/ccAxqAH0.debug.temp.o
+ .debug_str     0x0000000000000000      0xa26 /tmp/ccAxqAH0.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccAxqAH0.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/cckvLtcW.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccC5x5yJ.debug.temp.o
+ .debug_info    0x0000000000000000      0x3a7 /tmp/ccUliSp6.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x15b /tmp/ccUliSp6.debug.temp.o
+ .debug_line    0x0000000000000000       0xf5 /tmp/ccUliSp6.debug.temp.o
+ .debug_str     0x0000000000000000      0x483 /tmp/ccUliSp6.debug.temp.o
+ .comment       0x0000000000000000       0x34 /tmp/ccUliSp6.debug.temp.o
+ .text          0x0000000000000000       0x14 build-stack-off/startup_stm32c031xx.o
+ .data          0x0000000000000000        0x0 build-stack-off/startup_stm32c031xx.o
+ .bss           0x0000000000000000        0x0 build-stack-off/startup_stm32c031xx.o
+ .text          0x0000000000000000       0x10 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_info    0x0000000000000000      0x100 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_abbrev  0x0000000000000000       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_loc     0x0000000000000000       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_line    0x0000000000000000       0xc3 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_str     0x0000000000000000      0x1e2 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_frame   0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .text          0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_info    0x0000000000000000      0x81a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_abbrev  0x0000000000000000      0x1ba /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_loc     0x0000000000000000       0x22 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_line    0x0000000000000000      0x16b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_str     0x0000000000000000      0x521 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_frame   0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+ .text          0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_info    0x0000000000000000      0x102 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_abbrev  0x0000000000000000       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_loc     0x0000000000000000       0x46 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_line    0x0000000000000000       0xef /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_str     0x0000000000000000      0x1da /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .rodata        0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .text          0x0000000000000000       0xd0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .bss           0x0000000000000000       0x8c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_info    0x0000000000000000      0x269 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_abbrev  0x0000000000000000      0x1bd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_loc     0x0000000000000000      0x203 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_line    0x0000000000000000      0x201 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_str     0x0000000000000000      0x290 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_frame   0x0000000000000000       0x3c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .text          0x0000000000000000       0xfc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .bss           0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_info    0x0000000000000000      0x249 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_abbrev  0x0000000000000000      0x179 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_loc     0x0000000000000000      0x273 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_ranges  0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_line    0x0000000000000000      0x219 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_str     0x0000000000000000      0x254 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_frame   0x0000000000000000       0x3c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .text          0x0000000000000000       0x48 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_info    0x0000000000000000      0x161 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_abbrev  0x0000000000000000       0xee /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_loc     0x0000000000000000       0x70 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_line    0x0000000000000000      0x171 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_str     0x0000000000000000      0x223 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+ .text          0x0000000000000000       0xb0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_info    0x0000000000000000      0x24e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_abbrev  0x0000000000000000      0x10a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_loc     0x0000000000000000      0x2ff /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_ranges  0x0000000000000000       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_line    0x0000000000000000      0x2c7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_str     0x0000000000000000      0x236 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .data          0x0000000000000000        0x1 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .debug_info    0x0000000000000000       0xbb /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .debug_abbrev  0x0000000000000000       0x6f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .debug_aranges
+                0x0000000000000000       0x18 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .debug_line    0x0000000000000000       0x97 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .debug_str     0x0000000000000000      0x1ed /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+ .text          0x0000000000000000       0x74 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .debug_line    0x0000000000000000       0x75 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .debug_str     0x0000000000000000       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .ARM.attributes
+                0x0000000000000000       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+ .text          0x0000000000000000      0x33c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_info    0x0000000000000000      0x343 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_abbrev  0x0000000000000000      0x166 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_loc     0x0000000000000000      0xaa3 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_ranges  0x0000000000000000      0x200 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_line    0x0000000000000000      0x625 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_str     0x0000000000000000      0x2ce /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .debug_frame   0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+ .text          0x0000000000000000      0x230 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .rodata        0x0000000000000000       0x80 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_info    0x0000000000000000      0x376 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_abbrev  0x0000000000000000      0x155 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_loc     0x0000000000000000      0x7e5 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_ranges  0x0000000000000000       0xb8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_line    0x0000000000000000      0x51b /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_str     0x0000000000000000      0x2f3 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .debug_frame   0x0000000000000000       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+ .text          0x0000000000000000       0x4c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_info    0x0000000000000000      0x22c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_abbrev  0x0000000000000000      0x140 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_loc     0x0000000000000000       0xc9 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_ranges  0x0000000000000000       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_line    0x0000000000000000      0x10c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_str     0x0000000000000000      0x1fc /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+ .text          0x0000000000000000       0x8c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_info    0x0000000000000000      0x24a /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_abbrev  0x0000000000000000      0x156 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_loc     0x0000000000000000      0x253 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_ranges  0x0000000000000000       0x58 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_line    0x0000000000000000      0x160 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_str     0x0000000000000000      0x220 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+ .text          0x0000000000000000       0x88 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_info    0x0000000000000000      0x24a /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_abbrev  0x0000000000000000      0x156 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_loc     0x0000000000000000      0x240 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_ranges  0x0000000000000000       0x58 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_line    0x0000000000000000      0x157 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_str     0x0000000000000000      0x220 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+ .text          0x0000000000000000      0x24c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .rodata        0x0000000000000000       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_info    0x0000000000000000      0x3ff /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_abbrev  0x0000000000000000      0x164 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_loc     0x0000000000000000      0x98f /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_ranges  0x0000000000000000       0xc0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_line    0x0000000000000000      0x556 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_str     0x0000000000000000      0x2f3 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .debug_frame   0x0000000000000000       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+ .text          0x0000000000000000      0x35c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_info    0x0000000000000000      0x363 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_abbrev  0x0000000000000000      0x166 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_loc     0x0000000000000000      0xd5b /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_ranges  0x0000000000000000      0x260 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_line    0x0000000000000000      0x6ce /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_str     0x0000000000000000      0x2ce /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .debug_frame   0x0000000000000000       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+ .text          0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_info    0x0000000000000000      0x21a /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_abbrev  0x0000000000000000      0x12f /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_loc     0x0000000000000000       0x92 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_ranges  0x0000000000000000       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_line    0x0000000000000000       0xc5 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_str     0x0000000000000000      0x206 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .ARM.attributes
+                0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+ .text          0x0000000000000000       0x3c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .debug_line    0x0000000000000000       0x74 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .debug_str     0x0000000000000000       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x0000000000000000       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .text          0x0000000000000000      0x1d4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_line    0x0000000000000000       0x73 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_str     0x0000000000000000       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x0000000000000000       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .rodata        0x0000000000000000       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .eh_frame      0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x0000000020000000 0x0000000000003000 xrw
+FLASH            0x0000000008000000 0x0000000000007000 xr
+JOURNAL          0x0000000008007000 0x0000000000001000 r
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+LOAD build-stack-off/runtime_rtos.o
+LOAD /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+LOAD /tmp/ccLQYr4K.debug.temp.o
+LOAD /tmp/cc2liKS0.debug.temp.o
+LOAD /tmp/cclACVa6.debug.temp.o
+LOAD /tmp/ccTfpcL9.debug.temp.o
+LOAD /tmp/ccuKY5ux.debug.temp.o
+LOAD /tmp/ccEyo7yh.debug.temp.o
+LOAD /tmp/cclooH1N.debug.temp.o
+LOAD /tmp/ccvtgpIn.debug.temp.o
+LOAD /tmp/ccW9B59O.debug.temp.o
+LOAD /tmp/ccS4JmCE.debug.temp.o
+LOAD /tmp/ccyFVHMB.debug.temp.o
+LOAD /tmp/ccFUGl6X.debug.temp.o
+LOAD /tmp/ccu4u4RC.debug.temp.o
+LOAD /tmp/ccZLdSJc.debug.temp.o
+LOAD /tmp/ccAHV0VB.debug.temp.o
+LOAD /tmp/cclEqm1t.debug.temp.o
+LOAD /tmp/cccZEunt.debug.temp.o
+LOAD /tmp/cc4NDeGb.debug.temp.o
+LOAD /tmp/cciwvSid.debug.temp.o
+LOAD /tmp/ccKllrpv.debug.temp.o
+LOAD /tmp/ccFjHia0.debug.temp.o
+LOAD /tmp/cclAUNuG.debug.temp.o
+LOAD /tmp/ccXcb6p0.debug.temp.o
+LOAD /tmp/ccO14KKX.debug.temp.o
+LOAD /tmp/ccNMFsdR.debug.temp.o
+LOAD /tmp/ccBQ4xtG.debug.temp.o
+LOAD /tmp/ccDqUCm3.debug.temp.o
+LOAD /tmp/cco78ZhD.debug.temp.o
+LOAD /tmp/ccHkmElx.debug.temp.o
+LOAD /tmp/ccsE4GKc.debug.temp.o
+LOAD /tmp/ccTqFqa7.debug.temp.o
+LOAD /tmp/cckG1mpU.debug.temp.o
+LOAD /tmp/ccKYmgq1.debug.temp.o
+LOAD /tmp/ccxe4rgx.debug.temp.o
+LOAD /tmp/cceO0wva.debug.temp.o
+LOAD /tmp/cc0L3SEO.debug.temp.o
+LOAD /tmp/ccF10n3P.debug.temp.o
+LOAD /tmp/ccAxqAH0.debug.temp.o
+LOAD /tmp/cckvLtcW.debug.temp.o
+LOAD /tmp/ccC5x5yJ.debug.temp.o
+LOAD /tmp/ccUliSp6.debug.temp.o
+LOAD build-stack-off/rtos_support.o
+LOAD build-stack-off/integer_format.o
+LOAD build-stack-off/tasks.o
+LOAD build-stack-off/queue.o
+LOAD build-stack-off/list.o
+LOAD build-stack-off/port.o
+LOAD build-stack-off/diagnostics.o
+LOAD build-stack-off/log_medium.o
+LOAD build-stack-off/imu_bus.o
+LOAD build-stack-off/custody_log.o
+LOAD build-stack-off/container.o
+LOAD build-stack-off/commands.o
+LOAD build-stack-off/mpu6050.o
+LOAD build-stack-off/light.o
+LOAD build-stack-off/stm32c0xx_hal_adc.o
+LOAD build-stack-off/stm32c0xx_hal_adc_ex.o
+LOAD build-stack-off/main.o
+LOAD build-stack-off/stm32c0xx_it.o
+LOAD build-stack-off/stm32c0xx_hal_msp.o
+LOAD build-stack-off/syscalls.o
+LOAD build-stack-off/sysmem.o
+LOAD build-stack-off/stm32c0xx_hal.o
+LOAD build-stack-off/stm32c0xx_hal_cortex.o
+LOAD build-stack-off/stm32c0xx_hal_rcc.o
+LOAD build-stack-off/stm32c0xx_hal_rcc_ex.o
+LOAD build-stack-off/stm32c0xx_hal_flash.o
+LOAD build-stack-off/stm32c0xx_hal_flash_ex.o
+LOAD build-stack-off/stm32c0xx_hal_gpio.o
+LOAD build-stack-off/stm32c0xx_hal_dma.o
+LOAD build-stack-off/stm32c0xx_hal_dma_ex.o
+LOAD build-stack-off/stm32c0xx_hal_pwr.o
+LOAD build-stack-off/stm32c0xx_hal_pwr_ex.o
+LOAD build-stack-off/stm32c0xx_hal_exti.o
+LOAD build-stack-off/stm32c0xx_hal_i2c.o
+LOAD build-stack-off/stm32c0xx_hal_i2c_ex.o
+LOAD build-stack-off/stm32c0xx_hal_uart.o
+LOAD build-stack-off/stm32c0xx_hal_uart_ex.o
+LOAD build-stack-off/system_stm32c0xx.o
+LOAD build-stack-off/rtos_bench.o
+LOAD build-stack-off/heap_4.o
+LOAD build-stack-off/startup_stm32c031xx.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a
+END GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+                0x0000000020003000                _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000000000000000                _Min_Heap_Size = 0x0
+                0x0000000000000600                _Min_Stack_Size = 0x600
+
+.isr_vector     0x0000000008000000       0xc0
+                0x0000000008000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x0000000008000000       0xc0 build-stack-off/startup_stm32c031xx.o
+                0x0000000008000000                g_pfnVectors
+                0x00000000080000c0                . = ALIGN (0x4)
+
+.text           0x00000000080000c0     0x35d8
+                0x00000000080000c0                . = ALIGN (0x4)
+ *(.text)
+ .text          0x00000000080000c0       0x98 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ *fill*         0x0000000008000158        0x8 
+ .text          0x0000000008000160     0x27fc /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                0x0000000008001f40                SVC_Handler
+                0x0000000008001f42                vTaskSwitchContext
+                0x00000000080023de                PendSV_Handler
+                0x0000000008002424                NMI_Handler
+                0x0000000008002426                HardFault_Handler
+                0x0000000008002428                SysTick_Handler
+                0x00000000080024c8                EXTI4_15_IRQHandler
+                0x00000000080024e4                USART2_IRQHandler
+                0x00000000080028f4                _exit
+                0x0000000008002900                _sbrk
+                0x000000000800294c                SystemInit
+ .text          0x000000000800295c        0xc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+                0x000000000800295c                __errno
+ .text          0x0000000008002968       0x44 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+                0x0000000008002968                __libc_init_array
+ .text          0x00000000080029ac       0xa8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+                0x00000000080029ac                memset
+ .text          0x0000000008002a54       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+                0x0000000008002a54                memcpy
+ .text          0x0000000008002af8       0x5c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+                0x0000000008002af8                strlen
+ .text          0x0000000008002b54       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+                0x0000000008002b54                __gnu_thumb1_case_uqi
+ .text          0x0000000008002b68       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+                0x0000000008002b68                __gnu_thumb1_case_shi
+ .text          0x0000000008002b7c      0x114 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                0x0000000008002b7c                __udivsi3
+                0x0000000008002b7c                __aeabi_uidiv
+                0x0000000008002c88                __aeabi_uidivmod
+ .text          0x0000000008002c90        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                0x0000000008002c90                __aeabi_ldiv0
+                0x0000000008002c90                __aeabi_idiv0
+ *(.text*)
+ .text.startup  0x0000000008002c94      0x998 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                0x0000000008002c94                main
+ .text.Reset_Handler
+                0x000000000800362c       0x50 build-stack-off/startup_stm32c031xx.o
+                0x000000000800362c                Reset_Handler
+ .text.Default_Handler
+                0x000000000800367c        0x2 build-stack-off/startup_stm32c031xx.o
+                0x000000000800367c                TIM1_CC_IRQHandler
+                0x000000000800367c                I2C1_IRQHandler
+                0x000000000800367c                DMAMUX1_IRQHandler
+                0x000000000800367c                SPI1_IRQHandler
+                0x000000000800367c                EXTI2_3_IRQHandler
+                0x000000000800367c                ADC1_IRQHandler
+                0x000000000800367c                TIM17_IRQHandler
+                0x000000000800367c                RTC_IRQHandler
+                0x000000000800367c                TIM16_IRQHandler
+                0x000000000800367c                TIM3_IRQHandler
+                0x000000000800367c                RCC_IRQHandler
+                0x000000000800367c                DMA1_Channel1_IRQHandler
+                0x000000000800367c                Default_Handler
+                0x000000000800367c                TIM14_IRQHandler
+                0x000000000800367c                EXTI0_1_IRQHandler
+                0x000000000800367c                WWDG_IRQHandler
+                0x000000000800367c                DMA1_Channel2_3_IRQHandler
+                0x000000000800367c                FLASH_IRQHandler
+                0x000000000800367c                USART1_IRQHandler
+                0x000000000800367c                TIM1_BRK_UP_TRG_COM_IRQHandler
+ *(.glue_7)
+ .glue_7        0x000000000800367e        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x000000000800367e        0x0 linker stubs
+ *(.eh_frame)
+ *fill*         0x000000000800367e        0x2 
+ .eh_frame      0x0000000008003680        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ *(.init)
+ .init          0x0000000008003680        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                0x0000000008003680                _init
+ .init          0x0000000008003684        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x000000000800368c        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                0x000000000800368c                _fini
+ .fini          0x0000000008003690        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+                0x0000000008003698                . = ALIGN (0x4)
+                0x0000000008003698                _etext = .
+
+.vfp11_veneer   0x0000000008003698        0x0
+ .vfp11_veneer  0x0000000008003698        0x0 linker stubs
+
+.v4_bx          0x0000000008003698        0x0
+ .v4_bx         0x0000000008003698        0x0 linker stubs
+
+.iplt           0x0000000008003698        0x0
+ .iplt          0x0000000008003698        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.rodata         0x0000000008003698      0x280
+                0x0000000008003698                . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x0000000008003698       0x7c /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ *(.rodata*)
+ .rodata.str1.1
+                0x0000000008003714      0x202 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                        0x21f (size before relaxing)
+                0x0000000008003918                . = ALIGN (0x4)
+ *fill*         0x0000000008003916        0x2 
+
+.rel.dyn        0x0000000008003918        0x0
+ .rel.iplt      0x0000000008003918        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x0000000008003918        0x0
+                0x0000000008003918                __exidx_start = .
+ *(.ARM.exidx*)
+                0x0000000008003918                __exidx_end = .
+
+.preinit_array  0x0000000008003918        0x0
+                0x0000000008003918                PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x0000000008003918                PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000008003918        0x4
+                0x0000000008003918                PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x0000000008003918        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x000000000800391c                PROVIDE (__init_array_end = .)
+
+.fini_array     0x000000000800391c        0x4
+                0x000000000800391c                PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x000000000800391c        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x0000000008003920                PROVIDE (__fini_array_end = .)
+                0x0000000008003920                _sidata = LOADADDR (.data)
+
+.data           0x0000000020000000       0x74 load address 0x0000000008003920
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                _sdata = .
+ *(.data)
+ .data          0x0000000020000000       0x10 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .data          0x0000000020000010       0x64 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+                0x0000000020000010                _impure_ptr
+ *(.data*)
+                0x0000000020000074                . = ALIGN (0x4)
+                0x0000000020000074                _edata = .
+
+.tm_clone_table
+                0x0000000020000074        0x0 load address 0x0000000008003994
+ .tm_clone_table
+                0x0000000020000074        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .tm_clone_table
+                0x0000000020000074        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+
+.igot.plt       0x0000000020000074        0x0 load address 0x0000000008003994
+ .igot.plt      0x0000000020000074        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x0000000020000074                . = ALIGN (0x4)
+
+.bss            0x0000000020000074     0x1814 load address 0x0000000008003994
+                0x0000000020000074                _sbss = .
+                0x0000000020000074                __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x0000000020000074       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .bss           0x0000000020000090     0x17f8 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                0x0000000020000094                pxCurrentTCB
+ *(.bss*)
+ *(COMMON)
+                0x0000000020001888                . = ALIGN (0x4)
+                0x0000000020001888                _ebss = .
+                0x0000000020001888                __bss_end__ = _ebss
+
+._user_heap_stack
+                0x0000000020001888      0x600 load address 0x0000000008003994
+                0x0000000020001888                . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                0x0000000020001888                PROVIDE (_end = .)
+                0x0000000020001888                . = (. + _Min_Heap_Size)
+                0x0000000020001e88                . = (. + _Min_Stack_Size)
+ *fill*         0x0000000020001888      0x600 
+                0x0000000020001e88                . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x0000000000000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x0000000000000000       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .ARM.attributes
+                0x000000000000001e       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x000000000000004a       0x2a /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .ARM.attributes
+                0x0000000000000074       0x22 build-stack-off/startup_stm32c031xx.o
+ .ARM.attributes
+                0x0000000000000096       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .ARM.attributes
+                0x00000000000000c2       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000000000000ee       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x000000000000011a       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x0000000000000146       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x0000000000000172       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .ARM.attributes
+                0x000000000000019e       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .ARM.attributes
+                0x00000000000001bc       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .ARM.attributes
+                0x00000000000001da       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000000000001f8       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x0000000000000216       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .ARM.attributes
+                0x0000000000000242       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+OUTPUT(build-stack-off/firmware.elf elf32-littlearm)
+LOAD linker stubs
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+
+.debug_info     0x0000000000000000    0x18c5a
+ .debug_info    0x0000000000000000     0x5e68 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_info    0x0000000000005e68     0x2542 /tmp/ccLQYr4K.debug.temp.o
+                0x0000000000005e68                runtime_rtos.c.a7e36168
+ .debug_info    0x00000000000083aa      0xd7d /tmp/cc2liKS0.debug.temp.o
+                0x00000000000083aa                rtos_support.c.84f3e3cd
+ .debug_info    0x0000000000009127      0x246 /tmp/cclACVa6.debug.temp.o
+                0x0000000000009127                integer_format.c.9165902a
+ .debug_info    0x000000000000936d     0x1906 /tmp/ccTfpcL9.debug.temp.o
+                0x000000000000936d                tasks.c.9f55c156
+ .debug_info    0x000000000000ac73      0xf61 /tmp/ccuKY5ux.debug.temp.o
+                0x000000000000ac73                queue.c.c87e8ed2
+ .debug_info    0x000000000000bbd4      0x286 /tmp/ccEyo7yh.debug.temp.o
+                0x000000000000bbd4                list.c.566dc574
+ .debug_info    0x000000000000be5a      0x1e0 /tmp/cclooH1N.debug.temp.o
+                0x000000000000be5a                port.c.e5fbb496
+ .debug_info    0x000000000000c03a      0x43c /tmp/ccvtgpIn.debug.temp.o
+                0x000000000000c03a                diagnostics.c.48724227
+ .debug_info    0x000000000000c476     0x108b /tmp/cc4NDeGb.debug.temp.o
+                0x000000000000c476                main.c.77b77a18
+ .debug_info    0x000000000000d501      0x7fc /tmp/cciwvSid.debug.temp.o
+                0x000000000000d501                stm32c0xx_it.c.3f847d51
+ .debug_info    0x000000000000dcfd      0xf51 /tmp/ccKllrpv.debug.temp.o
+                0x000000000000dcfd                stm32c0xx_hal_msp.c.a19089fd
+ .debug_info    0x000000000000ec4e      0x5da /tmp/ccFjHia0.debug.temp.o
+                0x000000000000ec4e                syscalls.c.5ac9b6b9
+ .debug_info    0x000000000000f228      0x14d /tmp/cclAUNuG.debug.temp.o
+                0x000000000000f228                sysmem.c.da09ed36
+ .debug_info    0x000000000000f375      0x708 /tmp/ccXcb6p0.debug.temp.o
+                0x000000000000f375                stm32c0xx_hal.c.e950d240
+ .debug_info    0x000000000000fa7d      0x73c /tmp/ccO14KKX.debug.temp.o
+                0x000000000000fa7d                stm32c0xx_hal_cortex.c.38d50751
+ .debug_info    0x00000000000101b9      0x863 /tmp/ccNMFsdR.debug.temp.o
+                0x00000000000101b9                stm32c0xx_hal_rcc.c.c58fe1f5
+ .debug_info    0x0000000000010a1c      0x52d /tmp/ccBQ4xtG.debug.temp.o
+                0x0000000000010a1c                stm32c0xx_hal_rcc_ex.c.0168adc7
+ .debug_info    0x0000000000010f49      0x519 /tmp/ccHkmElx.debug.temp.o
+                0x0000000000010f49                stm32c0xx_hal_gpio.c.72e279fd
+ .debug_info    0x0000000000011462      0x7b6 /tmp/ccsE4GKc.debug.temp.o
+                0x0000000000011462                stm32c0xx_hal_dma.c.6d25b8de
+ .debug_info    0x0000000000011c18     0x1c61 /tmp/cceO0wva.debug.temp.o
+                0x0000000000011c18                stm32c0xx_hal_i2c.c.3d39514e
+ .debug_info    0x0000000000013879      0xa91 /tmp/cc0L3SEO.debug.temp.o
+                0x0000000000013879                stm32c0xx_hal_i2c_ex.c.573c6461
+ .debug_info    0x000000000001430a     0x1e61 /tmp/ccF10n3P.debug.temp.o
+                0x000000000001430a                stm32c0xx_hal_uart.c.5c4b179e
+ .debug_info    0x000000000001616b      0x377 /tmp/cckvLtcW.debug.temp.o
+                0x000000000001616b                system_stm32c0xx.c.1ec2d456
+ .debug_info    0x00000000000164e2     0x120c /tmp/ccC5x5yJ.debug.temp.o
+                0x00000000000164e2                rtos_bench.c.8fda50e2
+ .debug_info    0x00000000000176ee       0x22 build-stack-off/startup_stm32c031xx.o
+ .debug_info    0x0000000000017710      0x7ae /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .debug_info    0x0000000000017ebe      0x863 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_info    0x0000000000018721      0x11a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_info    0x000000000001883b      0x13d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_info    0x0000000000018978      0x15c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .debug_info    0x0000000000018ad4       0xee /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .debug_info    0x0000000000018bc2       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_info    0x0000000000018be8       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .debug_info    0x0000000000018c0e       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000000000018c34       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x0000000000000000     0x2d61
+ .debug_abbrev  0x0000000000000000      0x2a5 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_abbrev  0x00000000000002a5      0x2cc /tmp/ccLQYr4K.debug.temp.o
+ .debug_abbrev  0x0000000000000571      0x1ed /tmp/cc2liKS0.debug.temp.o
+ .debug_abbrev  0x000000000000075e       0xed /tmp/cclACVa6.debug.temp.o
+ .debug_abbrev  0x000000000000084b      0x1c0 /tmp/ccTfpcL9.debug.temp.o
+ .debug_abbrev  0x0000000000000a0b      0x1ad /tmp/ccuKY5ux.debug.temp.o
+ .debug_abbrev  0x0000000000000bb8       0xcc /tmp/ccEyo7yh.debug.temp.o
+ .debug_abbrev  0x0000000000000c84      0x139 /tmp/cclooH1N.debug.temp.o
+ .debug_abbrev  0x0000000000000dbd      0x18c /tmp/ccvtgpIn.debug.temp.o
+ .debug_abbrev  0x0000000000000f49      0x1dd /tmp/cc4NDeGb.debug.temp.o
+ .debug_abbrev  0x0000000000001126      0x125 /tmp/cciwvSid.debug.temp.o
+ .debug_abbrev  0x000000000000124b      0x16c /tmp/ccKllrpv.debug.temp.o
+ .debug_abbrev  0x00000000000013b7      0x113 /tmp/ccFjHia0.debug.temp.o
+ .debug_abbrev  0x00000000000014ca       0xa5 /tmp/cclAUNuG.debug.temp.o
+ .debug_abbrev  0x000000000000156f      0x20e /tmp/ccXcb6p0.debug.temp.o
+ .debug_abbrev  0x000000000000177d      0x1c7 /tmp/ccO14KKX.debug.temp.o
+ .debug_abbrev  0x0000000000001944      0x1cd /tmp/ccNMFsdR.debug.temp.o
+ .debug_abbrev  0x0000000000001b11      0x19c /tmp/ccBQ4xtG.debug.temp.o
+ .debug_abbrev  0x0000000000001cad      0x180 /tmp/ccHkmElx.debug.temp.o
+ .debug_abbrev  0x0000000000001e2d      0x148 /tmp/ccsE4GKc.debug.temp.o
+ .debug_abbrev  0x0000000000001f75      0x19a /tmp/cceO0wva.debug.temp.o
+ .debug_abbrev  0x000000000000210f      0x1a2 /tmp/cc0L3SEO.debug.temp.o
+ .debug_abbrev  0x00000000000022b1      0x1bf /tmp/ccF10n3P.debug.temp.o
+ .debug_abbrev  0x0000000000002470       0xf7 /tmp/cckvLtcW.debug.temp.o
+ .debug_abbrev  0x0000000000002567      0x21a /tmp/ccC5x5yJ.debug.temp.o
+ .debug_abbrev  0x0000000000002781       0x12 build-stack-off/startup_stm32c031xx.o
+ .debug_abbrev  0x0000000000002793      0x157 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .debug_abbrev  0x00000000000028ea      0x151 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_abbrev  0x0000000000002a3b       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_abbrev  0x0000000000002b07       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_abbrev  0x0000000000002bbb       0xc7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .debug_abbrev  0x0000000000002c82       0x8f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .debug_abbrev  0x0000000000002d11       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_abbrev  0x0000000000002d25       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .debug_abbrev  0x0000000000002d39       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x0000000000002d4d       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_loc      0x0000000000000000     0x59ef
+ .debug_loc     0x0000000000000000     0x51cd /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_loc     0x00000000000051cd       0x98 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_loc     0x0000000000005265      0x2a3 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_loc     0x0000000000005508      0x457 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .debug_loc     0x000000000000595f       0x90 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+
+.debug_aranges  0x0000000000000000      0x188
+ .debug_aranges
+                0x0000000000000000       0x28 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_aranges
+                0x0000000000000028       0x28 build-stack-off/startup_stm32c031xx.o
+ .debug_aranges
+                0x0000000000000050       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .debug_aranges
+                0x0000000000000070       0x18 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_aranges
+                0x0000000000000088       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_aranges
+                0x00000000000000a8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_aranges
+                0x00000000000000c8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .debug_aranges
+                0x00000000000000e8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .debug_aranges
+                0x0000000000000108       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_aranges
+                0x0000000000000128       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .debug_aranges
+                0x0000000000000148       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x0000000000000168       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_ranges   0x0000000000000000      0xec8
+ .debug_ranges  0x0000000000000000      0xea8 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_ranges  0x0000000000000ea8       0x20 build-stack-off/startup_stm32c031xx.o
+
+.debug_line     0x0000000000000000     0x7283
+ .debug_line    0x0000000000000000     0x4b4e /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_line    0x0000000000004b4e      0x2e7 /tmp/ccLQYr4K.debug.temp.o
+ .debug_line    0x0000000000004e35      0x1b2 /tmp/cc2liKS0.debug.temp.o
+ .debug_line    0x0000000000004fe7       0x93 /tmp/cclACVa6.debug.temp.o
+ .debug_line    0x000000000000507a      0x105 /tmp/ccTfpcL9.debug.temp.o
+ .debug_line    0x000000000000517f      0x102 /tmp/ccuKY5ux.debug.temp.o
+ .debug_line    0x0000000000005281       0xd2 /tmp/ccEyo7yh.debug.temp.o
+ .debug_line    0x0000000000005353       0xde /tmp/cclooH1N.debug.temp.o
+ .debug_line    0x0000000000005431      0x114 /tmp/ccvtgpIn.debug.temp.o
+ .debug_line    0x0000000000005545      0x173 /tmp/cc4NDeGb.debug.temp.o
+ .debug_line    0x00000000000056b8      0x110 /tmp/cciwvSid.debug.temp.o
+ .debug_line    0x00000000000057c8      0x15e /tmp/ccKllrpv.debug.temp.o
+ .debug_line    0x0000000000005926       0xc5 /tmp/ccFjHia0.debug.temp.o
+ .debug_line    0x00000000000059eb       0x74 /tmp/cclAUNuG.debug.temp.o
+ .debug_line    0x0000000000005a5f      0x164 /tmp/ccXcb6p0.debug.temp.o
+ .debug_line    0x0000000000005bc3      0x13b /tmp/ccO14KKX.debug.temp.o
+ .debug_line    0x0000000000005cfe      0x17b /tmp/ccNMFsdR.debug.temp.o
+ .debug_line    0x0000000000005e79      0x142 /tmp/ccBQ4xtG.debug.temp.o
+ .debug_line    0x0000000000005fbb      0x117 /tmp/ccHkmElx.debug.temp.o
+ .debug_line    0x00000000000060d2      0x115 /tmp/ccsE4GKc.debug.temp.o
+ .debug_line    0x00000000000061e7      0x13b /tmp/cceO0wva.debug.temp.o
+ .debug_line    0x0000000000006322      0x12f /tmp/cc0L3SEO.debug.temp.o
+ .debug_line    0x0000000000006451      0x162 /tmp/ccF10n3P.debug.temp.o
+ .debug_line    0x00000000000065b3       0xeb /tmp/cckvLtcW.debug.temp.o
+ .debug_line    0x000000000000669e      0x1c2 /tmp/ccC5x5yJ.debug.temp.o
+ .debug_line    0x0000000000006860       0x77 build-stack-off/startup_stm32c031xx.o
+ .debug_line    0x00000000000068d7      0x10f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .debug_line    0x00000000000069e6       0xe4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_line    0x0000000000006aca      0x127 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_line    0x0000000000006bf1      0x1ce /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_line    0x0000000000006dbf      0x1b5 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .debug_line    0x0000000000006f74      0x172 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .debug_line    0x00000000000070e6       0x68 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_line    0x000000000000714e       0x69 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .debug_line    0x00000000000071b7       0x6c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_line    0x0000000000007223       0x60 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x0000000000000000     0x5fdb
+ .debug_str     0x0000000000000000      0x11d /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                        0x154 (size before relaxing)
+ .debug_str     0x000000000000011d     0x1551 /tmp/ccLQYr4K.debug.temp.o
+                                       0x17a2 (size before relaxing)
+ .debug_str     0x000000000000166e      0x25b /tmp/cc2liKS0.debug.temp.o
+                                        0xa5c (size before relaxing)
+ .debug_str     0x00000000000018c9       0x41 /tmp/cclACVa6.debug.temp.o
+                                        0x200 (size before relaxing)
+ .debug_str     0x000000000000190a      0xd23 /tmp/ccTfpcL9.debug.temp.o
+                                       0x1156 (size before relaxing)
+ .debug_str     0x000000000000262d      0x51f /tmp/ccuKY5ux.debug.temp.o
+                                        0x959 (size before relaxing)
+ .debug_str     0x0000000000002b4c       0xa9 /tmp/ccEyo7yh.debug.temp.o
+                                        0x2c5 (size before relaxing)
+ .debug_str     0x0000000000002bf5      0x16d /tmp/cclooH1N.debug.temp.o
+                                        0x33c (size before relaxing)
+ .debug_str     0x0000000000002d62       0xc2 /tmp/ccvtgpIn.debug.temp.o
+                                        0x313 (size before relaxing)
+ .debug_str     0x0000000000002e24      0x3d9 /tmp/cc4NDeGb.debug.temp.o
+                                        0xd42 (size before relaxing)
+ .debug_str     0x00000000000031fd       0x6c /tmp/cciwvSid.debug.temp.o
+                                        0x6e6 (size before relaxing)
+ .debug_str     0x0000000000003269      0x128 /tmp/ccKllrpv.debug.temp.o
+                                        0xb7f (size before relaxing)
+ .debug_str     0x0000000000003391      0x1d4 /tmp/ccFjHia0.debug.temp.o
+                                        0x3b8 (size before relaxing)
+ .debug_str     0x0000000000003565       0x74 /tmp/cclAUNuG.debug.temp.o
+                                        0x208 (size before relaxing)
+ .debug_str     0x00000000000035d9      0x330 /tmp/ccXcb6p0.debug.temp.o
+                                        0x716 (size before relaxing)
+ .debug_str     0x0000000000003909      0x352 /tmp/ccO14KKX.debug.temp.o
+                                        0x69a (size before relaxing)
+ .debug_str     0x0000000000003c5b      0x2c0 /tmp/ccNMFsdR.debug.temp.o
+                                        0x691 (size before relaxing)
+ .debug_str     0x0000000000003f1b       0xe7 /tmp/ccBQ4xtG.debug.temp.o
+                                        0x48f (size before relaxing)
+ .debug_str     0x0000000000004002      0x168 /tmp/ccHkmElx.debug.temp.o
+                                        0x3c1 (size before relaxing)
+ .debug_str     0x000000000000416a      0x2be /tmp/ccsE4GKc.debug.temp.o
+                                        0x73b (size before relaxing)
+ .debug_str     0x0000000000004428      0x878 /tmp/cceO0wva.debug.temp.o
+                                        0xffa (size before relaxing)
+ .debug_str     0x0000000000004ca0       0xf0 /tmp/cc0L3SEO.debug.temp.o
+                                        0x900 (size before relaxing)
+ .debug_str     0x0000000000004d90      0x7b4 /tmp/ccF10n3P.debug.temp.o
+                                        0xfdf (size before relaxing)
+ .debug_str     0x0000000000005544       0x3d /tmp/cckvLtcW.debug.temp.o
+                                        0x2b4 (size before relaxing)
+ .debug_str     0x0000000000005581      0x191 /tmp/ccC5x5yJ.debug.temp.o
+                                        0xc37 (size before relaxing)
+ .debug_str     0x0000000000005712       0x36 build-stack-off/startup_stm32c031xx.o
+ .debug_str     0x0000000000005748      0x461 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+                                        0x500 (size before relaxing)
+ .debug_str     0x0000000000005ba9       0xee /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+                                        0x557 (size before relaxing)
+ .debug_str     0x0000000000005c97       0xec /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+                                        0x204 (size before relaxing)
+ .debug_str     0x0000000000005d83       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+                                        0x1b9 (size before relaxing)
+ .debug_str     0x0000000000005e29       0xcb /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+                                        0x1de (size before relaxing)
+ .debug_str     0x0000000000005ef4       0x41 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+                                        0x1ca (size before relaxing)
+ .debug_str     0x0000000000005f35       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_str     0x0000000000005fdb       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+ .debug_str     0x0000000000005fdb       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_str     0x0000000000005fdb       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x0000000000000000      0x80c
+ .debug_frame   0x0000000000000000      0x714 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ .debug_frame   0x0000000000000714       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+ .debug_frame   0x0000000000000734       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_frame   0x0000000000000760       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_frame   0x0000000000000790       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x00000000000007c4       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+ .debug_frame   0x00000000000007ec       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+
+Cross Reference Table
+
+Symbol                                            File
+ADC1_IRQHandler                                   build-stack-off/startup_stm32c031xx.o
+ADC_ConversionStop                                build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+ADC_Disable                                       build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+ADC_Enable                                        build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+AHBPrescTable                                     build-stack-off/system_stm32c0xx.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+APBPrescTable                                     build-stack-off/system_stm32c0xx.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+DMA1_Channel1_IRQHandler                          build-stack-off/startup_stm32c031xx.o
+DMA1_Channel2_3_IRQHandler                        build-stack-off/startup_stm32c031xx.o
+DMAMUX1_IRQHandler                                build-stack-off/startup_stm32c031xx.o
+Default_Handler                                   build-stack-off/startup_stm32c031xx.o
+EXTI0_1_IRQHandler                                build-stack-off/startup_stm32c031xx.o
+EXTI2_3_IRQHandler                                build-stack-off/startup_stm32c031xx.o
+EXTI4_15_IRQHandler                               /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+Error_Handler                                     build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+FLASH_FlushCaches                                 build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+FLASH_IRQHandler                                  build-stack-off/startup_stm32c031xx.o
+FLASH_PageErase                                   build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+FLASH_WaitForLastOperation                        build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_ADCEx_Calibration_GetValue                    build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+HAL_ADCEx_Calibration_SetValue                    build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+HAL_ADCEx_Calibration_Start                       build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADCEx_ChannelConfigReadyCallback              build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADCEx_DisableVoltageRegulator                 build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+HAL_ADCEx_EndOfSamplingCallback                   build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADCEx_LevelOutOfWindow2Callback               build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADCEx_LevelOutOfWindow3Callback               build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_AnalogWDGConfig                           build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_ConfigChannel                             build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADC_ConvCpltCallback                          build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_ConvHalfCpltCallback                      build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_DeInit                                    build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_ErrorCallback                             build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_GetError                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_GetState                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_GetValue                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADC_IRQHandler                                build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_Init                                      build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADC_LevelOutOfWindowCallback                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_MspDeInit                                 build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_MspInit                                   build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_PollForConversion                         build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADC_PollForEvent                              build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_Start                                     build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADC_Start_DMA                                 build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_Start_IT                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_Stop                                      build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_ADC_Stop_DMA                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_ADC_Stop_IT                                   build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_DBGMCU_DisableDBGStandbyMode                  build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_DBGMCU_DisableDBGStopMode                     build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_DBGMCU_EnableDBGStandbyMode                   build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_DBGMCU_EnableDBGStopMode                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_DMAEx_ConfigMuxRequestGenerator               build-stack-off/stm32c0xx_hal_dma_ex.o (symbol from plugin)
+HAL_DMAEx_ConfigMuxSync                           build-stack-off/stm32c0xx_hal_dma_ex.o (symbol from plugin)
+HAL_DMAEx_DisableMuxRequestGenerator              build-stack-off/stm32c0xx_hal_dma_ex.o (symbol from plugin)
+HAL_DMAEx_EnableMuxRequestGenerator               build-stack-off/stm32c0xx_hal_dma_ex.o (symbol from plugin)
+HAL_DMAEx_MUX_IRQHandler                          build-stack-off/stm32c0xx_hal_dma_ex.o (symbol from plugin)
+HAL_DMA_Abort                                     build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_DMA_Abort_IT                                  build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_DMA_DeInit                                    build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DMA_GetError                                  build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_DMA_GetState                                  build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_DMA_IRQHandler                                build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DMA_Init                                      build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DMA_PollForTransfer                           build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DMA_RegisterCallback                          build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DMA_Start                                     build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DMA_Start_IT                                  build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+HAL_DMA_UnRegisterCallback                        build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+HAL_DeInit                                        build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_Delay                                         build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_EXTI_ClearConfigLine                          build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_ClearPending                             build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_GenerateSWI                              build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_GetConfigLine                            build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_GetHandle                                build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_GetPending                               build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_IRQHandler                               build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_RegisterCallback                         build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_EXTI_SetConfigLine                            build-stack-off/stm32c0xx_hal_exti.o (symbol from plugin)
+HAL_FLASHEx_DisableDebugger                       build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_EnableDebugger                        build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_EnableSecMemProtection                build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_Erase                                 build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+                                                  build-stack-off/log_medium.o (symbol from plugin)
+HAL_FLASHEx_Erase_IT                              build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_FlashEmptyCheck                       build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_ForceFlashEmpty                       build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_OBGetConfig                           build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASHEx_OBProgram                             build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+HAL_FLASH_EndOfOperationCallback                  build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_GetError                                build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_IRQHandler                              build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_Lock                                    build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+                                                  build-stack-off/log_medium.o (symbol from plugin)
+HAL_FLASH_OB_Launch                               build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_OB_Lock                                 build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_OB_Unlock                               build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_OperationErrorCallback                  build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_Program                                 build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+                                                  build-stack-off/log_medium.o (symbol from plugin)
+HAL_FLASH_Program_IT                              build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+HAL_FLASH_Unlock                                  build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+                                                  build-stack-off/log_medium.o (symbol from plugin)
+HAL_GPIO_DeInit                                   build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+HAL_GPIO_EXTI_Falling_Callback                    build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+HAL_GPIO_EXTI_IRQHandler                          build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+HAL_GPIO_EXTI_Rising_Callback                     build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+HAL_GPIO_Init                                     build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_GPIO_LockPin                                  build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+HAL_GPIO_ReadPin                                  build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_GPIO_TogglePin                                build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+HAL_GPIO_WritePin                                 build-stack-off/stm32c0xx_hal_gpio.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_GetDEVID                                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetHalVersion                                 build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetREVID                                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetTick                                       build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_dma.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/imu_bus.o (symbol from plugin)
+                                                  build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_GetTickFreq                                   build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetTickPrio                                   build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetUIDw0                                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetUIDw1                                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_GetUIDw2                                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_HalfDuplex_EnableReceiver                     build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_HalfDuplex_EnableTransmitter                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_HalfDuplex_Init                               build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_I2CEx_ConfigAnalogFilter                      build-stack-off/stm32c0xx_hal_i2c_ex.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_I2CEx_ConfigDigitalFilter                     build-stack-off/stm32c0xx_hal_i2c_ex.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_I2CEx_DisableFastModePlus                     build-stack-off/stm32c0xx_hal_i2c_ex.o (symbol from plugin)
+HAL_I2CEx_DisableWakeUp                           build-stack-off/stm32c0xx_hal_i2c_ex.o (symbol from plugin)
+HAL_I2CEx_EnableFastModePlus                      build-stack-off/stm32c0xx_hal_i2c_ex.o (symbol from plugin)
+HAL_I2CEx_EnableWakeUp                            build-stack-off/stm32c0xx_hal_i2c_ex.o (symbol from plugin)
+HAL_I2C_AbortCpltCallback                         build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_AddrCallback                              build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_DeInit                                    build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_DisableListen_IT                          build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_ER_IRQHandler                             build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_EV_IRQHandler                             build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_EnableListen_IT                           build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_ErrorCallback                             build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_GetError                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_GetMode                                   build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_GetState                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Init                                      build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_I2C_IsDeviceReady                             build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_ListenCpltCallback                        build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_MasterRxCpltCallback                      build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_MasterTxCpltCallback                      build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Abort_IT                           build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Receive                            build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Receive_DMA                        build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Receive_IT                         build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Seq_Receive_DMA                    build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Seq_Receive_IT                     build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Seq_Transmit_DMA                   build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Seq_Transmit_IT                    build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Transmit                           build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Transmit_DMA                       build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Master_Transmit_IT                        build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_MemRxCpltCallback                         build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_MemTxCpltCallback                         build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Mem_Read                                  build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Mem_Read_DMA                              build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Mem_Read_IT                               build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Mem_Write                                 build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Mem_Write_DMA                             build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Mem_Write_IT                              build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_MspDeInit                                 build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+HAL_I2C_MspInit                                   build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+HAL_I2C_SlaveRxCpltCallback                       build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_SlaveTxCpltCallback                       build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Receive                             build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Receive_DMA                         build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Receive_IT                          build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Seq_Receive_DMA                     build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Seq_Receive_IT                      build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Seq_Transmit_DMA                    build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Seq_Transmit_IT                     build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Transmit                            build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Transmit_DMA                        build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_I2C_Slave_Transmit_IT                         build-stack-off/stm32c0xx_hal_i2c.o (symbol from plugin)
+HAL_IncTick                                       build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+HAL_Init                                          build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_InitTick                                      build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_LIN_Init                                      build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_LIN_SendBreak                                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_MPU_ConfigRegion                              build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_MPU_Disable                                   build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_MPU_Enable                                    build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_MspDeInit                                     build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_MspInit                                       build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+HAL_MultiProcessorEx_AddressLength_Set            build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_MultiProcessor_DisableMuteMode                build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_MultiProcessor_EnableMuteMode                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_MultiProcessor_EnterMuteMode                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_MultiProcessor_Init                           build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_NVIC_ClearPendingIRQ                          build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_NVIC_DisableIRQ                               build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_NVIC_EnableIRQ                                build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_NVIC_GetPendingIRQ                            build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_NVIC_GetPriority                              build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_NVIC_SetPendingIRQ                            build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_NVIC_SetPriority                              build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_NVIC_SystemReset                              build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_PWREx_BKUPRead                                build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_BKUPWrite                               build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_DisableFlashPowerDown                   build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_DisableGPIOPullDown                     build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_DisableGPIOPullUp                       build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_DisableInternalWakeUpLine               build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_DisablePullUpPullDownConfig             build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_EnableFlashPowerDown                    build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_EnableGPIOPullDown                      build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_EnableGPIOPullUp                        build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_EnableInternalWakeUpLine                build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_EnablePullUpPullDownConfig              build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWREx_EnterSHUTDOWNMode                       build-stack-off/stm32c0xx_hal_pwr_ex.o (symbol from plugin)
+HAL_PWR_DeInit                                    build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_DisableSEVOnPend                          build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_DisableSleepOnExit                        build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_DisableWakeUpPin                          build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_EnableSEVOnPend                           build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_EnableSleepOnExit                         build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_EnableWakeUpPin                           build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_EnterSLEEPMode                            build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_EnterSTANDBYMode                          build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_PWR_EnterSTOPMode                             build-stack-off/stm32c0xx_hal_pwr.o (symbol from plugin)
+HAL_RCCEx_DisableLSCO                             build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+HAL_RCCEx_EnableLSCO                              build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+HAL_RCCEx_GetPeriphCLKConfig                      build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+HAL_RCCEx_GetPeriphCLKFreq                        build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+HAL_RCCEx_PeriphCLKConfig                         build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+HAL_RCC_CSSCallback                               build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_ClockConfig                               build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_RCC_DeInit                                    build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_DisableLSECSS                             build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_EnableCSS                                 build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_EnableLSECSS                              build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_GetClockConfig                            build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_GetHCLKFreq                               build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_GetOscConfig                              build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_GetPCLK1Freq                              build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+HAL_RCC_GetSysClockFreq                           build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc_ex.o (symbol from plugin)
+HAL_RCC_LSECSSCallback                            build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_MCOConfig                                 build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_NMI_IRQHandler                            build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+HAL_RCC_OscConfig                                 build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_RS485Ex_Init                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_ResumeTick                                    build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSCFG_DisableIOAnalogSwitchBooster           build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSCFG_DisableRemap                           build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSCFG_EnableIOAnalogSwitchBooster            build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSCFG_EnableRemap                            build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSCFG_GetPinBinding                          build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSCFG_SetPinBinding                          build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSTICK_CLKSourceConfig                       build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_SYSTICK_Callback                              build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_SYSTICK_Config                                build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SYSTICK_IRQHandler                            build-stack-off/stm32c0xx_hal_cortex.o (symbol from plugin)
+HAL_SetTickFreq                                   build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_SuspendTick                                   build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+HAL_UARTEx_DisableFifoMode                        build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_DisableStopMode                        build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_EnableFifoMode                         build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_EnableStopMode                         build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_ReceiveToIdle                          build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_ReceiveToIdle_DMA                      build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_ReceiveToIdle_IT                       build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_RxEventCallback                        build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UARTEx_RxFifoFullCallback                     build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UARTEx_SetRxFifoThreshold                     build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_SetTxFifoThreshold                     build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_StopModeWakeUpSourceConfig             build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UARTEx_TxFifoEmptyCallback                    build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UARTEx_WakeupCallback                         build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_Abort                                    build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortCpltCallback                        build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortReceive                             build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortReceiveCpltCallback                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortReceive_IT                          build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortTransmit                            build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortTransmitCpltCallback                build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_AbortTransmit_IT                         build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_Abort_IT                                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_DMAPause                                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_DMAResume                                build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_DMAStop                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_DeInit                                   build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_DisableReceiverTimeout                   build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_EnableReceiverTimeout                    build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_ErrorCallback                            build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_UART_GetError                                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_GetState                                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_IRQHandler                               build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+HAL_UART_Init                                     build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+HAL_UART_MspDeInit                                build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+HAL_UART_MspInit                                  build-stack-off/stm32c0xx_hal_msp.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+HAL_UART_Receive                                  build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_Receive_DMA                              build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_Receive_IT                               build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_UART_ReceiverTimeout_Config                   build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_RxCpltCallback                           build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_UART_RxHalfCpltCallback                       build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_Transmit                                 build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+HAL_UART_Transmit_DMA                             build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HAL_UART_Transmit_IT                              build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_UART_TxCpltCallback                           build-stack-off/runtime_rtos.o (symbol from plugin)
+HAL_UART_TxHalfCpltCallback                       build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+HardFault_Handler                                 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+I2C1_IRQHandler                                   build-stack-off/startup_stm32c031xx.o
+NMI_Handler                                       /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+PendSV_Handler                                    /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/port.o (symbol from plugin)
+RCC_IRQHandler                                    build-stack-off/startup_stm32c031xx.o
+RTC_IRQHandler                                    build-stack-off/startup_stm32c031xx.o
+Reset_Handler                                     build-stack-off/startup_stm32c031xx.o
+SPI1_IRQHandler                                   build-stack-off/startup_stm32c031xx.o
+SVC_Handler                                       /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/port.o (symbol from plugin)
+SysTick_Handler                                   /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+SystemClock_Config                                build-stack-off/main.o (symbol from plugin)
+SystemCoreClock                                   build-stack-off/system_stm32c0xx.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_adc.o (symbol from plugin)
+                                                  build-stack-off/imu_bus.o (symbol from plugin)
+                                                  build-stack-off/port.o (symbol from plugin)
+SystemCoreClockUpdate                             build-stack-off/system_stm32c0xx.o (symbol from plugin)
+SystemInit                                        /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/system_stm32c0xx.o (symbol from plugin)
+                                                  build-stack-off/startup_stm32c031xx.o
+TIM14_IRQHandler                                  build-stack-off/startup_stm32c031xx.o
+TIM16_IRQHandler                                  build-stack-off/startup_stm32c031xx.o
+TIM17_IRQHandler                                  build-stack-off/startup_stm32c031xx.o
+TIM1_BRK_UP_TRG_COM_IRQHandler                    build-stack-off/startup_stm32c031xx.o
+TIM1_CC_IRQHandler                                build-stack-off/startup_stm32c031xx.o
+TIM3_IRQHandler                                   build-stack-off/startup_stm32c031xx.o
+UARTPrescTable                                    build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+UART_AdvFeatureConfig                             build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+UART_CheckIdleState                               build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+UART_SetConfig                                    build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+UART_Start_Receive_DMA                            build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+UART_Start_Receive_IT                             build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+UART_WaitOnFlagUntilTimeout                       build-stack-off/stm32c0xx_hal_uart.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_uart_ex.o (symbol from plugin)
+USART1_IRQHandler                                 build-stack-off/startup_stm32c031xx.o
+USART2_IRQHandler                                 /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+WWDG_IRQHandler                                   build-stack-off/startup_stm32c031xx.o
+_ITM_deregisterTMCloneTable                       /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+_ITM_registerTMCloneTable                         /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+_Min_Stack_Size                                   /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/sysmem.o (symbol from plugin)
+                                                  build-stack-off/diagnostics.o (symbol from plugin)
+__TMC_END__                                       /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+__aeabi_cfcmpeq                                   /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_cfcmple                                   /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_cfrcmple                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_fadd                                      /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+__aeabi_fcmpeq                                    /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_fcmpge                                    /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_fcmpgt                                    /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_fcmple                                    /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__aeabi_fcmplt                                    /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+__aeabi_fcmpun                                    /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(unordsf2.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+__aeabi_fdiv                                      /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+__aeabi_fmul                                      /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+__aeabi_fsub                                      /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+__aeabi_idiv                                      /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+__aeabi_idiv0                                     /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+__aeabi_idivmod                                   /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+__aeabi_ldiv0                                     /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+__aeabi_uidiv                                     /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+__aeabi_uidivmod                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+__atexit_dummy                                    /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+__bss_end__                                       /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+__bss_start__                                     /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+__call_exitprocs                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+__clzsi2                                          /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(subsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(mulsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(divsf3.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(addsf3.o)
+__deregister_frame_info                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+__divsi3                                          /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+__dso_handle                                      /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+__env                                             build-stack-off/syscalls.o (symbol from plugin)
+__eqsf2                                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__errno                                           /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+                                                  build-stack-off/sysmem.o (symbol from plugin)
+                                                  build-stack-off/syscalls.o (symbol from plugin)
+__fdlib_version                                   /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-s_lib_ver.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+__fini_array_end                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+__fini_array_start                                /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+__gesf2                                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__gnu_thumb1_case_shi                             /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+__gnu_thumb1_case_uqi                             /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+__gtsf2                                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(gesf2.o)
+__ieee754_sqrtf                                   /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-ef_sqrt.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+__init_array_end                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+__init_array_start                                /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+__io_getchar                                      build-stack-off/syscalls.o (symbol from plugin)
+__io_putchar                                      build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/syscalls.o (symbol from plugin)
+__lesf2                                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_arm_cmpsf2.o)
+__libc_fini_array                                 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+__libc_init_array                                 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+__ltsf2                                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(lesf2.o)
+__nesf2                                           /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(eqsf2.o)
+__on_exit_args                                    /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+__preinit_array_end                               /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+__preinit_array_start                             /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+__register_exitproc                               /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+__register_frame_info                             /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+__sf_fake_stderr                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+__sf_fake_stdin                                   /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+__sf_fake_stdout                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+__stack                                           /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+__udivsi3                                         /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+_close                                            build-stack-off/syscalls.o (symbol from plugin)
+_ebss                                             build-stack-off/startup_stm32c031xx.o
+_edata                                            build-stack-off/startup_stm32c031xx.o
+_end                                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/sysmem.o (symbol from plugin)
+_estack                                           /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  build-stack-off/sysmem.o (symbol from plugin)
+                                                  build-stack-off/diagnostics.o (symbol from plugin)
+_execve                                           build-stack-off/syscalls.o (symbol from plugin)
+_exit                                             /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/syscalls.o (symbol from plugin)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+_fini                                             /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-fini.o)
+_fork                                             build-stack-off/syscalls.o (symbol from plugin)
+_fstat                                            build-stack-off/syscalls.o (symbol from plugin)
+_getpid                                           build-stack-off/syscalls.o (symbol from plugin)
+_global_atexit                                    /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+_global_impure_ptr                                /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+_impure_ptr                                       /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-impure.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-errno.o)
+_init                                             /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-init.o)
+_isatty                                           build-stack-off/syscalls.o (symbol from plugin)
+_kill                                             build-stack-off/syscalls.o (symbol from plugin)
+_link                                             build-stack-off/syscalls.o (symbol from plugin)
+_lseek                                            build-stack-off/syscalls.o (symbol from plugin)
+_mainCRTStartup                                   /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+_open                                             build-stack-off/syscalls.o (symbol from plugin)
+_read                                             build-stack-off/syscalls.o (symbol from plugin)
+_sbrk                                             /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/sysmem.o (symbol from plugin)
+_sbss                                             build-stack-off/startup_stm32c031xx.o
+_sdata                                            build-stack-off/startup_stm32c031xx.o
+_sidata                                           build-stack-off/startup_stm32c031xx.o
+_stack_init                                       /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+_start                                            /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+_stat                                             build-stack-off/syscalls.o (symbol from plugin)
+_times                                            build-stack-off/syscalls.o (symbol from plugin)
+_unlink                                           build-stack-off/syscalls.o (symbol from plugin)
+_wait                                             build-stack-off/syscalls.o (symbol from plugin)
+_write                                            build-stack-off/syscalls.o (symbol from plugin)
+atexit                                            /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-atexit.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+commands.c.a6325987                               /tmp/ccu4u4RC.debug.temp.o
+container.c.4d189f34                              /tmp/ccFUGl6X.debug.temp.o
+cs_bench_start                                    build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+cs_bench_tick                                     build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+cs_board_imu_read                                 build-stack-off/imu_bus.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_board_imu_write                                build-stack-off/imu_bus.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_board_log_medium                               build-stack-off/log_medium.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_command_parse                                  build-stack-off/commands.o (symbol from plugin)
+cs_container_ack                                  build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_container_imu                                  build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_container_init                                 build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_container_light                                build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_container_mode                                 build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_container_pir                                  build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_event_name                                     build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_format                                         build-stack-off/integer_format.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_heap_peak                                      build-stack-off/sysmem.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_light_measure                                  build-stack-off/light.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_line_byte                                      build-stack-off/commands.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_log_check_medium                               build-stack-off/custody_log.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_log_clear                                      build-stack-off/custody_log.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_log_crc                                        build-stack-off/custody_log.o (symbol from plugin)
+cs_log_decode                                     build-stack-off/custody_log.o (symbol from plugin)
+cs_log_enqueue                                    build-stack-off/custody_log.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_log_get                                        build-stack-off/custody_log.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_log_offset                                     build-stack-off/custody_log.o (symbol from plugin)
+cs_log_open                                       build-stack-off/custody_log.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_log_step                                       build-stack-off/custody_log.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_mode_name                                      build-stack-off/container.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_mpu_decode                                     build-stack-off/mpu6050.o (symbol from plugin)
+cs_mpu_read                                       build-stack-off/mpu6050.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_mpu_start                                      build-stack-off/mpu6050.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_ms_to_us                                       build-stack-off/diagnostics.o (symbol from plugin)
+cs_perf_add                                       build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_perf_init                                      build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_perf_now                                       build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_perf_release                                   build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_probe                                          build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_rtos_fatal                                     build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_rtos_line                                      build-stack-off/runtime_rtos.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+cs_rtos_report                                    build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_rtos_report_step                               build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_rtos_start                                     build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_runtime_counter                                build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+cs_runtime_poll                                   build-stack-off/runtime_rtos.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+cs_runtime_start                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_scheduler_running                              build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_stack_paint                                    build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/main.o (symbol from plugin)
+cs_stack_used                                     build-stack-off/diagnostics.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_switch_in                                      build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+cs_systick                                        build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+cs_uart_errors                                    build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+cs_vformat                                        build-stack-off/integer_format.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+custody_log.c.fc463fa5                            /tmp/ccyFVHMB.debug.temp.o
+diagnostics.c.48724227                            /tmp/ccvtgpIn.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+eTaskGetState                                     build-stack-off/tasks.o (symbol from plugin)
+environ                                           build-stack-off/syscalls.o (symbol from plugin)
+exit                                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-exit.o)
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+g_pfnVectors                                      build-stack-off/startup_stm32c031xx.o
+hardware_init_hook                                /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+heap_4.c.326d866d                                 /tmp/ccUliSp6.debug.temp.o
+hi2c1                                             build-stack-off/main.o (symbol from plugin)
+huart2                                            build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_it.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+imu_bus.c.1c1fb900                                /tmp/ccS4JmCE.debug.temp.o
+initialise_monitor_handles                        build-stack-off/syscalls.o (symbol from plugin)
+integer_format.c.9165902a                         /tmp/cclACVa6.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+light.c.0ee6a301                                  /tmp/ccAHV0VB.debug.temp.o
+list.c.566dc574                                   /tmp/ccEyo7yh.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+log_medium.c.05973cd8                             /tmp/ccW9B59O.debug.temp.o
+main                                              /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/main.o (symbol from plugin)
+                                                  build-stack-off/startup_stm32c031xx.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+main.c.77b77a18                                   /tmp/cc4NDeGb.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+malloc                                            /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-__atexit.o)
+memcpy                                            /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memcpy-stub.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+memset                                            /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-memset.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+mpu6050.c.548fef72                                /tmp/ccZLdSJc.debug.temp.o
+pFlash                                            build-stack-off/stm32c0xx_hal_flash.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_flash_ex.o (symbol from plugin)
+pcTaskGetName                                     build-stack-off/tasks.o (symbol from plugin)
+port.c.e5fbb496                                   /tmp/cclooH1N.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+pvPortCalloc                                      build-stack-off/heap_4.o (symbol from plugin)
+pvPortMalloc                                      build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+pvTaskIncrementMutexHeldCount                     build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+pxCurrentTCB                                      /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/tasks.o (symbol from plugin)
+pxPortInitialiseStack                             build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+queue.c.c87e8ed2                                  /tmp/ccuKY5ux.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+rtos_bench.c.8fda50e2                             /tmp/ccC5x5yJ.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+rtos_support.c.84f3e3cd                           /tmp/cc2liKS0.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+runtime_rtos.c.a7e36168                           /tmp/ccLQYr4K.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+software_init_hook                                /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+sqrtf                                             /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a(lib_a-wf_sqrt.o)
+                                                  build-stack-off/container.o (symbol from plugin)
+stm32c0xx_hal.c.e950d240                          /tmp/ccXcb6p0.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_adc.c.a6d59bd0                      /tmp/cclEqm1t.debug.temp.o
+stm32c0xx_hal_adc_ex.c.c556212b                   /tmp/cccZEunt.debug.temp.o
+stm32c0xx_hal_cortex.c.38d50751                   /tmp/ccO14KKX.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_dma.c.6d25b8de                      /tmp/ccsE4GKc.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_dma_ex.c.aff3421b                   /tmp/ccTqFqa7.debug.temp.o
+stm32c0xx_hal_exti.c.0c4b3f96                     /tmp/ccxe4rgx.debug.temp.o
+stm32c0xx_hal_flash.c.ecba2862                    /tmp/ccDqUCm3.debug.temp.o
+stm32c0xx_hal_flash_ex.c.3d78cd78                 /tmp/cco78ZhD.debug.temp.o
+stm32c0xx_hal_gpio.c.72e279fd                     /tmp/ccHkmElx.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_i2c.c.3d39514e                      /tmp/cceO0wva.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_i2c_ex.c.573c6461                   /tmp/cc0L3SEO.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_msp.c.a19089fd                      /tmp/ccKllrpv.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_pwr.c.0b955d5d                      /tmp/cckG1mpU.debug.temp.o
+stm32c0xx_hal_pwr_ex.c.d8a30764                   /tmp/ccKYmgq1.debug.temp.o
+stm32c0xx_hal_rcc.c.c58fe1f5                      /tmp/ccNMFsdR.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_rcc_ex.c.0168adc7                   /tmp/ccBQ4xtG.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_uart.c.5c4b179e                     /tmp/ccF10n3P.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+stm32c0xx_hal_uart_ex.c.dd78d0a2                  /tmp/ccAxqAH0.debug.temp.o
+stm32c0xx_it.c.3f847d51                           /tmp/cciwvSid.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+strlen                                            /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(lib_a-strlen-stub.o)
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+syscalls.c.5ac9b6b9                               /tmp/ccFjHia0.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+sysmem.c.da09ed36                                 /tmp/cclAUNuG.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+system_stm32c0xx.c.1ec2d456                       /tmp/cckvLtcW.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+tasks.c.9f55c156                                  /tmp/ccTfpcL9.debug.temp.o
+                                                  /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+ucQueueGetQueueType                               build-stack-off/queue.o (symbol from plugin)
+ulSetInterruptMaskFromISR                         build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+ulTaskGenericNotifyTake                           build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+ulTaskGenericNotifyValueClear                     build-stack-off/tasks.o (symbol from plugin)
+ulTaskGetIdleRunTimeCounter                       build-stack-off/tasks.o (symbol from plugin)
+ulTaskGetIdleRunTimePercent                       build-stack-off/tasks.o (symbol from plugin)
+ulTaskGetRunTimeCounter                           build-stack-off/tasks.o (symbol from plugin)
+ulTaskGetRunTimePercent                           build-stack-off/tasks.o (symbol from plugin)
+uwTick                                            build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+uwTickFreq                                        build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+uwTickPrio                                        build-stack-off/stm32c0xx_hal.o (symbol from plugin)
+                                                  build-stack-off/stm32c0xx_hal_rcc.o (symbol from plugin)
+uxListRemove                                      build-stack-off/list.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+uxQueueGetQueueItemSize                           build-stack-off/queue.o (symbol from plugin)
+uxQueueGetQueueLength                             build-stack-off/queue.o (symbol from plugin)
+uxQueueGetQueueNumber                             build-stack-off/queue.o (symbol from plugin)
+uxQueueMessagesWaiting                            build-stack-off/queue.o (symbol from plugin)
+uxQueueMessagesWaitingFromISR                     build-stack-off/queue.o (symbol from plugin)
+uxQueueSpacesAvailable                            build-stack-off/queue.o (symbol from plugin)
+uxTaskGetNumberOfTasks                            build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+uxTaskGetStackHighWaterMark                       build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+uxTaskGetSystemState                              build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+uxTaskGetTaskNumber                               build-stack-off/tasks.o (symbol from plugin)
+uxTaskResetEventItemValue                         build-stack-off/tasks.o (symbol from plugin)
+uxTopUsedPriority                                 build-stack-off/tasks.o (symbol from plugin)
+vApplicationGetIdleTaskMemory                     build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vApplicationMallocFailedHook                      build-stack-off/rtos_support.o (symbol from plugin)
+                                                  build-stack-off/heap_4.o (symbol from plugin)
+vApplicationStackOverflowHook                     build-stack-off/rtos_support.o (symbol from plugin)
+vClearInterruptMaskFromISR                        build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vListInitialise                                   build-stack-off/list.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vListInitialiseItem                               build-stack-off/list.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vListInsert                                       build-stack-off/list.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vListInsertEnd                                    build-stack-off/list.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vPortEndScheduler                                 build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vPortEnterCritical                                build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vPortExitCritical                                 build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vPortFree                                         build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vPortGetHeapStats                                 build-stack-off/heap_4.o (symbol from plugin)
+vPortInitialiseBlocks                             build-stack-off/heap_4.o (symbol from plugin)
+vPortSetupTimerInterrupt                          build-stack-off/rtos_support.o (symbol from plugin)
+vPortYield                                        build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+vQueueDelete                                      build-stack-off/queue.o (symbol from plugin)
+vQueueSetQueueNumber                              build-stack-off/queue.o (symbol from plugin)
+vTaskDelay                                        build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+vTaskEndScheduler                                 build-stack-off/tasks.o (symbol from plugin)
+vTaskGenericNotifyGiveFromISR                     build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+vTaskGetInfo                                      build-stack-off/tasks.o (symbol from plugin)
+vTaskInternalSetTimeOutState                      build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+vTaskMissedYield                                  build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+vTaskPlaceOnEventList                             build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+vTaskPlaceOnUnorderedEventList                    build-stack-off/tasks.o (symbol from plugin)
+vTaskPriorityDisinheritAfterTimeout               build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+vTaskRemoveFromUnorderedEventList                 build-stack-off/tasks.o (symbol from plugin)
+vTaskResume                                       build-stack-off/tasks.o (symbol from plugin)
+vTaskSetTaskNumber                                build-stack-off/tasks.o (symbol from plugin)
+vTaskSetTimeOutState                              build-stack-off/tasks.o (symbol from plugin)
+vTaskStartScheduler                               build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+vTaskSuspend                                      build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+vTaskSuspendAll                                   build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+vTaskSwitchContext                                /tmp/firmware.elf.vtsEdW.ltrans0.ltrans.o
+                                                  build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/port.o (symbol from plugin)
+xPortGetFreeHeapSize                              build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+xPortGetMinimumEverFreeHeapSize                   build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+xPortStartScheduler                               build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/tasks.o (symbol from plugin)
+xPortSysTickHandler                               build-stack-off/port.o (symbol from plugin)
+                                                  build-stack-off/rtos_support.o (symbol from plugin)
+xQueueCreateMutex                                 build-stack-off/queue.o (symbol from plugin)
+xQueueCreateMutexStatic                           build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xQueueGenericCreate                               build-stack-off/queue.o (symbol from plugin)
+xQueueGenericCreateStatic                         build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xQueueGenericGetStaticBuffers                     build-stack-off/queue.o (symbol from plugin)
+xQueueGenericReset                                build-stack-off/queue.o (symbol from plugin)
+xQueueGenericSend                                 build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xQueueGenericSendFromISR                          build-stack-off/queue.o (symbol from plugin)
+xQueueGiveFromISR                                 build-stack-off/queue.o (symbol from plugin)
+xQueueIsQueueEmptyFromISR                         build-stack-off/queue.o (symbol from plugin)
+xQueueIsQueueFullFromISR                          build-stack-off/queue.o (symbol from plugin)
+xQueuePeek                                        build-stack-off/queue.o (symbol from plugin)
+xQueuePeekFromISR                                 build-stack-off/queue.o (symbol from plugin)
+xQueueReceive                                     build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xQueueReceiveFromISR                              build-stack-off/queue.o (symbol from plugin)
+xQueueSemaphoreTake                               build-stack-off/queue.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xTaskCatchUpTicks                                 build-stack-off/tasks.o (symbol from plugin)
+xTaskCheckForTimeOut                              build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+xTaskCreate                                       build-stack-off/tasks.o (symbol from plugin)
+xTaskCreateStatic                                 build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xTaskDelayUntil                                   build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xTaskGenericNotify                                build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/rtos_bench.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xTaskGenericNotifyFromISR                         build-stack-off/tasks.o (symbol from plugin)
+xTaskGenericNotifyStateClear                      build-stack-off/tasks.o (symbol from plugin)
+xTaskGenericNotifyWait                            build-stack-off/tasks.o (symbol from plugin)
+xTaskGetCurrentTaskHandle                         build-stack-off/tasks.o (symbol from plugin)
+xTaskGetSchedulerState                            build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+xTaskGetStaticBuffers                             build-stack-off/tasks.o (symbol from plugin)
+xTaskGetTickCount                                 build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/runtime_rtos.o (symbol from plugin)
+xTaskGetTickCountFromISR                          build-stack-off/tasks.o (symbol from plugin)
+xTaskIncrementTick                                build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/port.o (symbol from plugin)
+xTaskPriorityDisinherit                           build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+xTaskPriorityInherit                              build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+xTaskRemoveFromEventList                          build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+xTaskResumeAll                                    build-stack-off/tasks.o (symbol from plugin)
+                                                  build-stack-off/heap_4.o (symbol from plugin)
+                                                  build-stack-off/queue.o (symbol from plugin)
+xTaskResumeFromISR                                build-stack-off/tasks.o (symbol from plugin)

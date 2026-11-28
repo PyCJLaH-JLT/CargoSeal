@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "errors": [],
+  "configured_hz": 80,
+  "expected_integer_timer_period_ms": 12.5,
+  "observed_period_ms": {
+    "min": 12.5,
+    "max": 12.5,
+    "mean": 12.5
+  },
+  "observed_hz": 80.0,
+  "decoded_probe_commands": 2543,
+  "ERROR_rises_ns": [],
+  "diagnostic_rows": {
+    "METRICS": 2,
+    "MEMORY": 2,
+    "UART_ERRORS": 2
+  },
+  "raw_sha256": "2ea6d967a536c5fb2c12991abe0d3d0e719a18b3ec1495f024911e2757f5d6bc",
+  "vcd_sha256": "67cfc64682d7a3a0e6651776231293da5bc811865b80e05fa5a76008f0b6437f",
+  "method": "native UART_RX start-to-start within2.1..33.9s;1us timer-API tolerance permits observed25ns VCD quantization; independent ERROR pin and final diagnostics required"
+}
