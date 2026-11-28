@@ -12,9 +12,9 @@
 | S2 | >=3600 s симуляційного часу | раз на 120 s зміна режиму і 40+ ms удар, normal >=500 ms, рідкісні STATUS, фінальні STATS/LOG STATUS/DUMP | Wokwi UART 3604.624 s MCU, 30 NEARBY від GPIO; VCD лише 146.6 s, LOG dropped=30, IMU/PIR missed=1. Host model окремо: 30 IMPACT + 30 MODE |
 | S3 | 30–50 подій під час довгої операції, тисячі periodic releases | LOG DUMP/справжній LOG ERASE, STATUS 20/s, PIR, impact, LDR, потім ADDRESS 69/68 | Wokwi 120.078 s MCU, GPIO 5 Hz, STATUS 20/s; 437 VCD пар, max 141.120 ms, LOG dropped=691, IMU/PIR missed=1. Реальний flash stall не виміряно; host 40-ms hook окремо |
 | UART boundary | 30 s на rate 40/50/60/80/120/200 STATUS/s | однакова відповідь STATUS, потім припинити потік, дати TX drain, STATS | model first failing tested rate 80/s, 130 dropped; 60/s без втрат; MCU boundary відкрите |
-| Fault/recovery | >=1.2 s на кожній адресі | IMU ADDRESS 0x69; PIR/LDR; 0x68 | Wokwi SENSOR_FAULT / imu_valid=0 при 0x69, SENSOR_RECOVERED / imu_valid=1 при 0x68; фізична SDA і timeouts не випробувані |
-| Startup | запис від нуля | ADC/IMU/PIR ready, calibration time | Wokwi banner/selftest записані; фізичний startup не виміряний |
-| Power loss | перед/після partial write | LOG DUMP, CRC і boot, повтор на різних позиціях | 41 byte-cut host checks; реальний brownout/reset retention відкрите |
+| Fault/recovery | >=1.2 s на кожній адресі | IMU ADDRESS 0x69; PIR/LDR; 0x68 | Wokwi SENSOR_FAULT / imu_valid=0 при 0x69, SENSOR_RECOVERED / imu_valid=1 при 0x68; у цьому тесті змінено адресу; timeout при утриманні SDA тут не виміряно |
+| Startup | запис від нуля | ADC/IMU/PIR ready, calibration time | Wokwi banner/selftest записані; час до першого коректного виміру кожного сенсора не визначено |
+| Power loss | перед/після partial write | LOG DUMP, CRC і boot, повтор на різних позиціях | 41 byte-cut host checks; retention після reset у Wokwi не підтверджено |
 
 При 30 подіях зберегти min/avg/max/p99 окремо для PIR edge→dispatch, PIR edge→повний EVENT у UART і CR/LF→повна відповідь. `lf_dispatch` не включає TX backlog і час передачі. Вимір timer проти GPIO ADC робити від одного reset до того самого STATS snapshot. Capture loop короткий; для тривалих captures не під'єднувати PA6 до analyzer, інакше buffer витрачається на dispatcher. Зміни тільки wiring analyzer фіксувати в origin manifest.
 
@@ -34,8 +34,12 @@
 
 ## Збережені результати та обмеження
 
-ELF SHA-256 `4ed0f50d97b74b8b4ba2bb74a5432d72f866ca0757d987942e3dc1519fe7cb99`, digest і build id у manifest. Raw, VCD, origin, result і summaries збережено в `captures/lab3/S1-2e36-20261030/`, `S2-2e36-20261030/`, `S3-2e36-20261030/`; метод і межі наведено у звіті. GPIO-генератор не є фізичним PIR. S2 VCD не незалежний годинний запис. У Wokwi flash 4096 не-FF байтів, 102 damaged slots, full; запис і збереження не підтверджено. Для порівняння ОС зберегти ці відмовні результати, а фізичну flash, brownout і час реального стирання перевірити окремо.
+ELF SHA-256 `4ed0f50d97b74b8b4ba2bb74a5432d72f866ca0757d987942e3dc1519fe7cb99`, digest і build id у manifest. Raw, VCD, origin, result і summaries збережено в `captures/lab3/S1-2e36-20261030/`, `S2-2e36-20261030/`, `S3-2e36-20261030/`; метод і межі наведено у звіті. Входом S2/S3 є цифровий GPIO-генератор. S2 VCD не незалежний годинний запис. У Wokwi flash 4096 не-FF байтів, 102 damaged slots, full; запис і збереження не підтверджено. Відмови readback обмежують висновок: час успішного стирання, retention і цілісність при перериванні запису не визначено.
 
-Додаткова точка порівняння: 321 ADC release S3, STAT min/avg/max 0/183/1000 us та ADC_MARK 89.175/104.724/774.175 us, різні межі вимірювання і крок SysTick 1 ms. Коротка перевірка SDA LOW від старту до 47.093 s дала valid=0, після release отримано SENSOR_RECOVERED; UART після 58 s: 36 пар STATUS, max 18.495 ms до оціненого кінця, під час попереднього перевантаження tx_dropped=61 rx_dropped=194. Повторити з однаковим input та вікном; це не доводить роботу фізичної плати або flash.
+Додаткова точка порівняння: 321 ADC release S3, STAT min/avg/max 0/183/1000 us та ADC_MARK 89.175/104.724/774.175 us, різні межі вимірювання і крок SysTick 1 ms. Коротка перевірка SDA LOW від старту до 47.093 s дала valid=0, після release отримано SENSOR_RECOVERED; UART після 58 s: 36 пар STATUS, max 18.495 ms до оціненого кінця, під час попереднього перевантаження tx_dropped=61 rx_dropped=194. Повторити з однаковим input та вікном; успішної операції flash цей тест не підтверджує.
 
-У [короткому Wokwi-тесті Flash](captures/lab3/flash-20261101/README.md) того самого ELF команда LOG ERASE повернула ok=0, STORAGE_FAULT; наступний scan: 4096 non-FF bytes. Точний статус HAL та повний дамп після виконання не отримано; причина відмови невідома. FLASH_MARK у VCD тривав 13.478 ms під debugger, що не є виміром успішного стирання або фізичної flash.
+У [короткому Wokwi-тесті Flash](captures/lab3/flash-20261101/README.md) того самого ELF команда LOG ERASE повернула ok=0, STORAGE_FAULT; наступний scan: 4096 non-FF bytes. Точний статус HAL та повний дамп після виконання не отримано; причина відмови невідома. FLASH_MARK у VCD тривав 13.478 ms під debugger, що не є виміром успішного стирання.
+
+Накопичені STATS, межі вікон і квантування: [S1–S3 snapshots](metrics/s1-s2-s3-snapshots.md).
+
+Окремий інструментований diagnostic ELF `cabf8db842e5aa1d344025b49a6984221ca9291c6e22c07b9dc77353146c427e`, не S1/S2/S3: одноразове ERASE сторінок 14–15: HAL unlock=0, erase=0 (HAL_OK), PageError=0xffffffff, SR/CR/error=0; readback 4096 non-FF, app ok=0, STORAGE_FAULT. GDB дампи по 4096 нульових bytes до та після однакові. Етап — перевірка readback після HAL_OK; причина взаємодії HAL/моделі невідома. CRC write/retention не підтверджено.

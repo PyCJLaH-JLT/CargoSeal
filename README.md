@@ -52,6 +52,5 @@ ACK дає ERR ACTIVE, поки IMU invalid або сигнали не пове�
 - [Журнал проблем](docs/problems.md)
 - [Звіт](docs/lab2-report.md)
 
-Історія містить 10 змістовних етапів ЛР2. За окремим указанням користувача author/committer metadata розподілено по 25 вересня–12 жовтня 2026; фактичні дати журналів, записів та CI збережено.
 
 Основа: [STM32 HAL example for Wokwi](https://github.com/wokwi/stm32-hello-wokwi). Ліцензії прикладу, ST та CMSIS збережено.

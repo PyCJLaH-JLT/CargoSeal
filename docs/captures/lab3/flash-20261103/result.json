@@ -1,0 +1,67 @@
+{
+  "kind": "instrumented diagnostic ELF; distinct from S1/S2/S3 product firmware",
+  "measured_elf_sha256": "4ed0f50d97b74b8b4ba2bb74a5432d72f866ca0757d987942e3dc1519fe7cb99",
+  "diagnostic_elf_sha256": "cabf8db842e5aa1d344025b49a6984221ca9291c6e22c07b9dc77353146c427e",
+  "one_erase": true,
+  "range": "0x08007000..0x08007fff; pages 14, 15",
+  "observed": {
+    "unlock": 0,
+    "erase_return": 0,
+    "page_error": "0xffffffff",
+    "flash_sr": "0x00000000",
+    "flash_cr_before_lock": "0x00000000",
+    "hal_error": "0x00000000",
+    "app_erase_ok": 0,
+    "post_non_ff": 4096,
+    "first_value": "0x00",
+    "storage_fault": 1
+  },
+  "before_after": "GDB dumps before the command and after UART response; both 4096 zero bytes, byte-identical.",
+  "interpretation": "HAL reported OK but application full readback observed 4096 non-FF; failure at readback. Root cause in model/HAL interaction not established; physical device, CRC write, reset persistence and brownout not tested.",
+  "files": {
+    "firmware/build/firmware.elf": {
+      "bytes": 374744,
+      "sha256": "cabf8db842e5aa1d344025b49a6984221ca9291c6e22c07b9dc77353146c427e"
+    },
+    "firmware/build/firmware.hex": {
+      "bytes": 76913,
+      "sha256": "143cc769ca29f9ecd6577d43d9efb312608027b696431dc0c8640d84547ddcf7"
+    },
+    "firmware/Board/log_medium.c": {
+      "bytes": 1549,
+      "sha256": "ad6cf3c08197d68def1ea08968d017819cc7764f6ebb88e0718f055636a45159"
+    },
+    "firmware/Board/runtime.c": {
+      "bytes": 17254,
+      "sha256": "471d4e664ec58b976a1c71e86523c39a381adf03a9cb215b85e8b3c514c76f46"
+    },
+    "diagram.json": {
+      "bytes": 3303,
+      "sha256": "abdd01df1400f37c42b7cd8fb1304ab8feffc42f0d08908a9b1197a33049625c"
+    },
+    "wokwi.toml": {
+      "bytes": 172,
+      "sha256": "927cb6746799b0a5d48a7c5966c3ea93002387405c01be3eb5558bfff44a8dee"
+    },
+    "diagnostic.vcd": {
+      "bytes": 29024590,
+      "sha256": "32d0e9bae6320e4ff16796cafb227e4706c80af523c6c9cf3112a697974dd75c"
+    },
+    "nvm-before.bin": {
+      "bytes": 4096,
+      "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+    },
+    "nvm-after.bin": {
+      "bytes": 4096,
+      "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+    },
+    "uart.raw": {
+      "bytes": 931,
+      "sha256": "56ae06d322384e4da819ecf5653636ed3931cb7ee4ae04efee6fdbbb039dc9fa"
+    },
+    "commands.jsonl": {
+      "bytes": 177,
+      "sha256": "0ed97d8e9bcdb57fb478de0bf413674b49d1d6ee93a301259b11e3ce6204e455"
+    }
+  }
+}

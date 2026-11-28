@@ -1,0 +1,42 @@
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4063 adc_valid=1 light_ready=1 E0=32 E=32 pir=0 uptime_ms=6513 tx_dropped=0 rx_dropped=0
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+tick 7
+tick 8
+tick 9
+tick 10
+tick 11
+tick 12
+tick 13
+tick 14
+tick 15
+tick 16
+tick 17
+tick 18
+tick 19
+tick 20
+tick 21
+tick 22
+tick 23
+tick 24
+tick 25
+tick 26
+tick 27
+tick 28
+tick 29
+tick 30
+tick 31
+tick 32
+LOG ERASE ok=0 duration_us=13000
+LOG boot=1 valid=0 damaged=102 next=102 capacity=102 pending=0 committed=0 dropped=0 failed=1 failures=1 full=1
+MEDIUM checked=4096 non_ff=4096 first=0 first_value=0x00
+DIAG unlock=0 erase=0 page=4294967295 sr=00000000 cr=00000000 err=00000000
+STORAGE_FAULT failures=1 pending=0
+tick 33
+tick 34
+tick 35
+tick 36
+tick 37
+tick 38
+tick 39
+tick 40

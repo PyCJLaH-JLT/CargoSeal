@@ -1,0 +1,3 @@
+{"host_monotonic": 338695.4826005, "command": "STATUS"}
+{"host_monotonic": 338695.4826935, "command": "LOG STATUS"}
+{"host_monotonic": 338732.637959375, "command": "LOG ERASE"}

@@ -1,0 +1,13 @@
+{
+  "firmware/build/firmware.elf": "firmware.elf",
+  "firmware/build/firmware.hex": "firmware.hex",
+  "firmware/Board/log_medium.c": "source/Board/log_medium.c",
+  "firmware/Board/runtime.c": "source/Board/runtime.c",
+  "diagram.json": "diagram.json",
+  "wokwi.toml": "original-wokwi.toml",
+  "diagnostic.vcd": "diagnostic.vcd.gz",
+  "nvm-before.bin": "nvm-before.bin",
+  "nvm-after.bin": "nvm-after.bin",
+  "uart.raw": "uart.raw",
+  "commands.jsonl": "commands.jsonl"
+}
