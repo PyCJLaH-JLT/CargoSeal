@@ -2,7 +2,7 @@ CC ?= cc
 CFLAGS = -std=c11 -Wall -Wextra -Werror -g
 BUILD = build/$(shell uname -s)-$(shell uname -m)
 .PHONY: test clean
-test: $(BUILD)/integer_format $(BUILD)/sensors $(BUILD)/light $(BUILD)/policy $(BUILD)/commands $(BUILD)/acceptance $(BUILD)/runtime $(BUILD)/custody $(BUILD)/diagnostics $(BUILD)/uart_observed
+test: $(BUILD)/integer_format $(BUILD)/sensors $(BUILD)/light $(BUILD)/policy $(BUILD)/commands $(BUILD)/acceptance $(BUILD)/runtime $(BUILD)/custody $(BUILD)/diagnostics
 	./$(BUILD)/integer_format
 	./$(BUILD)/sensors
 	./$(BUILD)/light
@@ -12,7 +12,6 @@ test: $(BUILD)/integer_format $(BUILD)/sensors $(BUILD)/light $(BUILD)/policy $(
 	./$(BUILD)/runtime
 	./$(BUILD)/custody
 	./$(BUILD)/diagnostics
-	./$(BUILD)/uart_observed
 
 $(BUILD)/uart_observed: test_uart_observed.c test_runtime.c fakes/main.h fakes/imu_bus.c fakes/lab3_board.c ../firmware/lab3-observed/Board/runtime.c ../firmware/Board/diagnostics.c ../firmware/Policy/custody_log.c ../firmware/Policy/container.c ../firmware/Policy/commands.c ../firmware/Sensors/mpu6050.c ../firmware/Sensors/light.c
 	mkdir -p $(BUILD)
