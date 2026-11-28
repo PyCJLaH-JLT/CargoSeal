@@ -1,3 +1,4 @@
+integer formatting: libc-equivalent values and bounded writes passed
 PASS: MPU init ordering, range, signed units, NACK/timeout, stale output
 PASS: ADC endpoints, polarity, four samples, twenty sample baseline, PIR edges
 PASS: motion confirmation, impact boundary/priority, fault/recovery, independent PIR/light
@@ -6,9 +7,40 @@ PASS: T03-T12 numerical boundaries, 200/300/500ms timers, simultaneous events, m
 PASS: runtime 20/50ms schedule, CR/LF/CRLF UART replies, events, ACK, address fault/recovery and 20 STATUS/s at modeled 115200 UART
 PASS: custody CRC vector, 41 cut positions, 320 bit corruptions, verify failure, queue, page crossing, 102-slot full, reboot
 PASS: microsecond wrap, jitter histogram, release lateness, skipped slots, duration min/sum/max
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
 PASS application HSMs, both modes, compound event, ACK, NACK, timeout/retry, journal readback, dump/erase, late timeout; simulated host clock=73700 ms
 dispatch History=14787 Console=7929 Container=67014 peak queues=2/4/2
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
+same 1.3125g stimulus: TRANSPORT MOVE alarm=0; INSTALLED DISTURBANCE alarm=1
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
 capacity 102; 105 PIR events; 102 commits, 3 explicit failures, confirmed at requester
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
 power cut image saved after 1 committed record + partial second slot
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
 reboot: boot=2 valid=1 damaged=1 next=2; only committed slot returned
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
+burst=50 capacity=32 margin=4 dropped=22
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
 pool=32 margin=2 acquired=30 refused=1
+FATAL QP qf_port 630
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288
+FATAL QP qf_dyn 630
+register Console prio=2 stackWords=224
+register History prio=1 stackWords=224
+register Container prio=3 stackWords=288

@@ -48,7 +48,7 @@
   "files_sha256": {
     "arm-nominal.log": "f736f263a3752969e4ef439520cda6ace46506430fd93bf83304b26144bdf0a1",
     "code.json": "84be5bfc339ce41bec4894092dcfd228c8f67a0fef0a3f7c81f0036aaec45e39",
-    "host-final.log": "5c88a1e6d80331593dabce67040aaa8097bad2e5ef5ef2152e8cb7d01028c996",
+    "host-final.log": "c9643919e77108db6572643c6eb10b9464bcaf523ded4376e162853d7c747913",
     "host-uart.raw": "0d5b4f460f34adbf61f19c9dd334d48672d23aa291a45c862cb75a297cf9b8af",
     "nominal.map": "3d7ac83abc39573a247c7297f41f88be9e2e0a93e179854bbd005ede2b708923",
     "port-probe-final.log": "b33d4a032a7fb3efa13863b92ced827acdfb1d2a097ce39c2dca6ab3e5e72592"
