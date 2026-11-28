@@ -36,7 +36,7 @@ BUILD_DIR ?= build
 ######################################
 # C sources
 C_SOURCES =  \
-Board/runtime_rtos.c \
+$(wildcard App/*.c) $(addprefix Middlewares/qpc/src/qf/,qep_hsm.c qf_act.c qf_dyn.c qf_mem.c qf_qact.c qf_time.c) Middlewares/qpc/ports/freertos/qf_port.c \
 Board/rtos_support.c \
 Board/integer_format.c \
 Middlewares/FreeRTOS/tasks.c \
@@ -136,7 +136,7 @@ AS_INCLUDES =
 
 # C includes
 C_INCLUDES =  \
--ICore/Inc \
+-IApp -IMiddlewares/qpc/include -IMiddlewares/qpc/ports/freertos -ICore/Inc \
 -IBoard \
 -IMiddlewares/FreeRTOS/include \
 -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \

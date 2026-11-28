@@ -4,7 +4,7 @@ cs_command cs_command_parse(const char *line)
 {
     static const char *const strings[] = {"STATUS","ACK","MODE TRANSPORT","MODE INSTALLED",
         "SELFTEST","READ IMU","IMU ADDRESS 0x68","IMU ADDRESS 0x69",
-        "STATS","LOG STATUS","LOG DUMP","LOG ERASE"};
+        "STATS","LOG STATUS","LOG DUMP","LOG ERASE","TASKS","STACK","QSTAT"};
     for (unsigned i=0;i<sizeof strings/sizeof strings[0];++i)
         if (strcmp(line,strings[i])==0) return (cs_command)(i+1U);
     return CS_CMD_ERROR;

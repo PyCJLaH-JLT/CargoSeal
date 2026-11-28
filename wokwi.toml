@@ -1,6 +1,5 @@
 [wokwi]
 version = 1
-firmware = 'docs/captures/lab4/observed-S2/firmware.hex'
-elf = 'docs/captures/lab4/observed-S2/firmware.elf'
-rfc2217ServerPort = 48507
+firmware = 'firmware/build/firmware.hex'
+elf = 'firmware/build/firmware.elf'
 vcdFile = 'demo-current.vcd'

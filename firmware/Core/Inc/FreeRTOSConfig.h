@@ -39,12 +39,15 @@ unsigned long cs_runtime_counter(void);
 #endif
 #define configCHECK_FOR_STACK_OVERFLOW CS_STACK_CHECK
 #define configUSE_IDLE_HOOK 0
-#define configUSE_TICK_HOOK 0
+#define configUSE_TICK_HOOK 1
 #define configUSE_TRACE_FACILITY 1
 #define configGENERATE_RUN_TIME_STATS 1
 #define configUSE_STATS_FORMATTING_FUNCTIONS 0
 #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
 #define portGET_RUN_TIME_COUNTER_VALUE() cs_runtime_counter()
+void observe_queue(void *q, unsigned used);
+#define traceQUEUE_SEND(q) observe_queue(q, (unsigned)(q)->uxMessagesWaiting + 1U)
+#define traceQUEUE_SEND_FROM_ISR(q) traceQUEUE_SEND(q)
 #define traceTASK_SWITCHED_IN() cs_switch_in((void *)pxCurrentTCB)
 #define configASSERT(x) do { if(!(x))cs_rtos_fatal("assert"); } while(0)
 #define INCLUDE_vTaskDelay 1

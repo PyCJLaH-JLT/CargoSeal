@@ -8,7 +8,7 @@ extern UART_HandleTypeDef huart2;
 extern void xPortSysTickHandler(void);
 volatile unsigned cs_scheduler_running;
 static volatile uint32_t switches, uart_ore, uart_other;
-static TaskStatus_t tasks[3];
+static TaskStatus_t tasks[4];
 static StaticTask_t idle_control;
 static StackType_t idle_stack[configMINIMAL_STACK_SIZE];
 void vApplicationGetIdleTaskMemory(StaticTask_t **control,StackType_t **stack,uint32_t *words)
@@ -60,7 +60,7 @@ void vApplicationStackOverflowHook(TaskHandle_t task,char *name)
 void vApplicationMallocFailedHook(void) { cs_rtos_fatal("malloc_failed"); }
 void cs_rtos_report(uint32_t dropped)
 {
-    task_count=(unsigned)uxTaskGetSystemState(tasks,3,&runtime_total);
+    task_count=(unsigned)uxTaskGetSystemState(tasks,4,&runtime_total);
     task_row=0;delivery_drops=dropped;
 }
 int cs_rtos_report_step(void)
