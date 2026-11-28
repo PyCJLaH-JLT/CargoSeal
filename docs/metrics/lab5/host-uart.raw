@@ -1,0 +1,174 @@
+STM32C031C6 ready
+BOOT CargoSeal build=host-qp mode=INSTALLED imu_period_ms=20 adc_period_ms=50 timer=SysTick clock_resolution_us=1000 journal=internal_flash scheduler=QP-FreeRTOS
+LOG boot=1 valid=0 damaged=0 next=0 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=0
+MEDIUM checked=4096 non_ff=0 first=4096 first_value=0xFF
+CALIBRATION time_ms=1000 samples=20 E0=5 unit=ADC_code ready=1
+tick 1
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4090 adc_valid=1 light_ready=1 E0=5 E=5 pir=0 uptime_ms=1300 tx_dropped=0 rx_dropped=0
+EVENT seq=1 t_us=1300000 time_ms=1300 mode=TRANSPORT event=MODE_CHANGE source=UART previous=INSTALLED value=TRANSPORT unit=mode valid=1 alarm=0
+OK MODE TRANSPORT
+EVENT seq=2 t_us=1360000 time_ms=1360 mode=INSTALLED event=MODE_CHANGE source=UART previous=TRANSPORT value=INSTALLED unit=mode valid=1 alarm=0
+EVENT seq=3 t_us=1360000 time_ms=1360 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+OK MODE INSTALLED
+OK MODE INSTALLED
+EVENT seq=4 t_us=1460000 time_ms=1460 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=5 t_us=1460000 time_ms=1460 mode=INSTALLED event=IMPACT source=IMU value=2000 unit=mg secondary=0 secondary_unit=mdps valid=1 alarm=1
+EVENT seq=6 t_us=1750000 time_ms=1750 mode=INSTALLED event=LIGHT_CHANGE source=LDR value=2890 unit=ADC_code secondary=5 secondary_unit=ADC_code valid=1 alarm=1
+tick 2
+ERR ACTIVE
+OK ACK
+OK IMU ADDRESS 0x69
+EVENT seq=7 t_us=2860000 time_ms=2860 mode=INSTALLED event=SENSOR_FAULT source=I2C value=1 unit=result_code secondary=0 secondary_unit=none valid=0 alarm=0
+EVENT seq=8 t_us=2880000 time_ms=2880 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+OK IMU ADDRESS 0x68
+EVENT seq=9 t_us=2940000 time_ms=2940 mode=INSTALLED event=SENSOR_RECOVERED source=I2C value=0 unit=result_code secondary=0 secondary_unit=none valid=1 alarm=0
+tick 3
+EVENT seq=10 t_us=3010000 time_ms=3010 mode=INSTALLED event=SENSOR_FAULT source=I2C value=2 unit=result_code secondary=0 secondary_unit=none valid=0 alarm=0
+tick 4
+EVENT seq=11 t_us=4020000 time_ms=4020 mode=INSTALLED event=SENSOR_RECOVERED source=I2C value=0 unit=result_code secondary=0 secondary_unit=none valid=1 alarm=0
+READ_IMU time_ms=4080 valid=1 id=0x68 raw=00 00 00 00 10 00 00 00 00 00 00 00 00 00 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0
+CUSTODY last_seq=11 max_commit_ms=100 refused=0
+SELFTEST device=MPU6050 valid=1 result=0 address=0x68 accel_range_g=8 gyro_range_dps=250
+SELFTEST device=PIR gpio_readable=1 high=1
+SELFTEST device=LDR adc_valid=1 raw=4090 baseline_ready=1
+ERR COMMAND
+LOG boot=1 valid=11 damaged=0 next=11 capacity=102 pending=0 committed=11 dropped=0 failed=0 failures=0 full=0
+MEDIUM checked=4096 non_ff=407 first=0 first_value=0x03
+LOG DUMP BEGIN
+RECORD slot=0 boot=1 seq=1 time_ms=1300 mode=TRANSPORT event=MODE_CHANGE value=0 secondary=1 valid=1 alarm=0 crc=OK
+RECORD slot=1 boot=1 seq=2 time_ms=1360 mode=INSTALLED event=MODE_CHANGE value=1 secondary=0 valid=1 alarm=0 crc=OK
+RECORD slot=2 boot=1 seq=3 time_ms=1360 mode=INSTALLED event=NEARBY value=1 secondary=0 valid=1 alarm=0 crc=OK
+RECORD slot=3 boot=1 seq=4 time_ms=1460 mode=INSTALLED event=NEARBY value=1 secondary=0 valid=1 alarm=0 crc=OK
+RECORD slot=4 boot=1 seq=5 time_ms=1460 mode=INSTALLED event=IMPACT value=2000 secondary=0 valid=1 alarm=1 crc=OK
+RECORD slot=5 boot=1 seq=6 time_ms=1750 mode=INSTALLED event=LIGHT_CHANGE value=2890 secondary=5 valid=1 alarm=1 crc=OK
+RECORD slot=6 boot=1 seq=7 time_ms=2860 mode=INSTALLED event=SENSOR_FAULT value=1 secondary=0 valid=0 alarm=0 crc=OK
+RECORD slot=7 boot=1 seq=8 time_ms=2880 mode=INSTALLED event=NEARBY value=1 secondary=0 valid=1 alarm=0 crc=OK
+RECORD slot=8 boot=1 seq=9 time_ms=2940 mode=INSTALLED event=SENSOR_RECOVERED value=0 secondary=0 valid=1 alarm=0 crc=OK
+RECORD slot=9 boot=1 seq=10 time_ms=3010 mode=INSTALLED event=SENSOR_FAULT value=2 secondary=0 valid=0 alarm=0 crc=OK
+RECORD slot=10 boot=1 seq=11 time_ms=4020 mode=INSTALLED event=SENSOR_RECOVERED value=0 secondary=0 valid=1 alarm=0 crc=OK
+LOG DUMP END
+LOG ERASE ok=1 duration_us=10000
+LOG boot=1 valid=0 damaged=0 next=0 capacity=102 pending=0 committed=0 dropped=0 failed=0 failures=0 full=0
+MEDIUM checked=4096 non_ff=0 first=4096 first_value=0xFF
+METRICS build=host-qp t_us=4710000 timer=SysTick clock_resolution_us=1000 load_permille=0 load_max_permille=0
+MEMORY stack_used=0 stack_reserved=1536 heap_peak=0 tx_peak=308 rx_peak=4 tx_dropped=0 rx_dropped=0
+QUEUE History max_used=2/12 Console max_used=4/32 Container max_used=2/18
+POOL 1 min_free=30/32 POOL 2 min_free=10/12 POOL 3 min_free=1/5
+STAT name=loop n=471 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=loop_period n=470 min_us=10000 avg_us=10000 max_us=10000 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=loop_period abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=imu_pir n=235 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=imu_pir abs_jitter_bins_us=100,1000,5000,20000,inf counts=234,0,0,0,0
+STAT name=adc n=94 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=adc abs_jitter_bins_us=100,1000,5000,20000,inf counts=93,0,0,0,0
+STAT name=command n=152 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=command abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=flash n=55 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=flash abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=lf_dispatch n=15 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=lf_dispatch abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STAT name=tx_service n=662 min_us=0 avg_us=0 max_us=0 late_us=0 missed=0 deadline=0 jitter_min_us=0 jitter_max_us=0
+HIST name=tx_service abs_jitter_bins_us=100,1000,5000,20000,inf counts=0,0,0,0,0
+STATUS mode=INSTALLED alarm=0 imu_valid=1 adc_raw=4090 adc_valid=1 light_ready=1 E0=5 E=5 pir=1 uptime_ms=4860 tx_dropped=0 rx_dropped=0
+EVENT seq=12 t_us=4920000 time_ms=4920 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 5
+EVENT seq=13 t_us=5040000 time_ms=5040 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=14 t_us=5160000 time_ms=5160 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=15 t_us=5280000 time_ms=5280 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=16 t_us=5400000 time_ms=5400 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=17 t_us=5520000 time_ms=5520 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=18 t_us=5640000 time_ms=5640 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=19 t_us=5760000 time_ms=5760 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=20 t_us=5880000 time_ms=5880 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=21 t_us=6000000 time_ms=6000 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 6
+EVENT seq=22 t_us=6120000 time_ms=6120 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=23 t_us=6240000 time_ms=6240 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=24 t_us=6360000 time_ms=6360 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=25 t_us=6480000 time_ms=6480 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=26 t_us=6600000 time_ms=6600 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=27 t_us=6720000 time_ms=6720 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=28 t_us=6840000 time_ms=6840 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=29 t_us=6960000 time_ms=6960 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 7
+EVENT seq=30 t_us=7080000 time_ms=7080 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=31 t_us=7200000 time_ms=7200 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=32 t_us=7320000 time_ms=7320 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=33 t_us=7440000 time_ms=7440 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=34 t_us=7560000 time_ms=7560 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=35 t_us=7680000 time_ms=7680 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=36 t_us=7800000 time_ms=7800 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=37 t_us=7920000 time_ms=7920 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 8
+EVENT seq=38 t_us=8040000 time_ms=8040 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=39 t_us=8160000 time_ms=8160 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=40 t_us=8280000 time_ms=8280 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=41 t_us=8400000 time_ms=8400 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=42 t_us=8520000 time_ms=8520 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+EVENT seq=43 t_us=8640000 time_ms=8640 mode=INSTALLED event=NEARBY source=PIR value=1 unit=bool secondary=0 secondary_unit=none valid=1 alarm=0
+tick 9
+tick 10
+tick 11
+tick 12
+tick 13
+tick 14
+tick 15
+tick 16
+tick 17
+tick 18
+tick 19
+tick 20
+tick 21
+tick 22
+tick 23
+tick 24
+tick 25
+tick 26
+tick 27
+tick 28
+tick 29
+tick 30
+tick 31
+tick 32
+tick 33
+tick 34
+tick 35
+tick 36
+tick 37
+tick 38
+tick 39
+tick 40
+tick 41
+tick 42
+tick 43
+tick 44
+tick 45
+tick 46
+tick 47
+tick 48
+tick 49
+tick 50
+tick 51
+tick 52
+tick 53
+tick 54
+tick 55
+tick 56
+tick 57
+tick 58
+tick 59
+tick 60
+tick 61
+tick 62
+tick 63
+tick 64
+tick 65
+tick 66
+tick 67
+tick 68
+tick 69
+tick 70
+tick 71
+tick 72
+tick 73

@@ -1,0 +1,14 @@
+digraph CargoSeal {
+graph [rankdir=LR,bgcolor="white",nodesep=.34,ranksep=.45,margin=.05,pad=.1];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=12,color="#35586b",fillcolor="#eff4f7",margin=".10,.08"];
+edge [fontname="Arial",fontsize=10,color="#35586b",arrowsize=.75];
+sensor [label="Container · 3\nPIR, ADC, I²C, LED"];
+uart [label="Console · 2\nUSART2"];
+history [label="History · 1\nFlash"];
+uart -> sensor [label="COMMAND"];
+sensor -> uart [label="LINE"];
+sensor -> history [label="RECORD"];
+history -> sensor [label="COMMIT_OK\nCOMMIT_FAILED"];
+uart -> history [label="COMMAND"];
+history -> uart [label="LINE"];
+}

@@ -1,0 +1,14 @@
+PASS: MPU init ordering, range, signed units, NACK/timeout, stale output
+PASS: ADC endpoints, polarity, four samples, twenty sample baseline, PIR edges
+PASS: motion confirmation, impact boundary/priority, fault/recovery, independent PIR/light
+PASS: explicit modes, HIGH PIR transition, persistent alarm, ACK guard, CR/LF/CRLF parser and overflow
+PASS: T03-T12 numerical boundaries, 200/300/500ms timers, simultaneous events, mode transitions, wrap, invalid data
+PASS: runtime 20/50ms schedule, CR/LF/CRLF UART replies, events, ACK, address fault/recovery and 20 STATUS/s at modeled 115200 UART
+PASS: custody CRC vector, 41 cut positions, 320 bit corruptions, verify failure, queue, page crossing, 102-slot full, reboot
+PASS: microsecond wrap, jitter histogram, release lateness, skipped slots, duration min/sum/max
+PASS application HSMs, both modes, compound event, ACK, NACK, timeout/retry, journal readback, dump/erase, late timeout; simulated host clock=73700 ms
+dispatch History=14787 Console=7929 Container=67014 peak queues=2/4/2
+capacity 102; 105 PIR events; 102 commits, 3 explicit failures, confirmed at requester
+power cut image saved after 1 committed record + partial second slot
+reboot: boot=2 valid=1 damaged=1 next=2; only committed slot returned
+pool=32 margin=2 acquired=30 refused=1

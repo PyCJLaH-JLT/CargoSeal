@@ -1,0 +1,43 @@
+{
+  "sha256": {
+    "CargoSeal/firmware/App/bsp.c": "db932a793773239834338d0c23c8f61dfeb01854b70c21e0fb02248919f6b25e",
+    "CargoSeal/firmware/App/history.c": "662d1035221e3b6761ea0377d24a7314971a3767bc347871df559597a031aea1",
+    "CargoSeal/firmware/App/qp_config.h": "b694685adfdf456bcd1b1c948043102f10c03df568099a17634a52bc79229ae9",
+    "CargoSeal/firmware/App/app.h": "847f8ba160821bb2459100be7ea9910f2d16c2557cb7ee7fc8d459bfc385ac86",
+    "CargoSeal/firmware/App/console.c": "591d24366fb3579ec2a8519dc77d3b02e7e21a5757b0169bfe2fa447667e504a",
+    "CargoSeal/firmware/App/sensor.c": "c48550eed0ded655d2c559b101703b91546a53078cf81292ac6cc331f40310a9",
+    "CargoSeal/firmware/App/measurements.c": "4937a8814b98b56937ddebdf1ebd119bd61f850ca07e5220a74dee1e1ec1e73e",
+    "CargoSeal/firmware/Makefile": "46b9134fc682a35cc493f337d995df061915422974d013e641a803bc4f743fbd",
+    "CargoSeal/firmware/build-id.txt": "a1d38093bd8e896b2d444d3952b6ebe4df30ca0da560ce18545972ce8f7dbe65",
+    "CargoSeal/firmware/Core/Inc/FreeRTOSConfig.h": "524fc1698d9a08d38a81338b6dacdd12b12cf832800e7bdcb0c2885ffa050bbc"
+  },
+  "sloc_scope": "Policy/Sensors C,H + active runtime adapter for each version (Lab05 App C,H); excludes separate baseline Board helpers, HAL/Core, tests, dependencies. Formatting dependent.",
+  "sloc": [
+    774,
+    830,
+    1464
+  ],
+  "states": {
+    "Container": [
+      "monitoring",
+      "installed",
+      "transport"
+    ],
+    "Console": [
+      "online",
+      "available",
+      "sending"
+    ],
+    "History": [
+      "journal",
+      "available",
+      "writing",
+      "erasing"
+    ]
+  },
+  "functions_with_rtos_api_in_app": {
+    "bsp": "ISR wake/context switch and startup",
+    "measurements": "task critical section around snapshot, queue instrumentation"
+  },
+  "app_sync_calls": []
+}

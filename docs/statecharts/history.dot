@@ -1,0 +1,11 @@
+digraph CargoSeal {
+graph [rankdir=LR,bgcolor="white",nodesep=.34,ranksep=.45,margin=.05,pad=.1];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=12,color="#35586b",fillcolor="#eff4f7",margin=".10,.08"];
+edge [fontname="Arial",fontsize=10,color="#35586b",arrowsize=.75];
+subgraph cluster_h {label="journal";fontname="Arial";color="#9bafba";available;writing;erasing;
+available -> writing [label="STORE_STEP\nпочато doubleword"];
+writing -> available [label="STORE_STEP\nготовність або збій"];
+available -> erasing [label="COMMAND LOG ERASE\nдозволено"];
+erasing -> available [label="STORE_STEP\nперевірка або збій"];}
+initial -> available;
+}
