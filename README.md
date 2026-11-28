@@ -50,3 +50,5 @@ ls -lh firmware/build/firmware.elf firmware/build/firmware.hex firmware/build/fi
 ## Ліцензії
 
 Основа: [STM32 HAL example for Wokwi](https://github.com/wokwi/stm32-hello-wokwi). Ліцензія базового прикладу збережена у `LICENSE`, ліцензії ST/CMSIS у `firmware/Drivers`.
+
+[Звіт до лабораторної роботи №1](docs/lab1-report.pdf).
